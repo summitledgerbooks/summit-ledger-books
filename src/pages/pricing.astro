@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import GoogleRating from "../components/GoogleRating.astro";
-import { BOOKING_URL } from "../lib/site";
+import { ASSESSMENT_URL, BOOKING_URL } from "../lib/site";
 import pricingSchema from "../lib/schema/schema-pricing-offers.json";
 ---
 
@@ -25,7 +25,8 @@ import pricingSchema from "../lib/schema/schema-pricing-offers.json";
           <li>Balance sheet</li>
           <li>Email support</li>
         </ul>
-        <a href={BOOKING_URL} class="btn btn-primary">Book a free call</a>
+        <a href={ASSESSMENT_URL} class="btn btn-primary">Get a Free Audit</a>
+        <p class="pricing-alt"><a href={BOOKING_URL}>or book a call</a></p>
       </div>
 
       <div class="card pricing-card popular">
@@ -41,7 +42,8 @@ import pricingSchema from "../lib/schema/schema-pricing-offers.json";
           <li><a href="/services/property-management-accounting/" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-border);">Rent roll reconciliation</a></li>
           <li><a href="/services/tax-prep-support/" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-border);">Tax prep support</a> (Schedule E ready)</li>
         </ul>
-        <a href={BOOKING_URL} class="btn btn-primary">Book a free call</a>
+        <a href={ASSESSMENT_URL} class="btn btn-primary">Get a Free Audit</a>
+        <p class="pricing-alt"><a href={BOOKING_URL}>or book a call</a></p>
       </div>
 
       <div class="card pricing-card">
@@ -57,7 +59,8 @@ import pricingSchema from "../lib/schema/schema-pricing-offers.json";
           <li>Depreciation schedule maintenance</li>
           <li><a href="/services/payroll-support/" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-border);">Payroll support</a></li>
         </ul>
-        <a href={BOOKING_URL} class="btn btn-primary">Book a free call</a>
+        <a href={ASSESSMENT_URL} class="btn btn-primary">Get a Free Audit</a>
+        <p class="pricing-alt"><a href={BOOKING_URL}>or book a call</a></p>
       </div>
     </div>
     <p style="text-align: center; color: var(--color-text-muted); margin-top: var(--space-lg); max-width: 40rem; margin-left: auto; margin-right: auto;">Pricing scales with the number of properties, accounts, and transactions. Payroll, bill pay, invoicing, sales tax, and 1099s are quoted on top when needed.</p>
@@ -93,7 +96,10 @@ import pricingSchema from "../lib/schema/schema-pricing-offers.json";
     <!-- QuickBooks note -->
     <h2 class="section-heading" style="text-align: center; font-size: 1.25rem; margin-top: var(--space-xl); margin-bottom: var(--space-lg);">Construction &amp; Contractor Bookkeeping</h2>
     <p style="text-align: center; color: var(--color-text-muted); margin-bottom: var(--space-lg); max-width: 36rem; margin-left: auto; margin-right: auto;">Monthly bookkeeping for builders, remodelers, and trade contractors, with job costing, WIP schedules, progress billing, retainage, and subcontractor 1099s. Pricing depends on your active jobs and volume, so I quote it after a free call.</p>
-    <p style="text-align: center; margin-bottom: var(--space-lg);"><a href={BOOKING_URL} class="btn btn-primary">Book a free call</a></p>
+    <div class="cta-pair cta-pair--center" style="margin-bottom: var(--space-lg);">
+      <a href={ASSESSMENT_URL} class="btn btn-primary">Get a Free Audit</a>
+      <a href={BOOKING_URL} class="btn btn-outline">Book a Call</a>
+    </div>
 
     <div class="cpa-collab" style="margin-top: var(--space-md); max-width: 100%;">
       <p style="font-weight: 600; color: var(--color-navy); margin-bottom: var(--space-sm);">A note on QuickBooks</p>
@@ -103,7 +109,10 @@ import pricingSchema from "../lib/schema/schema-pricing-offers.json";
     <div style="text-align: center; margin-top: var(--space-xl);">
       <p style="color: var(--color-text-muted); margin-bottom: var(--space-md);">Not sure which plan fits your portfolio? Let's talk through it.</p>
       <GoogleRating />
-      <a href={BOOKING_URL} class="btn btn-primary" style="margin-top: var(--space-md);">Book a free call</a>
+      <div class="cta-pair cta-pair--center" style="margin-top: var(--space-md);">
+        <a href={ASSESSMENT_URL} class="btn btn-primary">Get a Free Audit</a>
+        <a href={BOOKING_URL} class="btn btn-outline">Book a Call</a>
+      </div>
       <p style="margin-top: var(--space-lg); font-size: 0.875rem; color: var(--color-text-muted);">Machine-readable pricing: <a href="/pricing.md">/pricing.md</a></p>
     </div>
   </div>

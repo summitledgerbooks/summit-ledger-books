@@ -19,12 +19,28 @@ function ctaNode(text) {
       },
       {
         type: "element",
-        tagName: "a",
-        properties: {
-          className: ["btn", "btn-primary"],
-          href: "https://cal.com/summit-ledger-books/consultation",
-        },
-        children: [{ type: "text", value: "Book a Free Call" }],
+        tagName: "div",
+        properties: { className: ["cta-pair"] },
+        children: [
+          {
+            type: "element",
+            tagName: "a",
+            properties: {
+              className: ["btn", "btn-primary"],
+              href: "/free-books-assessment/",
+            },
+            children: [{ type: "text", value: "Get a Free Audit" }],
+          },
+          {
+            type: "element",
+            tagName: "a",
+            properties: {
+              className: ["btn", "btn-outline"],
+              href: "https://cal.com/summit-ledger-books/consultation",
+            },
+            children: [{ type: "text", value: "Book a Call" }],
+          },
+        ],
       },
     ],
   };
