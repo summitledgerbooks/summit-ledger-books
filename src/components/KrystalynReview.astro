@@ -1,0 +1,16 @@
+---
+interface Props {
+  class?: string;
+}
+const { class: className } = Astro.props;
+---
+
+<div class:list={["testimonial-card", className]}>
+  <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+  <blockquote class="testimonial-quote">
+    <p>I hired Austin to handle the bookkeeping for my real estate investment business, and I couldn't be happier with the experience. I honestly wasn't sure where to begin or how to get everything organized, but Austin made the entire process incredibly easy. He simply guided me through what he needed, I provided the requested documents, and he took it from there.</p>
+    <p>I especially appreciated how organized and seamless the onboarding process was, along with his clear communication and direction throughout. He made it easy to understand what was needed and what steps I needed to complete along the way.</p>
+    <p>I'm truly grateful to have found someone I can trust to handle this important part of my business. If you're looking for someone professional, organized, and easy to work with, I would absolutely recommend Austin!</p>
+  </blockquote>
+  <div class="testimonial-author">Krystalyn Jensen, Real estate investor · Google review, 5 stars</div>
+</div>

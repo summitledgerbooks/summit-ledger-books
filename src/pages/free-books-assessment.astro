@@ -1,4 +1,5 @@
 ---
+import KrystalynReview from "../components/KrystalynReview.astro";
 import Base from "../layouts/Base.astro";
 import { BOOKING_URL } from "../lib/site";
 
@@ -102,6 +103,10 @@ const faqSchema = {
   <section class="container section-block">
     <h2 class="section-heading" style="text-align: center;">Who it's for</h2>
     <p class="section-prose" style="max-width: 46rem; margin-left: auto; margin-right: auto;">This assessment is for rental investors and landlords, flippers, contractors and trades, and service businesses. If your books live in QuickBooks Online or in spreadsheets, I can review them. I'm based in Kaysville, Utah, and I work with clients across Utah and the US. Everything is remote.</p>
+  </section>
+
+  <section class="container section-block">
+    <KrystalynReview class="testimonial-card--lead" />
   </section>
 
   <section class="container section-block">

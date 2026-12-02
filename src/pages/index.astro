@@ -3,6 +3,7 @@ import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import { getCollection } from "astro:content";
 import headshot from "../assets/images/austin-headshot.png";
+import KrystalynReview from "../components/KrystalynReview.astro";
 import { ASSESSMENT_URL, BOOKING_URL, GOOGLE_PROFILE_URL, PROADVISOR_URL } from "../lib/site";
 import homeFaq from "../lib/schema/schema-home-faq.json";
 
@@ -237,6 +238,7 @@ const faqs = homeFaq.mainEntity;
       <a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google · 7 reviews</a>
     </p>
     <div class="testimonial-grid">
+      <KrystalynReview class="testimonial-card--lead" />
       <div class="testimonial-card">
         <div class="testimonial-stars">★★★★★</div>
         <blockquote class="testimonial-quote">"It'd be hard to find someone with a higher work ethic than Austin! He is genuine, consistent, growth-oriented, selfless, and serviceable. You will not regret working with Austin!"</blockquote>
