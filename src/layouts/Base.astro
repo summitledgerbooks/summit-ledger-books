@@ -8,7 +8,7 @@ import footerLogo from "../assets/images/logo.png";
 import badgeQboLevel2 from "../assets/images/badge-qbo-level-2.png";
 import badgeQboPayroll from "../assets/images/badge-qbo-payroll.png";
 import heroBanner from "../assets/images/background-banner.jpg";
-import { BOOKING_URL, GOOGLE_PROFILE_URL, PROADVISOR_URL } from "../lib/site";
+import { ASSESSMENT_URL, BOOKING_URL, GOOGLE_PROFILE_URL, PROADVISOR_URL } from "../lib/site";
 import { businessSchema } from "../lib/business";
 
 interface Props {
@@ -83,7 +83,10 @@ const sortedServices = allServices.sort((a, b) => a.data.order - b.data.order);
           <li><a href="/blog/" aria-current={path.startsWith("/blog") ? "page" : undefined}>Blog</a></li>
           <li><a href="/contact/" aria-current={path === "/contact" ? "page" : undefined}>Contact</a></li>
           <li class="nav-templates-mobile"><a href="/templates/" aria-current={path === "/templates" ? "page" : undefined}>Templates</a></li>
-          <li><a class="btn btn-primary nav-book" href={BOOKING_URL}>Book a Free Call</a></li>
+          <li class="nav-actions">
+            <a class="btn btn-primary nav-book" href={ASSESSMENT_URL}>Get a Free Audit</a>
+            <a class="btn btn-outline nav-book-secondary" href={BOOKING_URL}>Book a Call</a>
+          </li>
         </ul>
       </div>
     </header>
@@ -150,7 +153,10 @@ const sortedServices = allServices.sort((a, b) => a.data.order - b.data.order);
             </p>
             <div class="footer-cta">
               <p style="font-size: 0.875rem; margin-bottom: var(--space-sm);">Ready to get organized?</p>
-              <a href={BOOKING_URL} class="btn btn-primary">Book a Free Call</a>
+              <div class="cta-pair">
+                <a href={ASSESSMENT_URL} class="btn btn-primary">Get a Free Audit</a>
+                <a href={BOOKING_URL} class="btn btn-outline">Book a Call</a>
+              </div>
             </div>
           </div>
         </div>
@@ -163,7 +169,8 @@ const sortedServices = allServices.sort((a, b) => a.data.order - b.data.order);
 
     {bookingBar && (
       <div class="booking-bar" id="booking-bar">
-        <a class="btn btn-primary" href={BOOKING_URL}>Book a Free Call</a>
+        <a class="btn btn-primary" href={ASSESSMENT_URL}>Get a Free Audit</a>
+        <a class="btn btn-outline" href={BOOKING_URL}>Book a Call</a>
       </div>
     )}
 
@@ -180,9 +187,10 @@ const sortedServices = allServices.sort((a, b) => a.data.order - b.data.order);
       }
       // Mobile dropdown toggle
       const dropdown = document.querySelector(".nav-dropdown > a");
-      if (dropdown && window.innerWidth <= 768) {
+      const mobileNav = window.matchMedia("(max-width: 64rem)");
+      if (dropdown) {
         dropdown.addEventListener("click", (e) => {
-          if (window.innerWidth <= 768) {
+          if (mobileNav.matches) {
             e.preventDefault();
             dropdown.parentElement?.classList.toggle("open");
           }

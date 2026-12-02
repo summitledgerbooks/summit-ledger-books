@@ -1,4 +1,5 @@
 export const BOOKING_URL = "https://cal.com/summit-ledger-books/consultation";
+export const ASSESSMENT_URL = "/free-books-assessment/";
 export const GOOGLE_PROFILE_URL = "https://share.google/stdNUiJ9pPhlHABRA";
 export const PROADVISOR_URL =
   "https://proadvisor.intuit.com/app/accountant/search?searchId=summitledgerbooks";

@@ -1,5 +1,5 @@
 ---
-import { BOOKING_URL } from "../lib/site";
+import { ASSESSMENT_URL, BOOKING_URL } from "../lib/site";
 
 interface Props {
   text: string;
@@ -9,5 +9,8 @@ const { text } = Astro.props;
 
 <aside class="mid-cta">
   <p>{text}</p>
-  <a class="btn btn-primary" href={BOOKING_URL}>Book a Free Call</a>
+  <div class="cta-pair">
+    <a class="btn btn-primary" href={ASSESSMENT_URL}>Get a Free Audit</a>
+    <a class="btn btn-outline" href={BOOKING_URL}>Book a Call</a>
+  </div>
 </aside>
