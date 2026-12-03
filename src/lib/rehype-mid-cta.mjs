@@ -27,9 +27,9 @@ function ctaNode(text) {
             tagName: "a",
             properties: {
               className: ["btn", "btn-primary"],
-              href: "/free-books-assessment/",
+              href: "https://cal.com/summit-ledger-books/assessment-setup",
             },
-            children: [{ type: "text", value: "Get a Free Audit" }],
+            children: [{ type: "text", value: "Book a free assessment" }],
           },
           {
             type: "element",

@@ -7,7 +7,7 @@
       "name": "Are you a CPA? Do you file tax returns?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. I'm a bookkeeper and Certified QuickBooks Online ProAdvisor. I prepare tax-ready books and supporting schedules and work directly with your CPA, who files the return. If you need a CPA, I can refer you."
+        "text": "No. I'm a bookkeeper and a Certified QuickBooks Online ProAdvisor, Level 2, with QuickBooks Payroll certification. I prepare CPA-ready books. I don't file tax returns. If you need a CPA, I can refer you."
       }
     },
     {
@@ -15,7 +15,7 @@
       "name": "How much does bookkeeping cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Real estate plans start at $150 a month for one property or one flip in a single entity, $500 for 2 to 7 properties, several flips a year, or multiple entities, and $1,200 for 8 or more properties, active portfolios, short-term rentals, and development projects. Construction and contractor bookkeeping is quoted after a free call. Catch-up work is a flat fee starting at $600. Billing is month to month."
+        "text": "Monthly bookkeeping packages give you a rough estimate. Starter starts at $150 per month, Growth starts at $500 per month, and Premium starts at $1,200 per month. After a free books assessment, I tailor the quote to your actual books. The assessment is free, and you keep the written findings whether or not you hire me."
       }
     },
     {
@@ -47,7 +47,7 @@
       "name": "My books are months behind. Can you still help?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. I work through the backlog first, at a flat fee based on how many months are behind, then move you into the monthly close."
+        "text": "Yes. I work through the backlog first, then move you into the monthly close. Catch-up work is based on your monthly bookkeeping fee for each month the books are behind, then adjusted for how complex the accounts are. The final number is set after the free books assessment."
       }
     }
   ]

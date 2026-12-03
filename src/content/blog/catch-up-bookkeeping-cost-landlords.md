@@ -1,6 +1,6 @@
 ---
 title: "How Much Does Catch-Up Bookkeeping Cost for Landlords?"
-description: "What drives the cost of catch-up bookkeeping for rental properties, what Summit Ledger Books charges, and how to lower the price before you start."
+description: "What drives the cost of catch-up bookkeeping for rental properties, how Summit Ledger Books sets the quote, and how to lower the price before you start."
 date: 2026-11-18
 tags: ["catch-up bookkeeping", "landlords", "rental properties", "pricing"]
 draft: false
@@ -8,7 +8,7 @@ draft: false
 
 If you're months (or years) behind on your rental property books, the first question is usually "how bad is this going to be?" The second is "what's it going to cost to fix?"
 
-I'll answer both: what actually drives the price of catch-up bookkeeping, what I charge at Summit Ledger Books, and what you can do before the project starts to keep the cost down. No mystery pricing.
+I'll answer both: what actually drives the price of catch-up bookkeeping, how I set the quote at Summit Ledger Books, and what you can do before the project starts to keep the cost down.
 
 ## What Catch-Up Bookkeeping Actually Involves
 
@@ -23,37 +23,31 @@ Catch-up bookkeeping means rebuilding your records for a period that was never p
 
 If the chart of accounts is a mess or several LLCs share one bank account, cleanup comes first. The full scope is on my [catch-up bookkeeping](/services/catch-up-bookkeeping/) page.
 
-## What Summit Ledger Books Charges
+## How I Set the Catch-Up Quote
 
-Catch-up projects are priced by how far back the records go and how many transactions there are. These are the ranges on my [pricing page](/pricing/):
-
-| Backlog | Price | Notes |
-| --- | --- | --- |
-| 1 to 2 months | $600 – $1,200 | One-time project fee |
-| 3 to 6 months | $1,500 – $2,500 | One-time project fee |
-| 6 to 12+ months | $3,000+ | Custom quote after review |
+Catch-up work is based on your monthly bookkeeping fee for each month the books are behind, then adjusted for how complex the accounts are. The final number is set after a [free books assessment](/free-books-assessment/).
 
 A few details:
 
-- **It's a flat fee, not hourly.** You know the number before work starts.
-- **Payment terms:** pay in full upfront, or 50% at the start and 50% when the project is done.
-- **QuickBooks isn't included.** The subscription is billed separately. I can help you enroll through my ProAdvisor access, which may qualify you for preferred pricing.
+- You know the number before work starts. I quote it on the assessment review call, as a project fee separate from ongoing monthly bookkeeping.
+- Monthly bookkeeping packages start at $150, $500, or $1,200 per month, then I tailor the monthly fee to your actual books. That tailored monthly fee is what the catch-up quote is built from.
+- QuickBooks isn't included. The subscription is billed separately. I can help you enroll through my ProAdvisor access, which may qualify you for preferred pricing.
 
-Where you land within a range depends on the cost drivers below.
+The cost drivers below are what make one backlog take more work than another, and what can move the complexity adjustment up or down.
 
 ## What Drives the Cost
 
 ### 1. How far back you need to go
 
-More months means more statements, more transactions, and more reconciliations. It's the biggest single factor, which is why my pricing tiers are based on it.
+More months means more statements, more transactions, and more reconciliations. It is also the main input in the quote, because the fee uses your monthly bookkeeping rate for each month behind.
 
 ### 2. Transaction volume
 
-Ten transactions a month and two hundred a month are very different projects even over the same period. Short-term rentals usually have more volume than long-term rentals because of frequent payouts, cleaning fees, and supply runs.
+Ten transactions a month and two hundred a month are very different projects even over the same period. Short-term rentals usually have more volume than long-term rentals because of frequent payouts, cleaning fees, and supply runs. Volume also feeds into the monthly fee the catch-up quote is built from.
 
 ### 3. Number of properties and entities
 
-Each property needs its transactions tagged correctly. Each LLC needs its own set of books. If several entities share one bank account, untangling them takes time. See [bookkeeping across multiple LLCs](/blog/bookkeeping-multiple-llcs/) for why that matters.
+Each property needs its transactions tagged correctly. Each LLC needs its own set of books. If several entities share one bank account, untangling them takes time, and that complexity is part of the adjustment. See [bookkeeping across multiple LLCs](/blog/bookkeeping-multiple-llcs/) for why that matters.
 
 ### 4. How complete your records are
 
@@ -100,10 +94,10 @@ The cheapest catch-up is the one you never need again. After the backlog is clea
 ## FAQ
 
 **Is catch-up bookkeeping a one-time fee?**
-Yes. My catch-up projects are billed as a flat project fee, separate from any monthly bookkeeping.
+Yes. Catch-up is quoted as a project fee, separate from any monthly bookkeeping, after the free books assessment. You know the number before work starts.
 
-**Why is 6 to 12+ months a custom quote?**
-Backlogs that long vary a lot in volume and complexity, so I review your records before quoting.
+**How do you set the catch-up price?**
+The quote is based on your monthly bookkeeping fee for each month the books are behind, then adjusted for how complex the accounts are. The final number is set after the free books assessment. I don't publish a fixed catch-up range.
 
 **Will my CPA be able to use the results?**
 That's the goal. You get profit and loss statements and balance sheets for each period, and your CPA can work from them directly.
@@ -113,4 +107,4 @@ Yes. Tell me the deadline and I'll scope the project around it.
 
 ## Get a Real Number
 
-Every backlog is different, and the fastest way to know where you'll land is to look at it together. [Book a free call](/contact/) and I'll go over how far behind you are, what records you have, and what a realistic quote looks like.
+Every backlog is different, and the fastest way to know where you'll land is to look at it together. [Book a free assessment](https://cal.com/summit-ledger-books/assessment-setup) and I'll go over how far behind you are, what records you have, and what a realistic quote looks like.

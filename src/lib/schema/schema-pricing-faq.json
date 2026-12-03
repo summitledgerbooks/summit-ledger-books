@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you set the price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The packages give you a rough estimate. Starter starts at $150 per month, Growth starts at $500 per month, and Premium starts at $1,200 per month. After a free books assessment, I tailor the quote to your transaction volume, bank and credit card accounts, and loans. Payroll, bill pay, invoicing, and sales tax filings can add to the quote when you need them. If you need 1099 prep, it's included in the monthly fee and spread through the year. If you don't need it, it isn't part of your fee. I'll give you that quote on the 30-minute review call, before any paid work starts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the books assessment free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The 10-minute setup call, the written findings, and the 30-minute review call are free, whether or not you hire me. You keep the written findings either way."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does monthly bookkeeping include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every package includes monthly transaction categorization, bank and credit card reconciliation, a profit and loss statement, a balance sheet, and email support. Growth and Premium add multi-property or multi-entity reporting, accounts payable and receivable, rent roll reconciliation, and tax prep support. Premium also includes a property-level P&L review with variance notes, a 15-minute check-in call each month, same-day priority support, depreciation schedule maintenance, and payroll support. If you need 1099 prep, it's included in your monthly fee and spread through the year, rather than billed all at once at year end. If you don't need it, it isn't part of your fee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my books are behind?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Catch-up work is based on your monthly bookkeeping fee for each month the books are behind, then adjusted for how complex the accounts are. The final number is set after the free books assessment. I work through the backlog first, then move you into the monthly close if you want ongoing help."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to hire you after the assessment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The written findings are yours to keep. You can do the work yourself, take them to someone else, or hire me."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the quote include a QuickBooks subscription or tax filing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "QuickBooks Online subscription fees are billed separately. I can help you enroll through my ProAdvisor access, which may qualify you for preferred pricing. I don't file tax returns. I prepare the books your CPA needs and answer their questions directly."
+      }
+    }
+  ]
+}

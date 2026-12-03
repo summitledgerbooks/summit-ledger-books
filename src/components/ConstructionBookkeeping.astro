@@ -1,5 +1,5 @@
 ---
-import { BOOKING_URL, GOOGLE_PROFILE_URL, PROADVISOR_URL } from "../lib/site";
+import { ASSESSMENT_URL, GOOGLE_PROFILE_URL, PROADVISOR_URL } from "../lib/site";
 import constructionSchema from "../lib/schema/schema-construction-page.json";
 
 const faq = constructionSchema["@graph"].find((node) => node["@type"] === "FAQPage");
@@ -16,15 +16,15 @@ const questions = faq && "mainEntity" in faq ? faq.mainEntity : [];
       <span>Construction &amp; Contractor Bookkeeping</span>
     </nav>
     <h1 class="article-title">Know which jobs made money before the next bid goes out</h1>
-    <p class="measure" style="font-size: 1.0625rem;">I'm Austin Adams, a Certified QuickBooks Online ProAdvisor in Kaysville. I set up job costing in QuickBooks Online, track progress billing and retainage, and close your books by the 10th, so you see profit on each job every month.</p>
+    <p class="measure" style="font-size: 1.0625rem;">I'm Austin Adams, a Certified QuickBooks Online ProAdvisor, Level 2, in Kaysville. I set up job costing in QuickBooks Online, track progress billing and retainage, and close your books by the 10th, so you see profit on each job every month.</p>
     <div class="hero-actions" style="margin-top: var(--space-6);">
-      <a class="btn-hero" href={BOOKING_URL}>Book a free call</a>
+      <a class="btn-hero" href={ASSESSMENT_URL}>Book a free assessment</a>
       <a class="btn-hero-secondary" href="/templates/">Get the Contractor Job Costing Workbook</a>
     </div>
     <p class="hero-trust">
       <a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google (8 reviews)</a>
       · <a href={PROADVISOR_URL} rel="noopener">Certified QuickBooks Online ProAdvisor, Level 2</a>
-      · QuickBooks Payroll certified
+      · QuickBooks Payroll certification
     </p>
   </div>
 </div>
@@ -51,7 +51,7 @@ const questions = faq && "mainEntity" in faq ? faq.mainEntity : [];
       <p><strong>Progress billing and change orders.</strong> I invoice by percentage complete or by milestone straight from the job's estimate in QuickBooks Online, and I track approved change orders so they get billed.</p>
       <p><strong>Retainage.</strong> I track retainage you're owed by customers and retainage you're holding from subcontractors, by job, so you know what's due back when each job closes out.</p>
       <p><strong>Subcontractor payments and 1099s.</strong> I collect W-9s before the first payment, track what each subcontractor is paid during the year, and prepare 1099-NEC forms for January.</p>
-      <p><strong>Payroll by job.</strong> As a QuickBooks Payroll-certified ProAdvisor, I run payroll and tie hours to jobs, so labor shows up in job costs instead of overhead.</p>
+      <p><strong>Payroll by job.</strong> With QuickBooks Payroll certification, I run payroll and tie hours to jobs, so labor shows up in job costs instead of overhead.</p>
       <p><strong>Construction loans and draws.</strong> For builders and developers carrying construction loans, I reconcile draws and track cost-to-complete by project. See <a href="/services/development-project-tracking/">Development Project Tracking</a>.</p>
 
       <h2>Who I work with</h2>
@@ -83,7 +83,7 @@ const questions = faq && "mainEntity" in faq ? faq.mainEntity : [];
 
       <h2>Start with the workbook, or hand me the books</h2>
       <p>If you're running a few jobs and want to start yourself, my Contractor Job Costing Workbook tracks budget, costs, and profit per job in a spreadsheet. <a href="/templates/">See templates</a>.</p>
-      <p>When you'd rather have the books done, book a call.</p>
+      <p>When you'd rather have the books done, book a free assessment.</p>
 
       <h2>Questions contractors ask</h2>
     </div>
@@ -99,8 +99,8 @@ const questions = faq && "mainEntity" in faq ? faq.mainEntity : [];
 
     <div class="article-cta">
       <p>Find out which of your jobs made money</p>
-      <p>Book a free call. Tell me how many jobs you have open, and I'll show you what the setup looks like and what it costs.</p>
-      <a href={BOOKING_URL} class="btn btn-primary">Book a free call</a>
+      <p>Book a free assessment. Tell me how many jobs you have open, and I'll show you what the setup looks like and what it costs.</p>
+      <a href={ASSESSMENT_URL} class="btn btn-primary">Book a free assessment</a>
       <p style="margin-top: var(--space-md);">or call <a href="tel:+13854502276">385-450-2276</a></p>
     </div>
 
@@ -111,7 +111,7 @@ const questions = faq && "mainEntity" in faq ? faq.mainEntity : [];
 
   <aside class="service-sidecard">
     <p class="service-promise">Books closed by the 10th</p>
-    <a class="btn btn-primary" href={BOOKING_URL}>Book a free call</a>
+    <a class="btn btn-primary" href={ASSESSMENT_URL}>Book a free assessment</a>
   </aside>
 </div>
 

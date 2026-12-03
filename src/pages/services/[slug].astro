@@ -4,7 +4,7 @@ import Base from "../../layouts/Base.astro";
 import { getCollection, render } from "astro:content";
 import ConstructionBookkeeping from "../../components/ConstructionBookkeeping.astro";
 import SyncDiagram from "../../components/SyncDiagram.astro";
-import { BOOKING_URL, SERVICE_STARTING_PRICE } from "../../lib/site";
+import { ASSESSMENT_URL, BOOKING_URL, SERVICE_STARTING_PRICE } from "../../lib/site";
 
 export async function getStaticPaths() {
   const services = await getCollection("services");
@@ -17,6 +17,9 @@ export async function getStaticPaths() {
 const { service } = Astro.props;
 const { Content } = await render(service);
 const startingPrice = SERVICE_STARTING_PRICE[service.id];
+const isCatchUp = service.id === "catch-up-bookkeeping";
+const useAssessmentCta = isCatchUp || service.id === "portfolio-bookkeeping";
+const ctaHref = useAssessmentCta ? ASSESSMENT_URL : BOOKING_URL;
 const isConstruction = service.id === "construction-bookkeeping";
 const pageSeoTitle = isConstruction
   ? "Construction & Contractor Bookkeeping in Utah | Summit Ledger"
@@ -82,7 +85,7 @@ const breadcrumbSchema = {
       <a href="/services/" class="article-back">&larr; All Services</a>
       <h1 class="article-title">{service.data.title}</h1>
       <p class="measure" style="font-size: 1.0625rem;">{service.data.description}</p>
-      <a class="btn btn-hero" href={BOOKING_URL}>Book a Free Call</a>
+      <a class="btn btn-hero" href={ctaHref}>{useAssessmentCta ? "Book a free assessment" : "Book a Free Call"}</a>
     </div>
   </div>
 
@@ -108,10 +111,16 @@ const breadcrumbSchema = {
     </div>
 
     <aside class="service-inline-cta mid-cta">
-      {startingPrice && <p class="service-price-label">Starting at</p>}
-      {startingPrice && <p class="service-price">{startingPrice}</p>}
+      {isCatchUp ? (
+        <p class="service-price-label">Quoted after a free assessment</p>
+      ) : startingPrice && (
+        <>
+          <p class="service-price-label">Starts at</p>
+          <p class="service-price">{startingPrice}</p>
+        </>
+      )}
       <p class="service-promise">Books closed by the 10th</p>
-      <a class="btn btn-primary" href={BOOKING_URL}>Book a free call</a>
+      <a class="btn btn-primary" href={ctaHref}>{useAssessmentCta ? "Book a free assessment" : "Book a free call"}</a>
     </aside>
 
     {relatedPosts.length > 0 && (
@@ -135,7 +144,7 @@ const breadcrumbSchema = {
 
     <div class="article-cta">
       <p>Ready to get started?</p>
-      <a href={BOOKING_URL} class="btn btn-primary">Book a Free Consultation</a>
+      <a href={ctaHref} class="btn btn-primary">{useAssessmentCta ? "Book a free assessment" : "Book a Free Consultation"}</a>
     </div>
 
     <div class="article-footer">
@@ -144,10 +153,16 @@ const breadcrumbSchema = {
     </div>
 
     <aside class="service-sidecard">
-      {startingPrice && <p class="service-price-label">Starting at</p>}
-      {startingPrice && <p class="service-price">{startingPrice}</p>}
+      {isCatchUp ? (
+        <p class="service-price-label">Quoted after a free assessment</p>
+      ) : startingPrice && (
+        <>
+          <p class="service-price-label">Starts at</p>
+          <p class="service-price">{startingPrice}</p>
+        </>
+      )}
       <p class="service-promise">Books closed by the 10th</p>
-      <a class="btn btn-primary" href={BOOKING_URL}>Book a free call</a>
+      <a class="btn btn-primary" href={ctaHref}>{useAssessmentCta ? "Book a free assessment" : "Book a free call"}</a>
     </aside>
   </div>
 

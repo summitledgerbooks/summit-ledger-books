@@ -5,51 +5,7 @@ import Base from "../layouts/Base.astro";
 import badgeQboLevel2 from "../assets/images/badge-qbo-level-2.png";
 import badgeQboPayroll from "../assets/images/badge-qbo-payroll.png";
 import { BOOKING_URL, PROADVISOR_URL } from "../lib/site";
-
-const faqs = [
-  {
-    question: "Is it really free?",
-    answer:
-      "Yes. The setup call, the written audit, and the review call are free. If you want help, I'll quote that work after the review.",
-  },
-  {
-    question: "How long does it take?",
-    answer:
-      "The setup call is 10 minutes. You'll have the written audit within 2 to 3 business days after I get access.",
-  },
-  {
-    question: "I'm not on QuickBooks. Can you still review my books?",
-    answer:
-      "Yes. Spreadsheets are fine. If we work together later, I usually keep the books in QuickBooks Online.",
-  },
-  {
-    question: "How is the quote calculated?",
-    answer:
-      "Based on your transaction volume, and whether you need catch-up work, monthly bookkeeping, or both. Monthly plans start at $150 a month. See pricing.",
-  },
-  {
-    question: "Do I have to hire you?",
-    answer: "No. The audit is yours either way.",
-  },
-  {
-    question: "Are you a CPA?",
-    answer:
-      "No. I'm a bookkeeper and a Certified QuickBooks Online ProAdvisor, Level 2, with QuickBooks Payroll certification. I prepare the books your CPA needs.",
-  },
-];
-
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map((item) => ({
-    "@type": "Question",
-    name: item.question,
-    acceptedAnswer: {
-      "@type": "Answer",
-      text: item.answer,
-    },
-  })),
-};
+import assessmentFaq from "../lib/schema/schema-assessment-faq.json";
 ---
 
 <Base
@@ -59,7 +15,7 @@ const faqSchema = {
   <section class="hero">
     <div class="container">
       <h1>I'll review your books for free and write down what to fix</h1>
-      <p>I'm Austin Adams, a Certified QuickBooks Online ProAdvisor, Level 2, with QuickBooks Payroll certification. On a quick 10-minute setup call, we'll get me read-only QuickBooks Online access or your spreadsheets. Within 2 to 3 business days I'll send a written audit of what to fix or improve, then walk you through it on a 30-minute call. If you want help with the work, I'll quote it based on your transaction volume.</p>
+      <p>I'm Austin Adams, a Certified QuickBooks Online ProAdvisor, Level 2, with QuickBooks Payroll certification. On a quick 10-minute setup call, we'll get me read-only QuickBooks Online access or your spreadsheets. Within 2 to 3 business days I'll send a written audit of what to fix or improve, then walk you through it on a 30-minute call. If you want help with the work, I'll tailor the quote to your books.</p>
       <div class="hero-actions">
         <a href="#book" class="btn-hero">Get my free audit</a>
       </div>
@@ -74,9 +30,9 @@ const faqSchema = {
       <li>A review of your QuickBooks Online file or spreadsheets</li>
       <li>A written audit of what to fix or improve, within 2 to 3 business days</li>
       <li>A 30-minute call to walk through the findings</li>
-      <li>A quote for cleanup or monthly bookkeeping if you want help, based on your transaction volume</li>
+      <li>A quote for catch-up work, monthly bookkeeping, or both, if you want help</li>
     </ul>
-    <p class="section-prose measure-narrow" style="margin-top: var(--space-lg);">Monthly bookkeeping plans start at $150 a month. See <a href="/pricing/">pricing</a> for current starting rates.</p>
+    <p class="section-prose measure-narrow" style="margin-top: var(--space-lg);">Starter starts at $150 per month, Growth starts at $500 per month, and Premium starts at $1,200 per month. After the free books assessment, I'll tailor the quote to your actual books. See <a href="/pricing/">pricing</a>.</p>
   </section>
 
   <section class="container section-block">
@@ -120,14 +76,10 @@ const faqSchema = {
   <section class="container section-block">
     <h2>Questions I hear about the assessment</h2>
     <div class="faq-static">
-      {faqs.map((item) => (
+      {assessmentFaq.mainEntity.map((item) => (
         <div>
-          <h3>{item.question}</h3>
-          {item.question === "How is the quote calculated?" ? (
-            <p>Based on your transaction volume, and whether you need catch-up work, monthly bookkeeping, or both. Monthly plans start at $150 a month. See <a href="/pricing/">pricing</a>.</p>
-          ) : (
-            <p>{item.answer}</p>
-          )}
+          <h3>{item.name}</h3>
+          <p>{item.acceptedAnswer.text}</p>
         </div>
       ))}
     </div>
@@ -160,5 +112,5 @@ const faqSchema = {
     </div>
   </section>
 
-  <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(assessmentFaq)} />
 </Base>

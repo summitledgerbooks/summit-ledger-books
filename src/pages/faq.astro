@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import CtaSidecard from "../components/CtaSidecard.astro";
-import { BOOKING_URL } from "../lib/site";
+import { ASSESSMENT_URL } from "../lib/site";
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -60,7 +60,7 @@ const faqSchema = {
       "name": "How is pricing determined?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Monthly bookkeeping is priced based on the number of properties or entities you have, the volume of transactions, and the complexity of your books. Plans start at $150/month. See my pricing page for full details. If you're not sure which tier fits, I'll talk through it on the consultation call and give you a clear number before anything starts."
+        "text": "The packages give you a rough estimate. Starter starts at $150 per month, Growth starts at $500 per month, and Premium starts at $1,200 per month. After a free books assessment, I tailor the quote to your transaction volume, bank and credit card accounts, and loans. Payroll, bill pay, invoicing, and sales tax filings can add to the quote when you need them. If you need 1099 prep, it's included in your monthly fee and spread through the year, rather than billed all at once at year end. If you don't need it, it isn't part of your fee. See the pricing page for the full breakdown. I'll give you that quote on the review call, before any paid work starts."
       }
     },
     {
@@ -68,7 +68,15 @@ const faqSchema = {
       "name": "What affects my monthly cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The main factors are transaction volume, number of bank and credit card accounts, how many properties or entities I'm tracking, and whether you need extras like accounts payable and receivable, rent roll reconciliation, or payroll support. The more complexity involved, the higher the tier. There are no surprise fees once your plan is set."
+        "text": "The monthly quote is based on how many transactions you have each month, how many bank and credit card accounts I reconcile, and how many loans I track. Payroll support, bill pay, invoicing, and sales tax filings can add to the quote when you need them. If you need 1099 prep, it's included in your monthly fee and spread through the year, rather than billed all at once at year end. If you don't need it, it isn't part of your fee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my books are behind?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Catch-up work is based on your monthly bookkeeping fee for each month the books are behind, then adjusted for how complex the accounts are. The final number is set after the free books assessment."
       }
     },
     {
@@ -84,7 +92,7 @@ const faqSchema = {
       "name": "Do you handle payroll?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Payroll support is included in the Premium plan and available as an add-on for Growth clients. I help property management companies and development firms process payroll, track hours, and make sure payroll taxes are calculated correctly. I don't run payroll software independently; I work within QuickBooks Online or alongside your existing payroll provider."
+        "text": "Payroll support is included in the Premium plan and available when needed. I help property management companies and development firms process payroll, track hours, and make sure payroll taxes are calculated correctly. I don't run payroll software independently; I work within QuickBooks Online or alongside your existing payroll provider."
       }
     },
     {
@@ -155,12 +163,17 @@ const faqSchema = {
 
       <details class="faq-item">
         <summary class="faq-question"><h2>How is pricing determined?</h2></summary>
-        <div class="faq-answer"><p>Monthly bookkeeping is priced based on the number of properties or entities you have, the volume of transactions, and the complexity of your books. Plans start at $150/month. See my <a href="/pricing/">pricing page</a> for full details. If you're not sure which tier fits, I'll talk through it on the consultation call and give you a clear number before anything starts.</p></div>
+        <div class="faq-answer"><p>The packages give you a rough estimate. Starter starts at $150 per month, Growth starts at $500 per month, and Premium starts at $1,200 per month. After a free books assessment, I tailor the quote to your transaction volume, bank and credit card accounts, and loans. Payroll, bill pay, invoicing, and sales tax filings can add to the quote when you need them. If you need 1099 prep, it's included in your monthly fee and spread through the year, rather than billed all at once at year end. If you don't need it, it isn't part of your fee. See the <a href="/pricing/">pricing page</a> for the full breakdown. I'll give you that quote on the review call, before any paid work starts.</p></div>
       </details>
 
       <details class="faq-item">
         <summary class="faq-question"><h2>What affects my monthly cost?</h2></summary>
-        <div class="faq-answer"><p>The main factors are transaction volume, number of bank and credit card accounts, how many properties or entities I'm tracking, and whether you need extras like accounts payable and receivable, rent roll reconciliation, or payroll support. The more complexity involved, the higher the tier. There are no surprise fees once your plan is set.</p></div>
+        <div class="faq-answer"><p>The monthly quote is based on how many transactions you have each month, how many bank and credit card accounts I reconcile, and how many loans I track. Payroll support, bill pay, invoicing, and sales tax filings can add to the quote when you need them. If you need 1099 prep, it's included in your monthly fee and spread through the year, rather than billed all at once at year end. If you don't need it, it isn't part of your fee.</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-question"><h2>What if my books are behind?</h2></summary>
+        <div class="faq-answer"><p>Catch-up work is based on your monthly bookkeeping fee for each month the books are behind, then adjusted for how complex the accounts are. The final number is set after the free books assessment.</p></div>
       </details>
 
       <details class="faq-item">
@@ -170,7 +183,7 @@ const faqSchema = {
 
       <details class="faq-item">
         <summary class="faq-question"><h2>Do you handle payroll?</h2></summary>
-        <div class="faq-answer"><p>Payroll support is included in the Premium plan and available as an add-on for Growth clients. I help property management companies and development firms process payroll, track hours, and make sure payroll taxes are calculated correctly. I don't run payroll software independently; I work within QuickBooks Online or alongside your existing payroll provider.</p></div>
+        <div class="faq-answer"><p>Payroll support is included in the Premium plan and available when needed. I help property management companies and development firms process payroll, track hours, and make sure payroll taxes are calculated correctly. I don't run payroll software independently; I work within QuickBooks Online or alongside your existing payroll provider.</p></div>
       </details>
 
       <details class="faq-item">
@@ -191,14 +204,14 @@ const faqSchema = {
     </div>
     </div>
 
-    <CtaSidecard />
+    <CtaSidecard assessmentOnly />
   </div>
 
   <section class="cta-band" style="margin-top: var(--space-24);">
     <div class="container">
       <h2>Still have questions?</h2>
-      <p class="measure-narrow mx-auto" style="margin-bottom: var(--space-md);">Book a free call and ask me directly.</p>
-      <a href={BOOKING_URL} class="btn btn-primary">Book a Free Call</a>
+      <p class="measure-narrow mx-auto" style="margin-bottom: var(--space-md);">Book a free assessment and ask me directly.</p>
+      <a href={ASSESSMENT_URL} class="btn btn-primary">Book a free assessment</a>
     </div>
   </section>
 
