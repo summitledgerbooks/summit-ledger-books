@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a rent roll?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A rent roll is a live list of your units and leases that shows the current state of your portfolio's income. At a minimum it should include the property address and unit number, tenant name, lease start and end dates, monthly rent, the security deposit collected, and whether the tenant is current, has a credit, or is past due. More detailed rolls also note concessions, renewals, and vacancies."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is rent roll reconciliation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rent roll reconciliation is the monthly check that the rent your rent roll says you charged matches the rent recorded in your books and deposited in the bank. You pull expected income from the rent roll, compare it to rent deposits in QuickBooks, and document every difference. That difference might be a late payment, a partial payment, a vacancy, a concession, or a recording error. Each one needs an entry."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I reconcile rent payments with bank deposits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with expected income from the rent roll, usually rent due times occupied units, and compare it to the rent deposits in QuickBooks and the bank. If a tenant paid short, that difference sits as accounts receivable until it is collected. Vacant units show up as income you did not collect. Late fees and other extra charges need to appear in the books too. Do this every month so a small short payment does not run for months unnoticed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a rent roll include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At minimum, include the property address and unit number, tenant name, lease start and end date, monthly rent amount, security deposit collected, and the current balance. More detailed rent rolls also include move-in dates, lease type (month-to-month or fixed), concessions or rent abatements, and notes on upcoming renewals or vacancies. The roll should also make vacant units easy to see, because a vacant unit is revenue you are not collecting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What tools can I use for rent roll reconciliation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Some property management software, including AppFolio, Buildium, and Rent Manager, can generate a rent roll automatically. If you self-manage, a well-organized spreadsheet is fine as long as you update it consistently. Treat it as a live document, not something you assemble once a year when a lender asks. Your bookkeeper should be able to request the rent roll at any time and tie it to the books without a big cleanup."
+      }
+    }
+  ]
+}

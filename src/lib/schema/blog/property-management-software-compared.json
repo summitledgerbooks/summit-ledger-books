@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which property management software integrates with QuickBooks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DoorLoop, OwnerRez, Hostaway, TenantCloud, and Guesty document a QuickBooks Online connection on their own sites. DoorLoop syncs one way from DoorLoop into QuickBooks Online, not QuickBooks Desktop. OwnerRez's connection is a premium feature that pushes bookings, payments, and deposits into QuickBooks Online. Hostaway turns reservations into invoices and expenses into bills in QuickBooks Online. TenantCloud syncs income, expenses, and liabilities one way into QuickBooks Online. Guesty's help center says you can connect QuickBooks directly to Guesty Accounting through Guesty Connect, that new reservations can sync one way from Guesty to QuickBooks through Zapier, and that new QuickBooks purchases can sync into Guesty as expenses. AppFolio has no native, direct QuickBooks integration; teams move the data by exporting from AppFolio and recording journal entries in QuickBooks, or by using a third-party connector."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does AppFolio sync with QuickBooks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AppFolio has no native, direct QuickBooks integration; teams move the data by exporting from AppFolio and recording journal entries in QuickBooks, or by using a third-party connector. It has its own built-in accounting with a full general ledger. That matters if your CPA or bookkeeper works in QuickBooks. AppFolio is built more for larger portfolios and professional property managers, often 50 or more units."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is QuickBooks enough for property management, or do I need both?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "QuickBooks Online is bookkeeping software, not a full property management platform. It does not replace tools that handle leases, tenant communication, maintenance, and rent collection. Most investors end up with both: a property management tool for operations and QuickBooks Online for the books. Where a connection is documented by the vendor, DoorLoop's is a one-way sync into QuickBooks Online, not a two-way sync and not QuickBooks Desktop."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which property management software has a two-way sync with QuickBooks Online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "None of the platforms in this comparison describe a two-way QuickBooks sync on their own current sites. DoorLoop's help center says the sync is one way, from DoorLoop into QuickBooks Online, and that it does not work with QuickBooks Desktop. OwnerRez pushes bookings, payments, and deposits into QuickBooks Online. Hostaway sends reservations and expenses into QuickBooks Online. TenantCloud's sync is one way into QuickBooks Online. Guesty describes a Guesty Connect connection, a one-way reservation sync to QuickBooks through Zapier, and a purchase sync from QuickBooks into Guesty, not a two-way ledger sync."
+      }
+    }
+  ]
+}
