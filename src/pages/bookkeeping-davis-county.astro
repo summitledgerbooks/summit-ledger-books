@@ -1,5 +1,7 @@
 ---
+import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
+import countyPhoto from "../assets/services/davis-county-bookkeeping.jpg";
 import { BOOKING_URL } from "../lib/site";
 ---
 
@@ -16,16 +18,17 @@ import { BOOKING_URL } from "../lib/site";
   <section class="container section-block">
     <div class="two-col-section">
       <div>
-        <h2 class="section-heading">Local Bookkeeping for Davis County Investors</h2>
+        <h2>Local Bookkeeping for Davis County Investors</h2>
         <p>Summit Ledger Books is a Kaysville real estate bookkeeper working with investors throughout Davis County, including Layton, Bountiful, Farmington, Centerville, Clearfield, Syracuse, and Clinton. I understand the local rental market and the financial complexity that comes with managing properties along the Wasatch Front.</p>
         <p>Whether you own a handful of rental properties in Layton or manage a portfolio of units across Bountiful and Farmington, my <a href="/services/">bookkeeping services</a> are built for how real estate investors actually operate.</p>
       </div>
       <div>
-        <img
-          src="/assets/davis-county-bookkeeping.jpg"
+        <Image
+          src={countyPhoto}
           alt="Bookkeeping services in Davis County, Utah for real estate investors"
-          width="600"
-          height="400"
+          widths={[480, 800, 1400]}
+          sizes="(min-width: 48rem) 36rem, 100vw"
+          format="webp"
           loading="eager"
           style="border-radius: var(--radius-md); width: 100%; height: auto; object-fit: cover;"
         />
@@ -35,7 +38,7 @@ import { BOOKING_URL } from "../lib/site";
 
   <section class="outcome-band">
     <div class="container">
-      <h2 class="section-heading" style="text-align: center; color: var(--color-navy);">What I Handle for Davis County Clients</h2>
+      <h2>What I Handle for Davis County Clients</h2>
       <div class="card-grid" style="margin-top: var(--space-lg);">
         <a href="/services/portfolio-bookkeeping/" class="card card-link">
           <h3>Rental Property Bookkeeping</h3>
@@ -73,12 +76,12 @@ import { BOOKING_URL } from "../lib/site";
           <span class="card-arrow">Learn more &rarr;</span>
         </a>
       </div>
-      <p style="text-align: center; margin-top: var(--space-lg);"><a href="/services/">View all services &rarr;</a></p>
+      <p style="margin-top: var(--space-lg);"><a href="/services/">View all services &rarr;</a></p>
     </div>
   </section>
 
   <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">Why Davis County Clients Choose Me</h2>
+    <h2>Why Davis County Clients Choose Me</h2>
     <div class="why-grid">
       <div class="why-item">
         <h3>Based in Kaysville</h3>
@@ -100,8 +103,8 @@ import { BOOKING_URL } from "../lib/site";
   </section>
 
   <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">Communities I Serve in Davis County</h2>
-    <p style="text-align: center; color: var(--color-text-muted); max-width: 42rem; margin: 0 auto var(--space-lg);">I work with real estate investors and property managers throughout Davis County, including:</p>
+    <h2>Communities I Serve in Davis County</h2>
+    <p class="measure" style="color: var(--color-text-muted); margin-bottom: var(--space-lg);">I work with real estate investors and property managers throughout Davis County, including:</p>
     <div class="location-grid">
       <span class="location-tag">Kaysville</span>
       <span class="location-tag">Layton</span>
@@ -119,19 +122,21 @@ import { BOOKING_URL } from "../lib/site";
   </section>
 
   <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">From the Blog</h2>
-    <p style="text-align: center; color: var(--color-text-muted); margin-bottom: var(--space-lg);">Practical guidance for real estate investors managing rental properties.</p>
-    <div class="article-related-links" style="justify-content: center; gap: var(--space-lg); flex-wrap: wrap;">
+    <h2>From the Blog</h2>
+    <p style="color: var(--color-text-muted); margin-bottom: var(--space-lg);">Practical guidance for real estate investors managing rental properties.</p>
+    <div class="article-related-links">
       <a href="/blog/chart-of-accounts-rental-properties/">How to Set Up a Chart of Accounts &rarr;</a>
       <a href="/blog/real-estate-bookkeeping-mistakes/">5 Bookkeeping Mistakes Investors Make &rarr;</a>
       <a href="/blog/month-end-close-checklist/">Month-End Close Checklist &rarr;</a>
     </div>
   </section>
 
-  <section class="container" style="text-align: center; padding-bottom: var(--space-xl);">
-    <h2 class="section-heading">Ready to get your books in order?</h2>
-    <p style="color: var(--color-text-muted); margin-bottom: var(--space-lg);">Schedule a free consultation and I'll walk through your portfolio, your current bookkeeping setup, and what getting organized looks like.</p>
-    <a href={BOOKING_URL} class="btn btn-primary">Book a Free Call</a>
+  <section class="cta-band">
+    <div class="container">
+      <h2>Ready to get your books in order?</h2>
+      <p class="measure-narrow mx-auto" style="margin-bottom: var(--space-lg);">Schedule a free consultation and I'll walk through your portfolio, your current bookkeeping setup, and what getting organized looks like.</p>
+      <a href={BOOKING_URL} class="btn btn-primary">Book a Free Call</a>
+    </div>
   </section>
 
 </Base>

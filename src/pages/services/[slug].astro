@@ -1,7 +1,9 @@
 ---
+import { Image } from "astro:assets";
 import Base from "../../layouts/Base.astro";
 import { getCollection, render } from "astro:content";
 import ConstructionBookkeeping from "../../components/ConstructionBookkeeping.astro";
+import SyncDiagram from "../../components/SyncDiagram.astro";
 import { BOOKING_URL, SERVICE_STARTING_PRICE } from "../../lib/site";
 
 export async function getStaticPaths() {
@@ -79,20 +81,23 @@ const breadcrumbSchema = {
     <div class="container">
       <a href="/services/" class="article-back">&larr; All Services</a>
       <h1 class="article-title">{service.data.title}</h1>
-      <p style="color: rgba(255, 255, 255, 0.85); max-width: 42rem; font-size: 1.05rem;">{service.data.description}</p>
+      <p class="measure" style="font-size: 1.0625rem;">{service.data.description}</p>
       <a class="btn btn-hero" href={BOOKING_URL}>Book a Free Call</a>
     </div>
   </div>
 
   <div class="container service-layout">
     <div>
-    {service.data.image && (
+    {service.id === "systems-integration" ? (
+      <SyncDiagram />
+    ) : service.data.image && (
       <div class="service-hero-image">
-        <img
+        <Image
           src={service.data.image}
           alt={service.data.imageAlt || service.data.title}
-          width="800"
-          height="450"
+          widths={[480, 800, 1400]}
+          sizes="(min-width: 64rem) 46rem, 100vw"
+          format="webp"
           loading="eager"
         />
       </div>

@@ -1,7 +1,10 @@
 ---
+import { Image } from "astro:assets";
 import KrystalynReview from "../components/KrystalynReview.astro";
 import Base from "../layouts/Base.astro";
-import { BOOKING_URL } from "../lib/site";
+import badgeQboLevel2 from "../assets/images/badge-qbo-level-2.png";
+import badgeQboPayroll from "../assets/images/badge-qbo-payroll.png";
+import { BOOKING_URL, PROADVISOR_URL } from "../lib/site";
 
 const faqs = [
   {
@@ -65,19 +68,19 @@ const faqSchema = {
   </section>
 
   <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">What you get</h2>
-    <ul class="outcome-list" style="max-width: 40rem; margin: 0 auto;">
+    <h2>What you get</h2>
+    <ul class="outcome-list measure-narrow">
       <li>A 10-minute setup call to get access to your books</li>
       <li>A review of your QuickBooks Online file or spreadsheets</li>
       <li>A written audit of what to fix or improve, within 2 to 3 business days</li>
       <li>A 30-minute call to walk through the findings</li>
       <li>A quote for cleanup or monthly bookkeeping if you want help, based on your transaction volume</li>
     </ul>
-    <p class="section-prose" style="max-width: 40rem; margin: var(--space-lg) auto 0;">Monthly bookkeeping plans start at $150 a month. See <a href="/pricing/">pricing</a> for current starting rates.</p>
+    <p class="section-prose measure-narrow" style="margin-top: var(--space-lg);">Monthly bookkeeping plans start at $150 a month. See <a href="/pricing/">pricing</a> for current starting rates.</p>
   </section>
 
   <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">How it works</h2>
+    <h2>How it works</h2>
     <div class="steps">
       <div class="step">
         <div>
@@ -101,8 +104,8 @@ const faqSchema = {
   </section>
 
   <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">Who it's for</h2>
-    <p class="section-prose" style="max-width: 46rem; margin-left: auto; margin-right: auto;">This assessment is for rental investors and landlords, flippers, contractors and trades, and service businesses. If your books live in QuickBooks Online or in spreadsheets, I can review them. I'm based in Kaysville, Utah, and I work with clients across Utah and the US. Everything is remote.</p>
+    <h2>Who it's for</h2>
+    <p class="section-prose measure">This assessment is for rental investors and landlords, flippers, contractors and trades, and service businesses. If your books live in QuickBooks Online or in spreadsheets, I can review them. I'm based in Kaysville, Utah, and I work with clients across Utah and the US. Everything is remote.</p>
   </section>
 
   <section class="container section-block">
@@ -110,13 +113,13 @@ const faqSchema = {
   </section>
 
   <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">What I need from you</h2>
-    <p class="section-prose" style="max-width: 46rem; margin-left: auto; margin-right: auto;">Read-only access to your QuickBooks Online file (I'll walk you through the invite on the setup call; I can see the books but can't change them), or copies of your spreadsheets. The books don't have to be caught up. That's the point of the assessment. I don't file tax returns. I'm a bookkeeper. I prepare the books your CPA needs.</p>
+    <h2>What I need from you</h2>
+    <p class="section-prose measure">Read-only access to your QuickBooks Online file (I'll walk you through the invite on the setup call; I can see the books but can't change them), or copies of your spreadsheets. The books don't have to be caught up. That's the point of the assessment. I don't file tax returns. I'm a bookkeeper. I prepare the books your CPA needs.</p>
   </section>
 
   <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">Questions I hear about the assessment</h2>
-    <div class="faq-static" style="margin: 0 auto;">
+    <h2>Questions I hear about the assessment</h2>
+    <div class="faq-static">
       {faqs.map((item) => (
         <div>
           <h3>{item.question}</h3>
@@ -131,8 +134,15 @@ const faqSchema = {
   </section>
 
   <section id="book" class="container section-block">
-    <h2 class="section-heading">Book your free setup call</h2>
-    <p class="section-prose" style="max-width: 46rem;">Pick a time below. Please book at least a day ahead. You'll get a confirmation with the Zoom link. If the scheduler doesn't load, <a href="https://cal.com/summit-ledger-books/assessment-setup">book the setup call here</a>.</p>
+    <h2>Book your free setup call</h2>
+    <p class="section-prose measure">Pick a time below. Please book at least a day ahead. You'll get a confirmation with the Zoom link. If the scheduler doesn't load, <a href="https://cal.com/summit-ledger-books/assessment-setup">book the setup call here</a>.</p>
+    <div class="badge-row badge-row--inline" style="margin-bottom: var(--space-6);">
+      <a href={PROADVISOR_URL} rel="noopener">
+        <Image src={badgeQboLevel2} alt="Certified QuickBooks Online ProAdvisor, Level 2" class="badge-img" width={56} height={56} densities={[1, 2]} />
+      </a>
+      <Image src={badgeQboPayroll} alt="QuickBooks Payroll certification" class="badge-img" width={56} height={56} densities={[1, 2]} />
+      <a href={PROADVISOR_URL} rel="noopener" class="badge-verify">Verify my ProAdvisor listing &rarr;</a>
+    </div>
     <div id="my-cal-inline" class="cal-inline-embed"></div>
     <script is:inline>
       (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
@@ -144,8 +154,10 @@ const faqSchema = {
       });
       Cal("ui", { hideEventTypeDetails: false, layout: "month_view" });
     </script>
-    <p class="section-prose" style="max-width: 46rem; margin-top: var(--space-lg);">Email <a href="mailto:austin@summitledgerbooks.com">austin@summitledgerbooks.com</a> or call <a href="tel:+13854502276">385-450-2276</a>.</p>
-    <p class="section-prose" style="max-width: 46rem;">Not ready for an audit? <a href={BOOKING_URL}>Book a call</a> to talk through your situation first.</p>
+    <div class="mid-cta measure" style="margin-bottom: 0;">
+      <p>Rather talk it through first?</p>
+      <p class="section-prose" style="margin: 0;">Email <a href="mailto:austin@summitledgerbooks.com">austin@summitledgerbooks.com</a>, call <a href="tel:+13854502276">385-450-2276</a>, or <a href={BOOKING_URL}>book a call</a> before committing to the audit.</p>
+    </div>
   </section>
 
   <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />

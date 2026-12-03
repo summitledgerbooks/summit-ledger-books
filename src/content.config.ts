@@ -23,16 +23,17 @@ const blog = defineCollection({
 
 const services = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/services" }),
-  schema: z.object({
-    title: z.string(),
-    seoTitle: z.string().max(60).optional(),
-    description: z.string(),
-    shortDescription: z.string(),
-    image: z.string().optional(),
-    imageAlt: z.string().optional(),
-    relatedPosts: z.array(z.string()).default([]),
-    order: z.number(),
-  }),
+  schema: ({ image }) =>
+    z.object({
+      title: z.string(),
+      seoTitle: z.string().max(60).optional(),
+      description: z.string(),
+      shortDescription: z.string(),
+      image: image().optional(),
+      imageAlt: z.string().optional(),
+      relatedPosts: z.array(z.string()).default([]),
+      order: z.number(),
+    }),
 });
 
 export const collections = { blog, services };

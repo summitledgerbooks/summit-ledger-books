@@ -2,6 +2,8 @@
 title: "Accounts Payable & Receivable"
 description: "Track rent collection, vendor payments, contractor invoices, and maintenance expenses across your real estate portfolio."
 shortDescription: "Track rent collection, vendor payments, contractor invoices, and maintenance expenses across your portfolio."
+image: "../../assets/services/accounts-payable-receivable.jpg"
+imageAlt: "Desk with invoices, charts, and a calculator for AP and AR work"
 relatedPosts: ["rent-roll-reconciliation", "month-end-close-checklist", "security-deposits-bookkeeping"]
 order: 5
 ---

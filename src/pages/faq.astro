@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import CtaSidecard from "../components/CtaSidecard.astro";
 import { BOOKING_URL } from "../lib/site";
 
 const faqSchema = {
@@ -115,9 +116,10 @@ const faqSchema = {
 ---
 
 <Base title="FAQ" description="Common questions about real estate bookkeeping with Summit Ledger Books: pricing, onboarding, multiple LLCs, short-term rentals, and your CPA.">
-  <div class="container">
-    <h1 class="section-heading">Frequently Asked Questions</h1>
-    <p style="color: var(--color-text-muted); margin-bottom: var(--space-xl); max-width: 42rem;">Answers to the questions I hear most often. If something isn't covered here, feel free to <a href="/contact/">reach out</a>.</p>
+  <div class="container service-layout">
+    <div>
+    <h1>Frequently Asked Questions</h1>
+    <p style="margin-bottom: var(--space-xl); max-width: 42rem;">Answers to the questions I hear most often. If something isn't covered here, feel free to <a href="/contact/">reach out</a>.</p>
 
     <div class="faq-list">
 
@@ -187,12 +189,18 @@ const faqSchema = {
       </details>
 
     </div>
+    </div>
 
-    <div style="text-align: center; margin-top: var(--space-xl);">
-      <p style="color: var(--color-text-muted); margin-bottom: var(--space-md);">Still have questions? Let's talk.</p>
+    <CtaSidecard />
+  </div>
+
+  <section class="cta-band" style="margin-top: var(--space-24);">
+    <div class="container">
+      <h2>Still have questions?</h2>
+      <p class="measure-narrow mx-auto" style="margin-bottom: var(--space-md);">Book a free call and ask me directly.</p>
       <a href={BOOKING_URL} class="btn btn-primary">Book a Free Call</a>
     </div>
-  </div>
+  </section>
 
   <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 </Base>

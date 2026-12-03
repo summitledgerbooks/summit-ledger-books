@@ -2,7 +2,7 @@
 title: "Systems & Integration"
 description: "QuickBooks systems work from a software engineer: sync cleanup, automated reporting, data migration, and spreadsheet rescue for investors."
 shortDescription: "When AppFolio, Buildium, or Stessa won't reconcile with QuickBooks, I fix the pipeline. Sync cleanup, automated reports, and spreadsheet rescue."
-image: "/assets/property-management-bookkeeping.jpg"
+image: "../../assets/services/property-management-bookkeeping.jpg"
 imageAlt: "Connecting property management software and QuickBooks for real estate investors"
 relatedPosts: ["property-management-software-compared", "real-estate-bookkeeping-mistakes", "rent-roll-reconciliation"]
 order: 2

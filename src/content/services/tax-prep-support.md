@@ -2,6 +2,8 @@
 title: "Tax Preparation Support"
 description: "I organize your real estate financials and work with your CPA to prepare Schedule E filings, depreciation schedules, and entity-level reporting."
 shortDescription: "I organize your real estate financials and work with your CPA on Schedule E filings, depreciation schedules, and entity-level reporting."
+image: "../../assets/services/tax-prep-support.jpg"
+imageAlt: "Organized tax documents and schedules prepared for a CPA"
 relatedPosts: ["tax-season-tips", "books-for-cash-out-refinance", "reading-rental-property-pnl"]
 order: 4
 ---

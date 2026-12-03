@@ -13,14 +13,13 @@ const [featured, ...rest] = posts;
 
 <Base title="Blog" description="Real estate bookkeeping tips, rental property tax advice, and financial insights for investors, property managers, and developers from Summit Ledger Books.">
   <div class="container">
-    <h1 class="section-heading">Blog</h1>
+    <h1>Blog</h1>
     <p style="color: var(--color-text-muted); margin-bottom: var(--space-xl); max-width: 42rem;">Practical guidance on real estate bookkeeping, taxes, and keeping your portfolio finances in order.</p>
 
     <div class="blog-layout">
       <div class="blog-main">
         {featured && (
           <a href={`/blog/${featured.id}/`} class="featured-post" data-tags={featured.data.tags.join(",")}>
-            <div class="featured-label">Latest</div>
             <h2 class="featured-post-title">{featured.data.title}</h2>
             <p class="featured-post-desc">{featured.data.description}</p>
             <div class="featured-post-meta">

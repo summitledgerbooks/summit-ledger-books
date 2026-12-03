@@ -3,7 +3,9 @@ import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import { getCollection } from "astro:content";
 import headshot from "../assets/images/austin-headshot.png";
-import KrystalynReview from "../components/KrystalynReview.astro";
+import heroBanner from "../assets/images/background-banner.jpg";
+import badgeQboLevel2 from "../assets/images/badge-qbo-level-2.png";
+import badgeQboPayroll from "../assets/images/badge-qbo-payroll.png";
 import { ASSESSMENT_URL, BOOKING_URL, GOOGLE_PROFILE_URL, PROADVISOR_URL } from "../lib/site";
 import homeFaq from "../lib/schema/schema-home-faq.json";
 
@@ -16,32 +18,28 @@ const faqs = homeFaq.mainEntity;
 ---
 
 <Base seoTitle="Real Estate & Construction Bookkeeper in Kaysville, UT" description="Certified QuickBooks Online ProAdvisor for Utah real estate investors, property managers, and contractors. Books closed by the 10th. Plans from $150/month.">
-  <section class="hero">
+  <section class="hero hero--photo">
+    <Image src={heroBanner} alt="" class="hero-bg" width={1920} densities={[1, 2]} loading="eager" fetchpriority="high" />
     <div class="container">
-      <span class="eyebrow eyebrow--on-dark">Kaysville, Utah · Certified QuickBooks Online ProAdvisor, Level 2</span>
-      <h1>Bookkeeping for Utah real estate and construction businesses</h1>
-      <p>I'm Austin Adams, a software engineer and Certified QuickBooks Online ProAdvisor in Kaysville. I keep monthly books for investors, property managers, builders, and trade contractors, with profit by property or by job and reports by the 10th.</p>
-      <div class="hero-actions">
-        <a href={ASSESSMENT_URL} class="btn-hero">Get a Free Audit</a>
-        <a href={BOOKING_URL} class="btn-hero-secondary">Book a Call</a>
-        <a href="/pricing/" class="btn-hero-secondary">See which plan fits</a>
+      <div class="hero-panel">
+        <h1>Bookkeeping for Utah real estate and construction businesses</h1>
+        <p>I'm Austin Adams, a software engineer and Certified QuickBooks Online ProAdvisor in Kaysville. I keep monthly books for investors, property managers, builders, and trade contractors, with profit by property or by job and reports by the 10th.</p>
+        <div class="hero-actions">
+          <a href={ASSESSMENT_URL} class="btn-hero">Get a Free Audit</a>
+          <a href={BOOKING_URL} class="btn-hero-secondary">Book a Call</a>
+        </div>
+        <p class="hero-trust">
+          <a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google (8 reviews)</a>
+          · <a href={PROADVISOR_URL} rel="noopener">Certified QuickBooks Online ProAdvisor, Level 2</a>
+          · Plans from $150/month
+        </p>
       </div>
-      <p class="hero-trust">
-        <a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google (8 reviews)</a>
-        · <a href={PROADVISOR_URL} rel="noopener">Certified QuickBooks Online ProAdvisor, Level 2</a>
-        · Plans from $150/month
-      </p>
     </div>
   </section>
 
   <section class="container section-block">
-    <h2 class="section-heading">What Summit Ledger Books does</h2>
-    <p class="section-prose" style="max-width: 46rem;">Summit Ledger Books is a bookkeeping firm in Kaysville, Utah, run by Austin Adams, a Certified QuickBooks Online ProAdvisor (Level 2). I keep monthly books in QuickBooks Online for real estate investors, property managers, developers, builders, and trade contractors: reconciliations, profit by property or by job, job costing, and CPA-ready reports. Plans start at $150 a month.</p>
-  </section>
-
-  <section class="container section-block">
-    <h2 class="section-heading">Messy books look different in every business</h2>
-    <ul class="problem-list" style="max-width: 40rem;">
+    <h2>Messy books look different in every business</h2>
+    <ul class="problem-list measure-narrow">
       <li>Personal and business expenses mixed together</li>
       <li>No visibility into profit by property or by job</li>
       <li>AppFolio, Buildium, or Stessa reports that never match QuickBooks</li>
@@ -49,32 +47,11 @@ const faqs = homeFaq.mainEntity;
       <li>Subcontractor W-9s missing when January's 1099 deadline hits</li>
       <li>Scrambling to pull records together at tax time</li>
     </ul>
-    <p class="section-prose" style="max-width: 46rem; margin-top: var(--space-lg);">When the books run months behind, the only numbers you trust live in a spreadsheet. That's the file a lender asks about at refinance time, and the pile your CPA asks for in March.</p>
-  </section>
-
-  <section class="amber-band">
-    <div class="container">
-      <h2 class="section-heading" style="text-align: center;">When AppFolio and QuickBooks disagree, I find out why</h2>
-      <div class="why-grid">
-        <div class="why-item">
-          <h3>A software engineer on your books</h3>
-          <p>I spent my career building data systems, where a number that doesn't tie out is a bug you trace to the cause. I treat a reconciliation that won't balance the same way.</p>
-        </div>
-        <div class="why-item">
-          <h3>Certified QuickBooks Online ProAdvisor, Level 2</h3>
-          <p>I hold Intuit's QuickBooks Online ProAdvisor Level 2 certification and the QuickBooks Payroll certification, and I keep both current. <a href={PROADVISOR_URL} rel="noopener">Verify my ProAdvisor listing</a>.</p>
-        </div>
-        <div class="why-item">
-          <h3>Sync fixes that hold</h3>
-          <p>When your property management or job-management software reports different numbers than QuickBooks, I fix the connection between them so next month's reports match too.</p>
-        </div>
-      </div>
-      <p style="text-align: center; margin-top: var(--space-lg);"><a href="/services/systems-integration/" style="color: var(--color-navy); font-weight: 600;">See Systems &amp; Integration services &rarr;</a></p>
-    </div>
+    <p class="section-prose measure" style="margin-top: var(--space-lg);">When the books run months behind, the only numbers you trust live in a spreadsheet. That's the file a lender asks about at refinance time, and the pile your CPA asks for in March.</p>
   </section>
 
   <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">What I handle</h2>
+    <h2>What I handle</h2>
     <div class="card-grid">
       <a href="/services/portfolio-bookkeeping/" class="card card-link">
         <h3>Rental property bookkeeping</h3>
@@ -112,50 +89,77 @@ const faqs = homeFaq.mainEntity;
         <span class="card-arrow">Learn more &rarr;</span>
       </a>
     </div>
-    <p style="text-align: center; margin-top: var(--space-lg);"><a href="/services/">View all services &rarr;</a></p>
+    <p style="margin-top: var(--space-lg);"><a href="/services/">View all services &rarr;</a></p>
   </section>
 
-  <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">What you get each month</h2>
-    <ul class="outcome-list" style="max-width: 40rem; margin: 0 auto;">
-      <li>Bank and credit card reconciliations, matched to your actual statements</li>
-      <li>A chart of accounts built for how your business runs (by property, entity, or job)</li>
-      <li>Monthly profit and loss statement and balance sheet</li>
-      <li>Profit by property or by job</li>
-      <li>An owner snapshot summary</li>
-    </ul>
-  </section>
-
-  <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">How it works</h2>
-    <div class="steps">
-      <div class="step">
+  <section class="band">
+    <div class="container">
+      <h2>How it works</h2>
+      <div class="how-grid">
         <div>
-          <h3>Free call</h3>
-          <p>Tell me how many properties, entities, or active jobs you have and what state the books are in.</p>
+          <div class="steps">
+            <div class="step">
+              <div>
+                <h3>Free call</h3>
+                <p>Tell me how many properties, entities, or active jobs you have and what state the books are in.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h3>Setup</h3>
+                <p>I connect your accounts in QuickBooks Online, set up the chart of accounts, and clear any backlog first. Most clients are fully set up within two weeks.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h3>Monthly close</h3>
+                <p>I categorize transactions weekly, close the books by the 10th, and send your reports.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3>Then, every month, you get</h3>
+          <ul class="outcome-list">
+            <li>Bank and credit card reconciliations, matched to your actual statements</li>
+            <li>A chart of accounts built for how your business runs (by property, entity, or job)</li>
+            <li>Monthly profit and loss statement and balance sheet</li>
+            <li>Profit by property or by job</li>
+            <li>An owner snapshot summary</li>
+          </ul>
         </div>
       </div>
-      <div class="step">
-        <div>
-          <h3>Setup</h3>
-          <p>I connect your accounts in QuickBooks Online, set up the chart of accounts, and clear any backlog first. Most clients are fully set up within two weeks.</p>
-        </div>
-      </div>
-      <div class="step">
-        <div>
-          <h3>Monthly close</h3>
-          <p>I categorize transactions weekly, close the books by the 10th, and send your reports.</p>
-        </div>
+      <div class="cta-pair" style="margin-top: var(--space-lg);">
+        <a href={ASSESSMENT_URL} class="btn btn-primary">Get a Free Audit</a>
+        <a href={BOOKING_URL} class="btn btn-outline">Book a Call</a>
       </div>
     </div>
-    <div class="cta-pair cta-pair--center">
-      <a href={ASSESSMENT_URL} class="btn btn-primary">Get a Free Audit</a>
-      <a href={BOOKING_URL} class="btn btn-outline">Book a Call</a>
+  </section>
+
+  <section class="container section-block">
+    <h2>Why clients work with me</h2>
+    <div class="why-grid">
+      <div class="why-item">
+        <h3>A software engineer on your books</h3>
+        <p>I spent my career building data systems, where a number that doesn't tie out is a bug you trace to the cause. When AppFolio or Buildium reports different numbers than QuickBooks, I fix the connection between them so next month's reports match too. <a href={PROADVISOR_URL} rel="noopener">Verify my ProAdvisor listing</a>.</p>
+      </div>
+      <div class="why-item">
+        <h3>The 10th, every month</h3>
+        <p>Your books close and your reports arrive by the 10th without you chasing anyone.</p>
+      </div>
+      <div class="why-item">
+        <h3>You work with me directly</h3>
+        <p>The person who answers your email is the person who reconciled your accounts. When your CPA has questions at tax time, they ask me.</p>
+      </div>
+      <div class="why-item">
+        <h3>Real estate and construction are the specialty</h3>
+        <p>I know the Schedule E lines and rent rolls, and I know job costing, retainage, and draw schedules. You won't be explaining your business to a generalist.</p>
+      </div>
     </div>
   </section>
 
   <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">What it costs</h2>
+    <h2>What it costs</h2>
     <div class="data-table-wrap">
       <table class="data-table">
         <thead>
@@ -194,125 +198,98 @@ const faqs = homeFaq.mainEntity;
         </tbody>
       </table>
     </div>
-    <p style="text-align: center; color: var(--color-text-muted);">QuickBooks subscription billed separately. <a href="/pricing/">Full pricing</a></p>
+    <p style="color: var(--color-ink-muted);">QuickBooks subscription billed separately. <a href="/pricing/">Full pricing &rarr;</a></p>
   </section>
 
-  <section class="why-band">
+  <section class="band">
     <div class="container">
-      <h2 class="section-heading" style="text-align: center; color: var(--color-navy);">Why clients work with me</h2>
-      <div class="why-grid">
-        <div class="why-item">
-          <h3>You work with me directly</h3>
-          <p>The person who answers your email is the person who reconciled your accounts.</p>
+      <h2>Who you'll work with</h2>
+      <div class="founder-section">
+        <div class="founder-text">
+          <p>I'm a software engineer and Certified QuickBooks Online ProAdvisor in Kaysville, Utah. I started Summit Ledger Books because investors and contractors kept telling me the same story: software that doesn't match the books, spreadsheets nobody trusts, and a bookkeeper who shrugs at both. When you work with Summit Ledger Books, you work with me, every month.</p>
+          <a href="/about/">Read my story &rarr;</a>
+          <div class="badge-row badge-row--inline">
+            <a href={PROADVISOR_URL} rel="noopener">
+              <Image src={badgeQboLevel2} alt="Certified QuickBooks Online ProAdvisor, Level 2" class="badge-img" width={56} height={56} densities={[1, 2]} />
+            </a>
+            <Image src={badgeQboPayroll} alt="QuickBooks Payroll certification" class="badge-img" width={56} height={56} densities={[1, 2]} />
+            <a href={PROADVISOR_URL} rel="noopener" class="badge-verify">Verify my ProAdvisor listing &rarr;</a>
+          </div>
         </div>
-        <div class="why-item">
-          <h3>The 10th, every month</h3>
-          <p>Your books close and your reports arrive by the 10th without you chasing anyone.</p>
+        <Image src={headshot} alt="Austin Adams, founder of Summit Ledger Books" class="founder-photo" width={224} height={224} densities={[1, 2]} />
+      </div>
+      <p style="margin-top: var(--space-lg);">
+        <a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google · 8 reviews</a>
+      </p>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+          <blockquote class="testimonial-quote">"I wasn't sure where to begin or how to get everything organized, but Austin made the entire process incredibly easy. [...] If you're looking for someone professional, organized, and easy to work with, I would absolutely recommend Austin!"</blockquote>
+          <div class="testimonial-author">Krystalyn Jensen, Real estate investor · Google review, 5 stars</div>
         </div>
-        <div class="why-item">
-          <h3>Files your CPA can work from</h3>
-          <p>I build QuickBooks files organized by property, entity, or job, with supporting schedules. When your CPA has questions at tax time, they ask me.</p>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"It'd be hard to find someone with a higher work ethic than Austin! He is genuine, consistent, growth-oriented, selfless, and serviceable. You will not regret working with Austin!"</blockquote>
+          <div class="testimonial-author">Google review, 5 stars</div>
         </div>
-        <div class="why-item">
-          <h3>Real estate and construction are the specialty</h3>
-          <p>I know the Schedule E lines and rent rolls, and I know job costing, retainage, and draw schedules. You won't be explaining your business to a generalist.</p>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"Can't say enough good things! They will take a lot of stress off your plate."</blockquote>
+          <div class="testimonial-author">Google review, 5 stars</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"You couldn't ask for a more professional, personable, honest, and straight-forward guy to work with!"</blockquote>
+          <div class="testimonial-author">Google review, 5 stars</div>
         </div>
       </div>
     </div>
   </section>
 
   <section class="container section-block">
-    <div class="founder-section">
-      <Image src={headshot} alt="Austin Adams, founder of Summit Ledger Books" class="founder-photo" width={224} height={224} densities={[1, 2]} />
-      <div class="founder-text">
-        <h2 class="section-heading" style="margin-bottom: var(--space-md);">Hi, I'm Austin Adams.</h2>
-        <p>I'm a software engineer and Certified QuickBooks Online ProAdvisor in Kaysville, Utah. I started Summit Ledger Books because investors and contractors kept telling me the same story: software that doesn't match the books, spreadsheets nobody trusts, and a bookkeeper who shrugs at both. When you work with Summit Ledger Books, you work with me, every month.</p>
-        <a href="/about/">Read my story &rarr;</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">What clients say</h2>
-    <p style="text-align: center;">
-      <a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google · 8 reviews</a>
-    </p>
-    <div class="testimonial-grid">
-      <KrystalynReview class="testimonial-card--lead" />
-      <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <blockquote class="testimonial-quote">"It'd be hard to find someone with a higher work ethic than Austin! He is genuine, consistent, growth-oriented, selfless, and serviceable. You will not regret working with Austin!"</blockquote>
-        <div class="testimonial-author">Google review, 5 stars</div>
-      </div>
-      <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <blockquote class="testimonial-quote">"Can't say enough good things! They will take a lot of stress off your plate."</blockquote>
-        <div class="testimonial-author">Google review, 5 stars</div>
-      </div>
-      <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <blockquote class="testimonial-quote">"You couldn't ask for a more professional, personable, honest, and straight-forward guy to work with!"</blockquote>
-        <div class="testimonial-author">Google review, 5 stars</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">From the Blog</h2>
-    <p style="text-align: center; color: var(--color-text-muted); margin-bottom: var(--space-lg);">Practical guidance on real estate bookkeeping, tax preparation, and portfolio management.</p>
+    <h2>From the blog</h2>
     <div class="card-grid">
       {recentPosts.map((post) => (
         <a href={`/blog/${post.id}/`} class="card card-link">
-          <h3 style="font-size: 1.05rem;">{post.data.title}</h3>
+          <h3>{post.data.title}</h3>
           <p>{post.data.description}</p>
           <span class="card-arrow">Read more &rarr;</span>
         </a>
       ))}
     </div>
-    <p style="text-align: center; margin-top: var(--space-lg);"><a href="/blog/">View all posts &rarr;</a></p>
+    <p style="margin-top: var(--space-lg);"><a href="/blog/">View all posts &rarr;</a></p>
   </section>
 
   <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">Questions I hear most</h2>
-    <div class="faq-static">
+    <h2>Questions I hear most</h2>
+    <div class="faq-list">
       {faqs.map((item) => (
-        <div>
-          <h3>{item.name}</h3>
-          <p>{item.acceptedAnswer.text}</p>
-          {item.name === "Do you work with contractors and trades?" && (
-            <p><a href="/services/construction-bookkeeping/">Construction &amp; contractor bookkeeping</a></p>
-          )}
-        </div>
+        <details class="faq-item">
+          <summary class="faq-question"><h3>{item.name}</h3></summary>
+          <div class="faq-answer">
+            <p>{item.acceptedAnswer.text}</p>
+            {item.name === "Do you work with contractors and trades?" && (
+              <p style="margin-top: var(--space-sm);"><a href="/services/construction-bookkeeping/">Construction &amp; contractor bookkeeping</a></p>
+            )}
+          </div>
+        </details>
       ))}
     </div>
+    <p style="margin-top: var(--space-lg);"><a href="/faq/">More questions and answers &rarr;</a></p>
   </section>
 
-  <section class="container section-block">
-    <h2 class="section-heading" style="text-align: center;">Bookkeeping in Davis and Salt Lake Counties</h2>
-    <p style="text-align: center; color: var(--color-text-muted); max-width: 40rem; margin: 0 auto var(--space-lg);">Based in Kaysville, I keep the books for real estate investors, property managers, builders, and trade contractors along the Wasatch Front.</p>
-    <div class="card-grid">
-      <a href="/bookkeeping-davis-county/" class="card card-link">
-        <h3>Davis County, Kaysville, and Layton</h3>
-        <p>A real estate bookkeeper for rental portfolios in Davis County, including Kaysville, Layton, and the nearby cities along the Wasatch Front.</p>
-        <span class="card-arrow">Davis County bookkeeping &rarr;</span>
-      </a>
-      <a href="/bookkeeping-salt-lake-county/" class="card card-link">
-        <h3>Salt Lake City and Salt Lake County</h3>
-        <p>Property management and real estate bookkeeping for investors and managers in Salt Lake City and across Salt Lake County.</p>
-        <span class="card-arrow">Salt Lake County bookkeeping &rarr;</span>
-      </a>
+  <section class="cta-band">
+    <div class="container">
+      <h2>Ready to get your books in order?</h2>
+      <p class="measure-narrow mx-auto" style="margin-bottom: var(--space-lg);">Get a free audit, or book a call and tell me what you own or build. I'll tell you which plan fits and what it costs.</p>
+      <div class="cta-pair cta-pair--center" style="margin-bottom: var(--space-md);">
+        <a href={ASSESSMENT_URL} class="btn btn-primary">Get a Free Audit</a>
+        <a href={BOOKING_URL} class="btn btn-outline">Book a Call</a>
+      </div>
+      <p>or call <a href="tel:+13854502276">385-450-2276</a></p>
+      <p style="margin-top: var(--space-md);">Serving <a href="/bookkeeping-davis-county/">Davis County</a> and <a href="/bookkeeping-salt-lake-county/">Salt Lake County</a> along the Wasatch Front.</p>
+      <p class="hero-tagline" style="margin-top: var(--space-lg);"><em>I handle the books. You focus on the summit.</em></p>
     </div>
-  </section>
-
-  <section class="container" style="text-align: center; padding-bottom: var(--space-xl);">
-    <h2 class="section-heading">Ready to get your books in order?</h2>
-    <p style="color: var(--color-text-muted); margin-bottom: var(--space-lg);">Get a free audit, or book a call and tell me what you own or build. I'll tell you which plan fits and what it costs.</p>
-    <div class="cta-pair cta-pair--center" style="margin-bottom: var(--space-md);">
-      <a href={ASSESSMENT_URL} class="btn btn-primary">Get a Free Audit</a>
-      <a href={BOOKING_URL} class="btn btn-outline">Book a Call</a>
-    </div>
-    <p style="color: var(--color-text-muted);">or call <a href="tel:+13854502276">385-450-2276</a></p>
-    <p style="margin-top: var(--space-lg); color: var(--color-text-muted);"><em>I handle the books. You focus on the summit.</em></p>
   </section>
 
   <script is:inline type="application/ld+json" set:html={JSON.stringify(homeFaq)} />

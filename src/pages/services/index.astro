@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import CtaSidecard from "../../components/CtaSidecard.astro";
 import { getCollection } from "astro:content";
 import { BOOKING_URL } from "../../lib/site";
 import servicesFaq from "../../lib/schema/schema-services-faq.json";
@@ -21,15 +22,16 @@ const itemListSchema = {
 ---
 
 <Base seoTitle="Real Estate & Construction Bookkeeping Services" description="Monthly QuickBooks Online bookkeeping for rentals, property management, short-term rentals, development, and construction, plus catch-up and sync fixes.">
-  <div class="container">
-    <h1 class="section-heading">Real estate and construction bookkeeping services</h1>
+  <div class="container service-layout">
+    <div>
+    <h1>Real estate and construction bookkeeping services</h1>
     <p style="color: var(--color-text-muted); margin-bottom: var(--space-lg); max-width: 42rem;">I keep the books in QuickBooks Online for real estate investors, property managers, short-term rental hosts, developers, builders, and trade contractors. Every monthly plan includes reconciliations, profit by property, entity, or job, and a close by the 10th. I'm a Certified QuickBooks Online ProAdvisor (Level 2) based in Kaysville, Utah, working with clients remotely.</p>
     <p style="margin-bottom: var(--space-xl);">
       <a href={BOOKING_URL} class="btn btn-primary">Book a free call</a>
       <a href="/pricing/" style="margin-left: var(--space-md);">See pricing</a>
     </p>
 
-    <h2 class="section-heading">Which service fits your situation</h2>
+    <h2>Which service fits your situation</h2>
     <div class="data-table-wrap">
       <table class="data-table">
         <thead>
@@ -84,7 +86,7 @@ const itemListSchema = {
       </table>
     </div>
 
-    <h2 class="section-heading" style="margin-top: var(--space-xl);">Monthly bookkeeping</h2>
+    <h2 style="margin-top: var(--space-xl);">Monthly bookkeeping</h2>
     <ul class="outcome-list">
       <li><strong>Rental property bookkeeping.</strong> Income and expenses by property and entity, monthly reconciliations, and statements for the whole portfolio. <a href="/services/portfolio-bookkeeping/">Learn more</a></li>
       <li><strong>Construction &amp; contractor bookkeeping.</strong> Job costing by phase, WIP schedules, progress billing, retainage, change orders, and subcontractor 1099s. <a href="/services/construction-bookkeeping/">Learn more</a></li>
@@ -93,13 +95,13 @@ const itemListSchema = {
       <li><strong>Development project tracking.</strong> Hard costs, soft costs, land, and carrying costs by project, with draw schedules, construction loan reconciliation, and cost-to-complete reports. <a href="/services/development-project-tracking/">Learn more</a></li>
     </ul>
 
-    <h2 class="section-heading" style="margin-top: var(--space-xl);">Cleanup and systems projects</h2>
+    <h2 style="margin-top: var(--space-xl);">Cleanup and systems projects</h2>
     <ul class="outcome-list">
       <li><strong>Catch-up bookkeeping.</strong> Months or years of backlog brought current at a flat fee: $600–$1,200 for 1–2 months, $1,500–$2,500 for 3–6 months, and from $3,000 for 6–12+ months. <a href="/services/catch-up-bookkeeping/">Learn more</a></li>
       <li><strong>Systems &amp; integration.</strong> I fix the sync between AppFolio, Buildium, or Stessa and QuickBooks, automate recurring reports, migrate data, and rebuild spreadsheets so they agree with the books. <a href="/services/systems-integration/">Learn more</a></li>
     </ul>
 
-    <h2 class="section-heading" style="margin-top: var(--space-xl);">Add-ons</h2>
+    <h2 style="margin-top: var(--space-xl);">Add-ons</h2>
     <ul class="outcome-list">
       <li><strong>Accounts payable &amp; receivable.</strong> Rent collection, vendor bills, subcontractor invoices, and maintenance costs tracked and paid on schedule. Included in Growth. <a href="/services/accounts-payable-receivable/">Learn more</a></li>
       <li><strong>Tax preparation support.</strong> Tax-ready books, Schedule E support, depreciation schedules, and entity-level P&amp;Ls, with direct answers to your CPA's questions. <a href="/services/tax-prep-support/">Learn more</a></li>
@@ -107,9 +109,14 @@ const itemListSchema = {
       <li><strong>Financial reporting.</strong> P&amp;L by property or job, balance sheet, and cash flow statement each month, investor-ready for partners and lenders. <a href="/services/financial-reporting/">Learn more</a></li>
     </ul>
 
-    <!-- My Process -->
-    <h2 class="section-heading" style="margin-top: var(--space-xl);">My Process</h2>
-    <p style="color: var(--color-text-muted); margin-bottom: var(--space-lg); max-width: 42rem;">Every client goes through the same five-step process. It keeps things consistent, thorough, and predictable every month.</p>
+    </div>
+    <CtaSidecard />
+  </div>
+
+  <section class="band" style="margin-top: var(--space-24);">
+    <div class="container">
+    <h2>My Process</h2>
+    <p style="margin-bottom: var(--space-lg); max-width: 42rem;">Every client goes through the same five-step process. It keeps things consistent, thorough, and predictable every month.</p>
 
     <div class="process-list">
       <div class="process-item">
@@ -183,7 +190,7 @@ const itemListSchema = {
     </div>
 
     <!-- How I Work With Your CPA -->
-    <h2 class="section-heading" style="margin-top: var(--space-xl);">How I Work With Your CPA</h2>
+    <h2 style="margin-top: var(--space-xl);">How I Work With Your CPA</h2>
     <div class="cpa-collab">
       <ul>
         <li>I provide your CPA with clean, reconciled books organized by property and entity, so they can move quickly and accurately.</li>
@@ -193,8 +200,11 @@ const itemListSchema = {
       </ul>
     </div>
 
-    <!-- What I Don't Do -->
-    <h2 class="section-heading" style="margin-top: var(--space-xl);">What I Don't Do</h2>
+    </div>
+  </section>
+
+  <div class="container">
+    <h2>What I Don't Do</h2>
     <p style="color: var(--color-text-muted); margin-bottom: var(--space-lg); max-width: 42rem;">These sit outside bookkeeping, and I'll point you to the right professional.</p>
     <div class="no-services">
       <div class="no-service-item">
@@ -243,7 +253,7 @@ const itemListSchema = {
       </div>
     </div>
 
-    <h2 class="section-heading" style="margin-top: var(--space-xl);">Common questions about these services</h2>
+    <h2 style="margin-top: var(--space-xl);">Common questions about these services</h2>
     <div class="faq-static">
       {servicesFaq.mainEntity.map((item) => (
         <div>
@@ -253,12 +263,15 @@ const itemListSchema = {
       ))}
     </div>
 
-    <div style="text-align: center; margin-top: var(--space-xl);">
-      <h2 class="section-heading">Not sure which service fits?</h2>
-      <p style="color: var(--color-text-muted); margin-bottom: var(--space-md);">Book a free call. Tell me what you own or build and how far behind the books are, and I'll recommend a plan and quote it.</p>
+  </div>
+
+  <section class="cta-band" style="margin-top: var(--space-24);">
+    <div class="container">
+      <h2>Not sure which service fits?</h2>
+      <p class="measure-narrow mx-auto" style="margin-bottom: var(--space-md);">Book a free call. Tell me what you own or build and how far behind the books are, and I'll recommend a plan and quote it.</p>
       <a href={BOOKING_URL} class="btn btn-primary">Book a free call</a>
     </div>
-  </div>
+  </section>
 
   <script is:inline type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(servicesFaq)} />

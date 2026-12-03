@@ -2,7 +2,7 @@
 title: "Catch-Up Bookkeeping"
 description: "Behind on your real estate books? I work through months or years of backlog to bring your rental property financials current and organized."
 shortDescription: "Fallen behind on your property records? I'll work through your backlog and bring everything current so you start fresh."
-image: "/assets/bookkeeping-near-me.jpg"
+image: "../../assets/services/bookkeeping-near-me.jpg"
 imageAlt: "Professional catch-up bookkeeping services for rental property owners"
 relatedPosts: ["real-estate-bookkeeping-mistakes", "chart-of-accounts-rental-properties", "tax-season-tips"]
 order: 3

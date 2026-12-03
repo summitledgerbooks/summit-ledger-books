@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import { getCollection, render } from "astro:content";
 import AuthorByline from "../../components/AuthorByline.astro";
 import AuthorBio from "../../components/AuthorBio.astro";
+import CtaSidecard from "../../components/CtaSidecard.astro";
 import { BOOKING_URL } from "../../lib/site";
 import { freeTemplatePosts } from "../../data/templates";
 import FreeTemplatesPromo from "../../components/FreeTemplatesPromo.astro";
@@ -124,9 +125,10 @@ const breadcrumbSchema = {
     </div>
   </div>
 
-  <div class="container">
+  <div class="container service-layout">
+    <div>
     {showToc && (
-      <nav class="toc" aria-label="On this page">
+      <nav class="toc toc--mobile" aria-label="On this page">
         <p class="toc-label">On this page</p>
         <ol>
           {toc.map((heading) => (
@@ -171,6 +173,21 @@ const breadcrumbSchema = {
     <div class="article-footer">
       <a href="/blog/">&larr; Back to all posts</a>
     </div>
+    </div>
+
+    <aside class="blog-aside">
+      {showToc && (
+        <nav class="toc" aria-label="On this page">
+          <p class="toc-label">On this page</p>
+          <ol>
+            {toc.map((heading) => (
+              <li><a href={`#${heading.slug}`}>{heading.text}</a></li>
+            ))}
+          </ol>
+        </nav>
+      )}
+      <CtaSidecard />
+    </aside>
   </div>
 
   <script is:inline type="application/ld+json" set:html={JSON.stringify(articleSchema)} />

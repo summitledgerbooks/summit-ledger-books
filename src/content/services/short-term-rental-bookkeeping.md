@@ -2,7 +2,7 @@
 title: "Short-Term Rental Bookkeeping"
 description: "Bookkeeping for Airbnb, VRBO, and short-term rental hosts. Platform payout tracking, occupancy tax handling, and property-level reporting."
 shortDescription: "STR bookkeeping for Airbnb and VRBO hosts. Platform payouts, cleaning fees, occupancy taxes, and property-level performance reporting."
-image: "/assets/bookkeeping-for-landlords.jpg"
+image: "../../assets/services/bookkeeping-for-landlords.jpg"
 imageAlt: "Bookkeeping for landlords managing Airbnb and VRBO short-term rentals"
 relatedPosts: ["short-term-rental-bookkeeping", "property-management-software-compared", "real-estate-bookkeeping-mistakes"]
 order: 8

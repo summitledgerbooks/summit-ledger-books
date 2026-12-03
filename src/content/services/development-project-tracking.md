@@ -2,6 +2,8 @@
 title: "Development Project Tracking"
 description: "Track hard costs, soft costs, land, and carrying costs by real estate development project. Draw schedules and construction loan reconciliation included."
 shortDescription: "Track hard costs, soft costs, land, and carrying costs by project. Draw schedules and construction loan reconciliation included."
+image: "../../assets/services/development-project-tracking.jpg"
+imageAlt: "New home under construction with framing in progress"
 relatedPosts: ["bookkeeping-multiple-llcs", "entity-structure-bookkeeping", "reading-rental-property-pnl"]
 order: 7
 ---

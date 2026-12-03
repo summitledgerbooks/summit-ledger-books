@@ -2,7 +2,7 @@
 title: "Property Management Accounting"
 description: "Bookkeeping for property management companies including trust accounting, owner disbursements, management fee tracking, and rent roll reconciliation."
 shortDescription: "Track management fees, owner disbursements, and trust accounting. Rent roll reconciliation included every month."
-image: "/assets/property-management-accounting.jpg"
+image: "../../assets/services/property-management-accounting.jpg"
 imageAlt: "Property management accounting with trust accounting and rent roll reconciliation"
 relatedPosts: ["rent-roll-reconciliation", "property-management-software-compared", "security-deposits-bookkeeping"]
 order: 6

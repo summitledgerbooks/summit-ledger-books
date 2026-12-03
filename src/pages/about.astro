@@ -4,6 +4,7 @@ import Base from "../layouts/Base.astro";
 import websiteHero from "../assets/images/website-hero.png";
 import badgeQboLevel2 from "../assets/images/badge-qbo-level-2.png";
 import badgeQboPayroll from "../assets/images/badge-qbo-payroll.png";
+import CtaSidecard from "../components/CtaSidecard.astro";
 import { BOOKING_URL, PROADVISOR_URL } from "../lib/site";
 import aboutPageSchema from "../lib/schema/schema-about-page.json";
 ---
@@ -13,13 +14,14 @@ import aboutPageSchema from "../lib/schema/schema-about-page.json";
     <div class="about-layout">
       <Image src={websiteHero} alt="Austin Adams, founder of Summit Ledger Books" class="about-hero-img" width={768} height={512} />
       <div>
-        <span class="eyebrow">About Summit Ledger Books</span>
-        <h1 class="section-heading">Hi, I'm Austin Adams.</h1>
-        <p style="color: var(--color-text-muted); margin-bottom: var(--space-lg);">I'm a software engineer, a Certified QuickBooks Online ProAdvisor, and the founder of Summit Ledger Books in Kaysville, Utah.</p>
+        <h1>Hi, I'm Austin Adams.</h1>
+        <p style="margin-bottom: var(--space-lg);">I'm a software engineer, a Certified QuickBooks Online ProAdvisor, and the founder of Summit Ledger Books in Kaysville, Utah.</p>
         <a class="btn btn-primary" href={BOOKING_URL}>Book a Free Call</a>
       </div>
     </div>
 
+    <div class="service-layout">
+    <div>
     <div class="prose about-prose">
       <h2>From Software to Bookkeeping</h2>
 
@@ -42,7 +44,7 @@ import aboutPageSchema from "../lib/schema/schema-about-page.json";
       <p>I'm a Certified QuickBooks Online ProAdvisor, Level 2, and I hold the QuickBooks Payroll certification. I keep both current, and you can verify them on <a href={PROADVISOR_URL} rel="noopener">my Intuit ProAdvisor listing</a>. The badges below are mine, not a team's.</p>
     </div>
 
-    <div class="badge-row" style="justify-content: center; margin: var(--space-lg) 0;">
+    <div class="badge-row" style="margin: var(--space-lg) 0;">
       <a href={PROADVISOR_URL} rel="noopener">
         <Image src={badgeQboLevel2} alt="Certified QuickBooks Online ProAdvisor, Level 2" class="badge-img" width={80} height={80} densities={[1, 2]} />
       </a>
@@ -64,11 +66,21 @@ import aboutPageSchema from "../lib/schema/schema-about-page.json";
       <p>I work with real estate investors, property managers, developers, agents, builders, and trade contractors. Whether you own a single rental, manage a portfolio of units, or are partway through your next development project, I know the financial complexity of real estate and how to keep your books clean, organized, and audit-ready. For contractors, that means job costing, WIP schedules, retainage, and subcontractor 1099s. See <a href="/services/construction-bookkeeping/">construction &amp; contractor bookkeeping</a>. See the full list of <a href="/services/">bookkeeping services</a>, including <a href="/services/systems-integration/">systems and integration work</a> for when your software and your books don't agree.</p>
 
       <p>Read the <a href="/blog/">blog</a> for practical guidance on real estate bookkeeping, tax preparation, and portfolio management.</p>
+    </div>
+    </div>
 
-      <p>Ready to take bookkeeping off your plate? <a href={BOOKING_URL}>Book a free consultation.</a></p>
+    <CtaSidecard />
     </div>
 
   </div>
+
+  <section class="cta-band" style="margin-top: var(--space-24);">
+    <div class="container">
+      <h2>Ready to take bookkeeping off your plate?</h2>
+      <p class="measure-narrow mx-auto" style="margin-bottom: var(--space-md);">Book a free consultation and tell me what you own or build.</p>
+      <a href={BOOKING_URL} class="btn btn-primary">Book a Free Call</a>
+    </div>
+  </section>
 
   <script is:inline type="application/ld+json" set:html={JSON.stringify(aboutPageSchema)} />
 </Base>
