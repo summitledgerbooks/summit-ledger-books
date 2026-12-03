@@ -6,6 +6,7 @@ import headshot from "../assets/images/austin-headshot.png";
 import heroBanner from "../assets/images/background-banner.jpg";
 import badgeQboLevel2 from "../assets/images/badge-qbo-level-2.png";
 import badgeQboPayroll from "../assets/images/badge-qbo-payroll.png";
+import ProAdvisorReviews from "../components/ProAdvisorReviews.astro";
 import { ASSESSMENT_URL, BOOKING_URL, GOOGLE_PROFILE_URL, PROADVISOR_URL } from "../lib/site";
 import homeFaq from "../lib/schema/schema-home-faq.json";
 
@@ -30,6 +31,7 @@ const faqs = homeFaq.mainEntity;
         </div>
         <p class="hero-trust">
           <a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google (8 reviews)</a>
+          and <a href={PROADVISOR_URL} rel="noopener">QuickBooks ProAdvisor (2 reviews)</a>
           · <a href={PROADVISOR_URL} rel="noopener">Certified QuickBooks Online ProAdvisor, Level 2</a>
           · Starts at $150 per month
         </p>
@@ -220,6 +222,7 @@ const faqs = homeFaq.mainEntity;
       </div>
       <p style="margin-top: var(--space-lg);">
         <a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google · 8 reviews</a>
+        and <a href={PROADVISOR_URL} rel="noopener">QuickBooks ProAdvisor · 2 reviews</a>
       </p>
       <div class="testimonial-grid">
         <div class="testimonial-card">
@@ -242,6 +245,7 @@ const faqs = homeFaq.mainEntity;
           <blockquote class="testimonial-quote">"You couldn't ask for a more professional, personable, honest, and straight-forward guy to work with!"</blockquote>
           <div class="testimonial-author">Google review, 5 stars</div>
         </div>
+        <ProAdvisorReviews />
       </div>
     </div>
   </section>

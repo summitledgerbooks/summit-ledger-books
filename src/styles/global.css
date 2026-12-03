@@ -2344,7 +2344,8 @@ a.card-link:hover h3 {
 }
 .sidecard-rating {
   margin: var(--space-md) 0 0;
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
+  line-height: 1.45;
 }
 .sidecard-rating a {
   color: var(--color-ink-muted);

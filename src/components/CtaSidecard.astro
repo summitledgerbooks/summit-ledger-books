@@ -1,5 +1,5 @@
 ---
-import { ASSESSMENT_URL, BOOKING_URL, GOOGLE_PROFILE_URL } from "../lib/site";
+import { ASSESSMENT_URL, BOOKING_URL, GOOGLE_PROFILE_URL, PROADVISOR_URL } from "../lib/site";
 
 interface Props {
   /** Drop the consultation button. Booking goes to the assessment setup call. */
@@ -20,5 +20,5 @@ const { assessmentOnly = false } = Astro.props;
   ) : (
     <a class="btn btn-outline" href={BOOKING_URL}>Book a Call</a>
   )}
-  <p class="sidecard-rating"><a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google · 8 reviews</a></p>
+  <p class="sidecard-rating"><a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google (8 reviews)</a><br /><a href={PROADVISOR_URL} rel="noopener">QuickBooks ProAdvisor (2 reviews)</a></p>
 </aside>

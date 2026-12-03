@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import KrystalynReview from "../components/KrystalynReview.astro";
+import ProAdvisorReviews from "../components/ProAdvisorReviews.astro";
 import Base from "../layouts/Base.astro";
 import badgeQboLevel2 from "../assets/images/badge-qbo-level-2.png";
 import badgeQboPayroll from "../assets/images/badge-qbo-payroll.png";
@@ -65,7 +66,10 @@ import assessmentFaq from "../lib/schema/schema-assessment-faq.json";
   </section>
 
   <section class="container section-block">
-    <KrystalynReview class="testimonial-card--lead" />
+    <div class="testimonial-grid">
+      <KrystalynReview class="testimonial-card--lead" />
+      <ProAdvisorReviews />
+    </div>
   </section>
 
   <section class="container section-block">
