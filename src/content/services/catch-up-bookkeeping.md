@@ -14,6 +14,8 @@ It happens more than most investors want to admit. You bought a few properties, 
 
 Catch-up bookkeeping is how I fix that. I work through your backlog systematically, whether it's three months or three years, and bring your real estate financials up to date.
 
+Catch-up work is based on your monthly bookkeeping fee for each month the books are behind, then adjusted for how complex the accounts are. The final number is set after the free books assessment.
+
 ## Who This Is For
 
 - Real estate investors who haven't reconciled their books in months or years

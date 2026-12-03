@@ -2,11 +2,11 @@
 import Base from "../layouts/Base.astro";
 import CtaSidecard from "../components/CtaSidecard.astro";
 import GoogleRating from "../components/GoogleRating.astro";
-import { ASSESSMENT_URL, BOOKING_URL } from "../lib/site";
+import { ASSESSMENT_URL } from "../lib/site";
 import contactSchema from "../lib/schema/schema-contact-page.json";
 ---
 
-<Base title="Contact" description="Book a free call with Summit Ledger Books in Kaysville, UT. Call 385-450-2276 or email austin@summitledgerbooks.com.">
+<Base title="Contact" description="Book a free assessment with Summit Ledger Books in Kaysville, UT. Call 385-450-2276 or email austin@summitledgerbooks.com.">
   <div class="container contact-page service-layout">
     <div>
     <h1>Let's get your books clean.</h1>
@@ -14,21 +14,40 @@ import contactSchema from "../lib/schema/schema-contact-page.json";
     <GoogleRating align="start" />
 
     <h2 style="margin-top: var(--space-xl);">What happens on the call</h2>
-    <p>The call is free. Tell me how many properties, entities, or active jobs you have, and how far behind the books are. I'll go over your current setup, what's working, and what isn't. You'll leave with a clear picture of what getting organized looks like, and what it costs, whether or not you decide to hire me.</p>
+    <p>New clients start with a free books assessment. All three steps are free, and the written findings are yours to keep.</p>
+    <div class="steps">
+      <div class="step">
+        <div>
+          <h3>Setup call</h3>
+          <p>Book a free 10-minute Zoom call. We'll get me read-only QuickBooks Online access, or a simple way to share your spreadsheets.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>Review</h3>
+          <p>I go through the books and send written findings within 2 to 3 business days. That write-up is yours to keep.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>Review call</h3>
+          <p>We spend 30 minutes on the findings. If you want help with monthly bookkeeping, catch-up work, or both, I'll give you a quote tailored to your books.</p>
+        </div>
+      </div>
+    </div>
 
     <h2 style="margin-top: var(--space-xl);">What happens after</h2>
-    <p>If we work together, I connect your accounts in QuickBooks Online, set up a chart of accounts for properties, entities, or jobs, and clear any backlog first. Most clients are fully set up within two weeks. After that I categorize transactions weekly, close the books by the 10th, and send your reports. Real estate plans start at $150 a month. Construction and contractor bookkeeping is quoted on the call. Catch-up work is a flat fee, and monthly plans are month to month. I don't file tax returns. I prepare the books your CPA needs and answer their questions directly.</p>
+    <p>If we work together, I connect your accounts in QuickBooks Online, set up a chart of accounts for properties, entities, or jobs, and clear any backlog first. Most clients are fully set up within two weeks. After that I categorize transactions weekly, close the books by the 10th, and send your reports. Starter starts at $150 per month, Growth starts at $500 per month, and Premium starts at $1,200 per month. After the free books assessment, I'll tailor the quote to your actual books. Construction and contractor bookkeeping is quoted after the assessment, using the same factors. Catch-up work is based on your monthly bookkeeping fee for each month the books are behind, then adjusted for how complex the accounts are. The final number is set after the free books assessment. Monthly plans are month to month. I don't file tax returns. I prepare the books your CPA needs and answer their questions directly.</p>
 
-    <h2 style="margin-top: var(--space-xl);">Book a call</h2>
-    <p>Pick a time below. If the scheduler doesn't load, <a href={BOOKING_URL}>book the call here</a>.</p>
-    <p>Want me to review your books and write down what to fix? <a href={ASSESSMENT_URL}>Get a free audit</a>.</p>
+    <h2 style="margin-top: var(--space-xl);">Book a free assessment</h2>
+    <p>Pick a time below for the 10-minute setup call. If the scheduler doesn't load, <a href={ASSESSMENT_URL}>book the setup call here</a>. You can also <a href="/free-books-assessment/">read about the free books assessment</a> first.</p>
     <div id="my-cal-inline" class="cal-inline-embed"></div>
     <script is:inline>
       (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
       Cal("init", {origin:"https://cal.com"});
       Cal("inline", {
         elementOrSelector: "#my-cal-inline",
-        calLink: "summit-ledger-books/consultation",
+        calLink: "summit-ledger-books/assessment-setup",
         config: { layout: "month_view" }
       });
       Cal("ui", { hideEventTypeDetails: false, layout: "month_view" });
@@ -96,7 +115,7 @@ import contactSchema from "../lib/schema/schema-contact-page.json";
       }
     </script>
     </div>
-    <CtaSidecard />
+    <CtaSidecard assessmentOnly />
   </div>
 
   <script is:inline type="application/ld+json" set:html={JSON.stringify(contactSchema)} />

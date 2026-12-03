@@ -1,10 +1,24 @@
 ---
 import { ASSESSMENT_URL, BOOKING_URL, GOOGLE_PROFILE_URL } from "../lib/site";
+
+interface Props {
+  /** Drop the consultation button. Booking goes to the assessment setup call. */
+  assessmentOnly?: boolean;
+}
+const { assessmentOnly = false } = Astro.props;
 ---
 <aside class="service-sidecard">
   <p class="sidecard-title">Not sure where to start?</p>
-  <p class="sidecard-text">Get a free written audit of your books, or book a free call and talk it through.</p>
-  <a class="btn btn-primary" href={ASSESSMENT_URL}>Get a Free Audit</a>
-  <a class="btn btn-outline" href={BOOKING_URL}>Book a Call</a>
+  {assessmentOnly ? (
+    <p class="sidecard-text">Book a free assessment. You can read how the free books assessment works first.</p>
+  ) : (
+    <p class="sidecard-text">Book a free assessment, or book a call and talk it through.</p>
+  )}
+  <a class="btn btn-primary" href={ASSESSMENT_URL}>Book a free assessment</a>
+  {assessmentOnly ? (
+    <p class="sidecard-text"><a href="/free-books-assessment/">Free books assessment</a></p>
+  ) : (
+    <a class="btn btn-outline" href={BOOKING_URL}>Book a Call</a>
+  )}
   <p class="sidecard-rating"><a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google · 8 reviews</a></p>
 </aside>

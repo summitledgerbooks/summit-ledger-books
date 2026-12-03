@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is it really free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The setup call, the written audit, and the review call are free. If you want help, I'll quote that work after the review."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The setup call is 10 minutes. You'll have the written audit within 2 to 3 business days after I get access."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I'm not on QuickBooks. Can you still review my books?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Spreadsheets are fine. If we work together later, I usually keep the books in QuickBooks Online."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the quote calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The published packages give you a rough estimate. Starter starts at $150 per month, Growth starts at $500 per month, and Premium starts at $1,200 per month. After the assessment, I tailor the quote to your transaction volume, bank and credit card accounts, and loans, and to whether you need catch-up work, monthly bookkeeping, or both. Catch-up work is based on your monthly bookkeeping fee for each month behind, then adjusted for how complex the accounts are."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to hire you?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The audit is yours either way."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are you a CPA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. I'm a bookkeeper and a Certified QuickBooks Online ProAdvisor, Level 2, with QuickBooks Payroll certification. I prepare the books your CPA needs."
+      }
+    }
+  ]
+}
