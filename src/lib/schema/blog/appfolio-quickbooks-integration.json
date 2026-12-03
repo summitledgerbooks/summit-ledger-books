@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does AppFolio integrate with QuickBooks Online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AppFolio has no native, direct QuickBooks integration; teams move the data by exporting from AppFolio and recording journal entries in QuickBooks, or by using a third-party connector. It is a standalone accounting system with its own general ledger. If your numbers live in both places, the export, journal entry, or connector mapping is where the two systems start to drift."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why don't AppFolio and QuickBooks match?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They usually do not match because AppFolio has no native, direct QuickBooks integration, so every export, journal entry, or third-party connector mapping can send the two ledgers in different directions. Miss one month, or categorize one export differently, and the gap grows. Timing can also differ. AppFolio may record rent when it is charged, the bank when it clears, and QuickBooks when the entry was made. Pick one convention, write it down, and reconcile both ends each month."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Buildium integrate with QuickBooks, and why would the numbers still not match?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Buildium offers a native QuickBooks Online connection and can push trial balances, rent receipts, vendor bills, and journal entries on a schedule. When the numbers still do not match, the usual cause is account mapping. If rent lands in the wrong account, or security deposits get booked as income instead of a liability, the sync copies that mistake every day. Fix the mapping, then verify it by tracing real transactions across both systems."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Stessa sync with QuickBooks Online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Stessa is a portfolio tracking tool, not a full accounting system, and it does not sync with QuickBooks Online. Data leaves Stessa through exports and enters QuickBooks through imports. Stessa's categories also do not line up one-to-one with a real estate chart of accounts, so you get the same manual-step problems as with AppFolio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I fix it when my property software and QuickBooks don't match?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start by picking a system of record. The property management software usually owns tenant-level detail, and QuickBooks Online owns the financial statements. Next, trace about ten real transactions to find broken account mappings, fix the chart of accounts, then rebuild the bridge. For Buildium, redo the sync mapping. For AppFolio or Stessa, set a repeatable export-and-import process with checks. Reconcile the rent roll and the bank every month."
+      }
+    }
+  ]
+}

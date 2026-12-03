@@ -33,10 +33,10 @@ AppFolio is one of the most feature-complete platforms in the space. It handles 
 **Cons:**
 - Minimum monthly spend makes it expensive for smaller portfolios
 - Built-in accounting is not QuickBooks, so if your CPA or bookkeeper works in QuickBooks, there's a translation step
-- No direct QuickBooks Online sync; you export and import manually
+- No native, direct QuickBooks integration. Teams export from AppFolio and record journal entries in QuickBooks, or use a third-party connector
 - Pricing is per unit, which adds up fast
 
-**QuickBooks integration:** No direct sync. Data export only.
+**QuickBooks integration:** No native, direct integration. Data moves by export and journal entries in QuickBooks, or by a third-party connector.
 
 ---
 
@@ -49,17 +49,15 @@ Buildium is a popular choice for property managers who want a full platform with
 **Pros:**
 - More affordable than AppFolio
 - Built-in accounting covers the basics
-- Direct QuickBooks Online sync via a connector
 - Good lease management tools
 - Owner disbursement tracking
 
 **Cons:**
 - Built-in accounting can get messy if you're not disciplined about setup
-- The QuickBooks sync works better when set up from the start rather than retrofitted
 - Reporting is decent but not great for multi-entity portfolios
 - Support can be slow
 
-**QuickBooks integration:** Yes, direct sync available. Setup matters: a clean chart of accounts in both systems before you start saves a lot of cleanup later.
+**QuickBooks integration:** Buildium's own site describes built-in accounting, a Marketplace of partner integrations, and an Open API on the Premium plan. It does not describe a QuickBooks sync on those pages.
 
 ---
 
@@ -70,7 +68,7 @@ Buildium is a popular choice for property managers who want a full platform with
 DoorLoop is a newer platform that has earned a reputation for its QuickBooks Online integration. If you want to use QuickBooks as your book of record and a property management tool on top of it, DoorLoop is worth a close look.
 
 **Pros:**
-- One of the better native QuickBooks Online integrations on the market
+- One-way sync from DoorLoop into QuickBooks Online, not QuickBooks Desktop
 - Clean interface, fast to set up
 - Rent collection, maintenance, and lease management all included
 - Works well for both residential and commercial
@@ -81,7 +79,7 @@ DoorLoop is a newer platform that has earned a reputation for its QuickBooks Onl
 - Pricing can be higher than expected once you add units
 - Reporting is basic compared to dedicated accounting software
 
-**QuickBooks integration:** Yes, direct two-way sync with QuickBooks Online. This is one of its main selling points.
+**QuickBooks integration:** Yes. One-way sync from DoorLoop into QuickBooks Online, not QuickBooks Desktop. Changes made in QuickBooks do not sync back into DoorLoop.
 
 ---
 
@@ -146,9 +144,9 @@ TenantCloud offers a free tier for basic landlord functions: online applications
 - Free tier is limited; many useful features are paid
 - Accounting tools are minimal
 - Not built for portfolios with complex entity structures
-- No direct QuickBooks integration
+- QuickBooks Online sync is one way, from TenantCloud into QuickBooks
 
-**QuickBooks integration:** No direct sync.
+**QuickBooks integration:** One-way sync of income, expenses, and liabilities into QuickBooks Online.
 
 ---
 
@@ -181,10 +179,10 @@ STR portfolios have their own toolset. Channel managers handle distribution acro
 
 **Best for:** STR owners who want solid QuickBooks integration alongside channel management
 
-OwnerRez is a channel manager and property management tool built specifically for short-term rentals. It's become one of the more popular platforms for owner-operators because of its flexibility and its direct QuickBooks Online integration.
+OwnerRez is a channel manager and property management tool built specifically for short-term rentals. It's become one of the more popular platforms for owner-operators because of its flexibility and its QuickBooks Online integration.
 
 **Pros:**
-- Direct QuickBooks Online integration
+- Premium feature that pushes bookings, payments, and deposits into QuickBooks Online
 - Handles Airbnb, VRBO, Booking.com, and direct bookings
 - Damage protection and travel insurance options
 - Guest communication automation
@@ -195,7 +193,7 @@ OwnerRez is a channel manager and property management tool built specifically fo
 - Not as polished as some newer competitors
 - Pricing adds up with multiple properties
 
-**QuickBooks integration:** Yes, direct sync with QuickBooks Online. One of the better integrations available for STR operators.
+**QuickBooks integration:** Premium feature that pushes bookings, payments, and deposits into QuickBooks Online. It does not integrate with QuickBooks Desktop.
 
 ---
 
@@ -214,10 +212,10 @@ Guesty is a full-featured platform for professional STR operators. It handles ch
 **Cons:**
 - Expensive, and pricing is not transparent; you have to request a quote
 - Overkill for individual owners with one or two properties
-- No native QuickBooks sync; accounting data comes out via export or third-party connector
+- QuickBooks connection is through Guesty Connect, plus a one-way reservation sync through Zapier
 - Setup is involved
 
-**QuickBooks integration:** No direct sync. Requires manual export or a third-party connector.
+**QuickBooks integration:** Guesty's help center says you can connect QuickBooks directly to Guesty Accounting through Guesty Connect. New reservations can sync one way from Guesty to QuickBooks through Zapier, and new QuickBooks purchases can sync into Guesty as expenses.
 
 ---
 
@@ -235,10 +233,9 @@ Hostaway is a channel manager and STR platform with a cleaner interface than som
 
 **Cons:**
 - Accounting features are basic
-- QuickBooks sync is available but has mixed reviews on reliability
 - Pricing is per listing, which adds up
 
-**QuickBooks integration:** Yes, available, but the sync has mixed reviews depending on setup. Worth testing before committing.
+**QuickBooks integration:** Yes. Reservations become invoices and expenses become bills in QuickBooks Online.
 
 ---
 
@@ -249,12 +246,12 @@ No single tool does everything well. Here's how most investors and property mana
 **For long-term rental portfolios:**
 - Property management: DoorLoop, Buildium, or AppFolio (depending on size)
 - Bookkeeping: QuickBooks Online
-- Best combination for clean books: DoorLoop + QuickBooks Online (direct sync), or Buildium + QuickBooks Online
+- Best combination for clean books: DoorLoop + QuickBooks Online (one-way sync into QuickBooks Online)
 
 **For STR portfolios:**
 - Channel management: OwnerRez or Hostaway
 - Bookkeeping: QuickBooks Online
-- Best combination for clean books: OwnerRez + QuickBooks Online (direct sync)
+- Best combination for clean books: OwnerRez + QuickBooks Online (premium feature that pushes bookings, payments, and deposits)
 
 **For individual investors who don't need tenant management:**
 - Portfolio tracking: Stessa (free tier is fine for basic visibility)

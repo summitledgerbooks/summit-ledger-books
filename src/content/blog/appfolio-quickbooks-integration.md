@@ -18,7 +18,7 @@ Each platform handles the connection differently, and knowing which situation yo
 
 ### AppFolio: there is no sync
 
-AppFolio doesn't integrate with QuickBooks Online at all. It's a standalone accounting system with its own general ledger. If your numbers live in both places, someone is moving them by hand: exporting CSVs, retyping totals, or making summary journal entries from memory.
+AppFolio has no native, direct QuickBooks integration. It's a standalone accounting system with its own general ledger. Teams move the data by exporting from AppFolio and recording journal entries in QuickBooks, or by using a third-party connector. Those export and journal-entry steps are where the two systems start to drift.
 
 Every manual step is a chance for the two systems to drift. Miss one month's entry, categorize one export differently, and the gap compounds. Six months later, nobody can explain the difference without an archaeology project.
 

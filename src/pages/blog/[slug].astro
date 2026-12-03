@@ -7,6 +7,8 @@ import CtaSidecard from "../../components/CtaSidecard.astro";
 import { BOOKING_URL } from "../../lib/site";
 import { freeTemplatePosts } from "../../data/templates";
 import FreeTemplatesPromo from "../../components/FreeTemplatesPromo.astro";
+import FaqSection from "../../components/FaqSection.astro";
+import { blogFaqs } from "../../lib/blog-faqs";
 
 export async function getStaticPaths() {
   const posts = await getCollection("blog");
@@ -18,7 +20,15 @@ export async function getStaticPaths() {
 
 const { post, allPosts } = Astro.props;
 const { Content, headings } = await render(post);
+const faq = blogFaqs[post.id];
 const toc = headings.filter((heading) => heading.depth === 2);
+if (faq) {
+  toc.push({
+    depth: 2,
+    slug: "frequently-asked-questions",
+    text: "Frequently Asked Questions",
+  });
+}
 const showToc = toc.length >= 6;
 const published = post.data.date;
 const updated = post.data.updatedDate ?? post.data.date;
@@ -140,6 +150,7 @@ const breadcrumbSchema = {
 
     <div class="prose article-prose">
       <Content />
+      {faq && <FaqSection faq={faq} />}
     </div>
 
     <div class="article-cta">

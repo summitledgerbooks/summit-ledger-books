@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is a security deposit a current asset?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On the landlord's books, a tenant security deposit is a current liability, not a current asset and not income. You are holding that money and return it if the tenant leaves the property in good shape. The IRS says not to include a security deposit in income when you receive it if you plan to return it (Publication 527 (https://www.irs.gov/publications/p527) and Topic 414 (https://www.irs.gov/taxtopics/tc414)). A deposit you paid as a tenant can be an asset on your own books."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I record a security deposit in QuickBooks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Set up a current liability account called Security Deposits Held, plus an income account used only when you keep part of a deposit for damage beyond normal wear and tear. When you collect a deposit, debit the bank account and credit Security Deposits Held. When you refund it in full, reverse that entry. Intuit's property management workflow also treats tenant deposits as a liability, not as rent income (Record transactions for a property management company (https://quickbooks.intuit.com/learn-support/en-us/help-article/service-items/record-transactions-property-management-company/L3ibLu83B_US_en_US))."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where does a security deposit go on the balance sheet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It goes under current liabilities, in an account such as Security Deposits Held. It should not appear as rental income on the profit and loss statement when you receive it. The liability increases when you collect a deposit and decreases when you refund it, or when you move a withheld amount into income. If you keep deposits in a separate bank account, that bank balance should tie out to the liability balance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the journal entry for a security deposit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When you collect a deposit, debit your bank account and credit Security Deposits Held. When you return it in full, debit Security Deposits Held and credit the bank. There is no income or expense on a full refund. If you keep part of it for damages, move that portion from Security Deposits Held into Security Deposit Income, and record related repairs as a repairs and maintenance expense. The IRS includes the amount you keep in income that year (Topic 414 (https://www.irs.gov/taxtopics/tc414))."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to keep security deposits in a separate bank account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on your state and whether you are a licensed property manager. Many states require landlords to hold deposits in a separate account, not mixed with operating funds. Utah's residential deposit statute does not spell out a separate-account rule for landlords (Utah Code Title 57, Chapter 17 (https://le.utah.gov/xcode/Title57/Chapter17/57-17.html)), though licensed property managers in Utah have trust account duties under R162-2f-403 (https://adminrules.utah.gov/Rule/325/51/5448/R162-2f-403). Even when the law does not require it, a separate Security Deposits Trust account makes reconciliation easier."
+      }
+    }
+  ]
+}

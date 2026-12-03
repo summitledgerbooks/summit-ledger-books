@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does an owner draw mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An owner draw is money you take out of your LLC for personal use. For a single-member LLC or a partnership, a draw is not a salary, a wage, or a business expense, and it does not reduce the LLC's profit. You are taxed on that profit whether you take the money out or leave it in. The IRS records personal withdrawals in a drawing account, not as deductible expenses (Publication 334 (https://www.irs.gov/publications/p334))."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I do an owner's draw from a rental property LLC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Set up an equity account in QuickBooks Online called Owner Draws or Member Draws, not an expense account. When you move money from the LLC checking account to your personal account, categorize that transfer to Owner Draws. The bank balance and equity both go down, and profit is untouched. Intuit walks through the same equity-account setup in Set up and pay an owner's draw (https://quickbooks.intuit.com/learn-support/en-us/help-article/chart-accounts/set-pay-owner-draw/L3AN10JVe_US_en_US). Review the running total each quarter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is an owner withdrawal from an LLC a business expense?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. An owner withdrawal, or owner's draw, is not a business expense and should not hit the profit and loss statement. If you record draws as \"Owner Pay\" or a similar expense, your profit is understated, which can throw off the tax return and make a lender see less income than you earned. Partnership distributions are also not used to figure a partner's share of income or loss (IRS Publication 541 (https://www.irs.gov/publications/p541)). Keep draws on the balance sheet, in equity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I pay personal bills from my rental LLC account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You should not. Paying personal bills with the LLC debit card can be recorded as a draw, but it mixes personal and business spending and makes the books harder to follow. The existing post also notes that courts look at this kind of commingling when deciding whether to pierce the corporate veil. Transfer the draw to your personal account first, then spend it from there. This is bookkeeping practice, not legal advice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "If my rental LLC is taxed as an S corp, can I still take an owner draw?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not in the same way. If the LLC has an S corporation election, you generally need to pay yourself a reasonable salary through payroll before taking distributions. The IRS says an S corporation must pay reasonable compensation to a shareholder-employee for services before non-wage distributions (S corporation compensation rules (https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues)). Check with your CPA before moving money, and confirm whether you even have an S election, because the bookkeeping is different from day one."
+      }
+    }
+  ]
+}
