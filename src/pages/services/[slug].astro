@@ -85,7 +85,7 @@ const breadcrumbSchema = {
       <a href="/services/" class="article-back">&larr; All Services</a>
       <h1 class="article-title">{service.data.title}</h1>
       <p class="measure" style="font-size: 1.0625rem;">{service.data.description}</p>
-      <a class="btn btn-hero" href={ctaHref}>{useAssessmentCta ? "Book a free assessment" : "Book a Free Call"}</a>
+      <a class="btn btn-hero" href={ctaHref}>{useAssessmentCta ? "Get a Free Audit" : "Book a Free Call"}</a>
     </div>
   </div>
 
@@ -112,7 +112,7 @@ const breadcrumbSchema = {
 
     <aside class="service-inline-cta mid-cta">
       {isCatchUp ? (
-        <p class="service-price-label">Quoted after a free assessment</p>
+        <p class="service-price-label">Quoted after a free audit</p>
       ) : startingPrice && (
         <>
           <p class="service-price-label">Starts at</p>
@@ -120,7 +120,7 @@ const breadcrumbSchema = {
         </>
       )}
       <p class="service-promise">Books closed by the 10th</p>
-      <a class="btn btn-primary" href={ctaHref}>{useAssessmentCta ? "Book a free assessment" : "Book a free call"}</a>
+      <a class="btn btn-primary" href={ctaHref}>{useAssessmentCta ? "Get a Free Audit" : "Book a free call"}</a>
     </aside>
 
     {relatedPosts.length > 0 && (
@@ -144,7 +144,7 @@ const breadcrumbSchema = {
 
     <div class="article-cta">
       <p>Ready to get started?</p>
-      <a href={ctaHref} class="btn btn-primary">{useAssessmentCta ? "Book a free assessment" : "Book a Free Consultation"}</a>
+      <a href={ctaHref} class="btn btn-primary">{useAssessmentCta ? "Get a Free Audit" : "Book a Free Consultation"}</a>
     </div>
 
     <div class="article-footer">
@@ -154,7 +154,7 @@ const breadcrumbSchema = {
 
     <aside class="service-sidecard">
       {isCatchUp ? (
-        <p class="service-price-label">Quoted after a free assessment</p>
+        <p class="service-price-label">Quoted after a free audit</p>
       ) : startingPrice && (
         <>
           <p class="service-price-label">Starts at</p>
@@ -162,7 +162,7 @@ const breadcrumbSchema = {
         </>
       )}
       <p class="service-promise">Books closed by the 10th</p>
-      <a class="btn btn-primary" href={ctaHref}>{useAssessmentCta ? "Book a free assessment" : "Book a free call"}</a>
+      <a class="btn btn-primary" href={ctaHref}>{useAssessmentCta ? "Get a Free Audit" : "Book a free call"}</a>
     </aside>
   </div>
 

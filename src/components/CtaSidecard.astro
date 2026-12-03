@@ -10,11 +10,11 @@ const { assessmentOnly = false } = Astro.props;
 <aside class="service-sidecard">
   <p class="sidecard-title">Not sure where to start?</p>
   {assessmentOnly ? (
-    <p class="sidecard-text">Book a free assessment. You can read how the free books assessment works first.</p>
+    <p class="sidecard-text">Get a free audit of your books. You can read how the free books assessment works first.</p>
   ) : (
-    <p class="sidecard-text">Book a free assessment, or book a call and talk it through.</p>
+    <p class="sidecard-text">Get a free audit of your books, or book a call and talk it through.</p>
   )}
-  <a class="btn btn-primary" href={ASSESSMENT_URL}>Book a free assessment</a>
+  <a class="btn btn-primary" href={ASSESSMENT_URL}>Get a Free Audit</a>
   {assessmentOnly ? (
     <p class="sidecard-text"><a href="/free-books-assessment/">Free books assessment</a></p>
   ) : (

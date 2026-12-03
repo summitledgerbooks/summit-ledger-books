@@ -107,4 +107,4 @@ Yes. Tell me the deadline and I'll scope the project around it.
 
 ## Get a Real Number
 
-Every backlog is different, and the fastest way to know where you'll land is to look at it together. [Book a free assessment](https://cal.com/summit-ledger-books/assessment-setup) and I'll go over how far behind you are, what records you have, and what a realistic quote looks like.
+Every backlog is different, and the fastest way to know where you'll land is to look at it together. [Get a free audit](https://cal.com/summit-ledger-books/assessment-setup) and I'll go over how far behind you are, what records you have, and what a realistic quote looks like.
