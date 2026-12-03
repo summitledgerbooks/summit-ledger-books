@@ -606,6 +606,12 @@ img {
 .cta-band .hero-tagline {
   color: #ffffff;
 }
+.cta-band .google-rating a {
+  color: #ffffff;
+}
+.cta-band .google-rating-star {
+  color: #f3b54a;
+}
 .cta-band .btn-primary,
 .site-footer .btn-primary {
   background: #ffffff;
