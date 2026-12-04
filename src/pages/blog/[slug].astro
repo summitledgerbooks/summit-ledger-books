@@ -21,8 +21,9 @@ export async function getStaticPaths() {
 const { post, allPosts } = Astro.props;
 const { Content, headings } = await render(post);
 const faq = blogFaqs[post.id];
+const faqInArticle = headings.some((heading) => heading.depth === 2 && heading.text === "FAQ");
 const toc = headings.filter((heading) => heading.depth === 2);
-if (faq) {
+if (faq && !faqInArticle) {
   toc.push({
     depth: 2,
     slug: "frequently-asked-questions",
@@ -150,7 +151,7 @@ const breadcrumbSchema = {
 
     <div class="prose article-prose">
       <Content />
-      {faq && <FaqSection faq={faq} />}
+      {faq && <FaqSection faq={faq} jsonLdOnly={faqInArticle} />}
     </div>
 
     <div class="article-cta">
