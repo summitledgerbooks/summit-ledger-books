@@ -3,9 +3,11 @@ import type { FaqPageSchema } from "../lib/faq";
 
 interface Props {
   faq: FaqPageSchema;
+  /** Article markdown already includes the FAQ, so only the JSON-LD is added. */
+  jsonLdOnly?: boolean;
 }
 
-const { faq } = Astro.props;
+const { faq, jsonLdOnly = false } = Astro.props;
 
 function linkify(text: string) {
   const parts: { kind: "text" | "url"; value: string }[] = [];
@@ -22,15 +24,21 @@ function linkify(text: string) {
 }
 ---
 
-<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-static">
-  {
-    faq.mainEntity.map((item) => (
-      <div>
-        <h3>{item.name}</h3>
-        <p>{linkify(item.acceptedAnswer.text).map((part) => part.kind === "url" ? <a href={part.value}>{part.value}</a> : part.value)}</p>
+{
+  !jsonLdOnly && (
+    <>
+      <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+      <div class="faq-static">
+        {
+          faq.mainEntity.map((item) => (
+            <div>
+              <h3>{item.name}</h3>
+              <p>{linkify(item.acceptedAnswer.text).map((part) => part.kind === "url" ? <a href={part.value}>{part.value}</a> : part.value)}</p>
+            </div>
+          ))
+        }
       </div>
-    ))
-  }
-</div>
+    </>
+  )
+}
 <script is:inline type="application/ld+json" set:html={JSON.stringify(faq)} />

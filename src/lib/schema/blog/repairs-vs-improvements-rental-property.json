@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is a new roof a repair or an improvement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A new roof is listed as an improvement in Table 1-1 of IRS Publication 527. Patching a leak in an existing roof is usually a repair. Ask your CPA about anything in between."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I deduct anything under $2,500?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only if you make the de minimis safe harbor election for that year and expense those items on your books under a policy in place at the start of the year. The election doesn't cover land or inventory."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I already coded an improvement to repairs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fix it in the books by moving it to the improvements account, and tell your CPA. If it was on a return already filed, your CPA decides how to correct it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need separate improvement accounts for each rental?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You need a way to see improvements by property. A sub-account per property or a class per property both work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is painting a repair?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Painting to keep the place in normal condition is usually treated as a repair. When paint is part of a larger remodel, your CPA may treat it as part of the improvement. Write the context in the memo."
+      }
+    }
+  ]
+}
