@@ -58,7 +58,7 @@ A well-maintained rent roll that matches your bank records and P&L is a strong s
 
 ## Tools for Keeping It Current
 
-Some property management software (AppFolio, Buildium, Rent Manager) generates rent rolls automatically. If you're self-managing, a well-organized spreadsheet is fine as long as it's updated consistently.
+Some property management software (AppFolio, Buildium, Rent Manager) generates rent rolls automatically. Software that generates a rent roll isn't the same as tying it to the books, the bank deposits, and the operating statement. If you're self-managing, a well-organized spreadsheet is fine as long as it's updated consistently.
 
 The key is treating it as a live document, not something you pull together once a year when someone asks for it. Your bookkeeper should be able to request your rent roll at any time and reconcile it to your books without significant cleanup.
 

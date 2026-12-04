@@ -108,7 +108,7 @@ This is the part of the job I like most as a software engineer. The work is a fi
 
 ## Flippers: Watch the Rehab Bills
 
-On a flip, a big share of the rehab money goes to trades, and much of it moves fast: a deposit here, a progress payment there, sometimes cash for a small job. Tag every payment to the property's class or project and the vendor at the time you pay it. You'll need that for job costing anyway, and it makes the 1099 totals accurate by default.
+On a flip, a big share of the rehab money goes to trades, and much of it moves fast: a deposit here, a progress payment there, sometimes cash for a small job. Tag every payment to the property's class or project and the vendor at the time you pay it. You'll need that for [job costing](/services/construction-bookkeeping/) anyway, and it makes the 1099 totals accurate by default.
 
 If you're cleaning up a year of rehab payments right now, my [month-end close checklist](/blog/month-end-close-checklist/) is the habit that keeps next December from looking like this one.
 
