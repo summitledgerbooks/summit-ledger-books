@@ -26,7 +26,7 @@ const services = defineCollection({
   schema: ({ image }) =>
     z.object({
       title: z.string(),
-      seoTitle: z.string().max(60).optional(),
+      seoTitle: z.string().max(65).optional(),
       description: z.string(),
       shortDescription: z.string(),
       image: image().optional(),

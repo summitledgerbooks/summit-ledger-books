@@ -24,6 +24,10 @@ const isConstruction = service.id === "construction-bookkeeping";
 const pageSeoTitle = isConstruction
   ? "Construction & Contractor Bookkeeping in Utah | Summit Ledger"
   : service.data.seoTitle;
+const pageHeading =
+  service.id === "payroll-support" && service.data.seoTitle
+    ? service.data.seoTitle
+    : service.data.title;
 
 const allPosts = await getCollection("blog", ({ data }) => !data.draft);
 const relatedPosts = service.data.relatedPosts
@@ -83,7 +87,7 @@ const breadcrumbSchema = {
   <div class="article-header">
     <div class="container">
       <a href="/services/" class="article-back">&larr; All Services</a>
-      <h1 class="article-title">{service.data.title}</h1>
+      <h1 class="article-title">{pageHeading}</h1>
       <p class="measure" style="font-size: 1.0625rem;">{service.data.description}</p>
       <a class="btn btn-hero" href={ctaHref}>{useAssessmentCta ? "Get a Free Audit" : "Book a Free Call"}</a>
     </div>

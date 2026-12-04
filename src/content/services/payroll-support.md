@@ -1,5 +1,6 @@
 ---
 title: "Payroll Support"
+seoTitle: "Payroll Support for Property Managers and Real Estate Businesses"
 description: "Payroll processing support for property management companies and real estate development firms. Employee tracking, tax calculations, and payroll reconciliation."
 shortDescription: "Payroll processing, employee hour tracking, and payroll tax calculations for property management companies and development firms."
 image: "../../assets/services/payroll-support.jpg"

@@ -35,6 +35,10 @@
           "name": "Davis County, Utah"
         },
         {
+          "@type": "City",
+          "name": "Layton, Utah"
+        },
+        {
           "@type": "AdministrativeArea",
           "name": "Salt Lake County, Utah"
         }

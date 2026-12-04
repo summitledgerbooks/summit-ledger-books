@@ -10,6 +10,8 @@ draft: false
 
 You run a report in AppFolio and it says one number. You run the same report in QuickBooks Online and it says another. Neither one matches your bank account. If you've been blaming yourself for this, stop. AppFolio QuickBooks integration problems are one of the most common reasons real estate investors and property managers reach out to me, and the root cause is almost never a typo. It's the plumbing between the two systems.
 
+This isn't really AppFolio vs. QuickBooks. Most property managers run both, and the gap shows up in the connection between them.
+
 If the sync is already broken, my [Systems & Integration service](/services/systems-integration/) fixes it. For other platforms, see [property management software compared](/blog/property-management-software-compared/).
 
 ## Why the Numbers Never Match
