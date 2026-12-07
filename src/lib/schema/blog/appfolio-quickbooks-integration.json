@@ -41,6 +41,14 @@
         "@type": "Answer",
         "text": "Start by picking a system of record. The property management software usually owns tenant-level detail, and QuickBooks Online owns the financial statements. Next, trace about ten real transactions to find broken account mappings, fix the chart of accounts, then rebuild the bridge. For Buildium, redo the sync mapping. For AppFolio or Stessa, set a repeatable export-and-import process with checks. Reconcile the rent roll and the bank every month."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the hardest part of switching to AppFolio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The accounting cutover. The software setup is guided, but the books have to come over by hand: opening balances, tenant ledgers, prepaid rent, and security deposit liabilities all need to be rebuilt in AppFolio and tied to the bank on day one. If QuickBooks stays your book of record, you also need the export and journal entry process defined before the first month ends, not after. Plan on running one or two months in parallel against the old system, and expect the deposit liabilities to be where the discrepancies hide."
+      }
     }
   ]
 }

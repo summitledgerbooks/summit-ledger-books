@@ -41,6 +41,22 @@
         "@type": "Answer",
         "text": "Some property management software, including AppFolio, Buildium, and Rent Manager, can generate a rent roll automatically. If you self-manage, a well-organized spreadsheet is fine as long as you update it consistently. Treat it as a live document, not something you assemble once a year when a lender asks. Your bookkeeper should be able to request the rent roll at any time and tie it to the books without a big cleanup."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there software that reconciles a rent roll against the operating statement automatically?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No tool I know of does the whole job automatically. AppFolio, Buildium, and Rent Manager generate the rent roll, and some flag unpaid balances, but tying the roll to the bank deposits and the operating statement still takes a monthly process: pull expected rent, compare it to what hit the bank and the P&L, and document each difference. Software shortens that process. It doesn't replace it, because the differences, like a short payment or a double-recorded deposit, are judgment calls the software can't make."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a rent roll audit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A rent roll audit checks each line of the rent roll against the signed lease, the bank deposits, and the P&L. Lenders and buyers run one during due diligence to confirm the income you claim is backed by real leases and real collections. If you reconcile the rent roll monthly, an audit is quick, because the roll, the bank, and the books already agree."
+      }
     }
   ]
 }

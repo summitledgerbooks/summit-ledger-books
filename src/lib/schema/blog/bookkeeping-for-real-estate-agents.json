@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do real estate agents need a bookkeeper?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not every agent, not right away. A new agent with a handful of closings can stay clean with a separate bank account, a simple QuickBooks file, and a monthly reconciliation habit. A bookkeeper starts paying for itself when deal volume is steady, when income comes from multiple sources like commissions, referral fees, and your own rentals, or when you elect S corp status and payroll enters the picture. The real test: if you can't produce a current P&L when a lender asks, the system you have isn't working."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should a real estate agent track commission income?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Record the gross commission on each deal, then record the brokerage split and transaction fees as expenses, rather than booking only the net check that was deposited. Gross income on your books should match what the brokerage reports on your 1099, and tracking deal by deal shows what your brokerage relationship actually costs per year. Referral fees paid out are expenses; referral fees received are income."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What can real estate agents write off?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The big categories are vehicle mileage, MLS and board dues, license renewal and continuing education, E&O insurance, marketing (photography, staging, signage, paid leads), commission splits and desk fees, the business-use portion of phone and home office, and client gifts up to $25 per recipient per year. Mileage is usually the largest deduction and the most commonly under-documented one: use a tracking app, because a log rebuilt from memory holds little weight in an audit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should a real estate agent set up an S corp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only once net income after expenses is consistently high enough that the self-employment tax savings beat the added costs: payroll, a separate business return, and more bookkeeping. Below roughly $80-100k of consistent net income, it rarely pencils. Above that, the election can save real money, but the IRS expects a reasonable W-2 salary before distributions, so run the numbers with a CPA instead of copying another agent's setup."
+      }
+    }
+  ]
+}

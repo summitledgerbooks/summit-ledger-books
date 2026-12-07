@@ -33,6 +33,22 @@
         "@type": "Answer",
         "text": "None of the platforms in this comparison describe a two-way QuickBooks sync on their own current sites. DoorLoop's help center says the sync is one way, from DoorLoop into QuickBooks Online, and that it does not work with QuickBooks Desktop. OwnerRez pushes bookings, payments, and deposits into QuickBooks Online. Hostaway sends reservations and expenses into QuickBooks Online. TenantCloud's sync is one way into QuickBooks Online. Guesty describes a Guesty Connect connection, a one-way reservation sync to QuickBooks through Zapier, and a purchase sync from QuickBooks into Guesty, not a two-way ledger sync."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Does any property management software integrate with QuickBooks Desktop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "None of the platforms in this comparison document a QuickBooks Desktop sync. DoorLoop and OwnerRez both state their integrations are QuickBooks Online only. If your books live in Desktop, plan on moving data by export and import, using a third-party connector, or migrating to QuickBooks Online, which is where the property management vendors are building their integrations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why don't my property management software and QuickBooks numbers match?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The usual causes are timing differences between when rent is charged and when it hits the bank, trust or escrow activity mixed into operating accounts, deposits recorded in both systems, and adjustments like concessions or management fees entered in one system but not the other. The fix is a reconciliation that works through each difference, then a sync or monthly process that keeps the two from drifting again. If the numbers still won't line up, see https://summitledgerbooks.com/services/systems-integration/"
+      }
     }
   ]
 }

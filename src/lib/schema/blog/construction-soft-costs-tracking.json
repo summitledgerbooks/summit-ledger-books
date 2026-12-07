@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What are soft costs in construction?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Soft costs are the project costs that aren't physical construction: architecture and engineering, permits and impact fees, construction loan interest and financing fees, builder's risk and liability insurance, legal and professional fees, property taxes during the build, and marketing on for-sale product. Hard costs are the sitework, materials, labor, and subcontractors that build the thing. Soft costs come from many unrelated vendors instead of a schedule of values, which is why they're the part of the budget most often left untracked."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should construction soft costs be tracked?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Monthly, against budget, in the same job-cost structure as hard costs. Lender draws fund against documented costs, so soft costs that aren't current in the books get floated out of pocket. Construction loan interest accrues every month and is itself a soft cost, so skipping months understates the project all year. And soft cost overruns arrive in small pieces, a resubmittal fee here and an extra month of interest there, that only a monthly budget-to-actual report catches while there's still time to react."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are construction soft costs capitalized or expensed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "During development, most soft costs are capitalized into the project's basis rather than deducted when paid: design fees, permits, and construction-period interest and taxes become part of what the building cost. Some costs remain period expenses, and the interest capitalization rules have real complexity, so the final calls belong to your CPA. The bookkeeping job is to capture every cost by project and category so those calls are made from a complete record, not an estimate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between hard costs and soft costs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hard costs are the physical build: sitework, materials, labor, and subcontractors, usually billed through pay applications tied to a schedule of values. Soft costs are everything else the project requires: design, permits, financing, insurance, legal, and taxes during construction. For the books, the distinction matters less than the discipline: both belong on the project, coded to the same lines as the budget, so budget-to-actual is a report you pull instead of a spreadsheet you rebuild before every draw."
+      }
+    }
+  ]
+}

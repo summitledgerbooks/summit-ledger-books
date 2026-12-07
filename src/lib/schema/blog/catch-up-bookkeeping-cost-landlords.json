@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is catch-up bookkeeping a one-time fee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Catch-up is quoted as a project fee, separate from any monthly bookkeeping, after the free books assessment. You know the number before work starts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you set the catch-up price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The quote is based on your monthly bookkeeping fee for each month the books are behind, then adjusted for how complex the accounts are. The final number is set after the free books assessment. I don't publish a fixed catch-up range."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will my CPA be able to use the results?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That's the goal. You get profit and loss statements and balance sheets for each period, and your CPA can work from them directly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you catch up just one year for taxes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Tell me the deadline and I'll scope the project around it."
+      }
+    }
+  ]
+}

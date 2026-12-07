@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I record the sale proceeds in my operating bank account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In a standard deferred exchange, the proceeds go to the QI, not your account. If money touches your account, talk to your CPA and QI right away."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I keep depreciating the old property after I sell it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Depreciation stops at the sale. The replacement property starts its own depreciation, often with part carried over from the old property. Your CPA sets the schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my LLC owns the property?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The same entity that sells generally needs to be the one that buys. Record both sides in that entity's books. See bookkeeping across multiple LLCs at https://summitledgerbooks.com/blog/bookkeeping-multiple-llcs/"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a flip eligible for a 1031?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The IRS says property held primarily for sale doesn't qualify."
+      }
+    }
+  ]
+}

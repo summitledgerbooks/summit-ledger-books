@@ -3,7 +3,7 @@ title: "Rent Roll Reconciliation: How to Tie It to Your Books"
 seoTitle: "Rent Roll Reconciliation: How to Tie It to Your Books"
 description: "A rent roll is more than a tenant list. It's a key financial document that connects your leases to your books. Here's what it should include and how to use it."
 date: 2026-02-09
-updatedDate: 2026-11-23
+updatedDate: 2026-12-07
 tags: ["real estate", "bookkeeping", "rental properties", "property management"]
 draft: false
 ogImage: "/images/og-images/the-one-report-every-real-estate-investor-needs.png"
@@ -55,6 +55,8 @@ Over time, vacancy data becomes useful for portfolio analysis: Which properties 
 Whenever you're refinancing, getting a new loan, or selling a property, lenders and buyers will ask for your rent roll. It's part of their due diligence to confirm that the income you're claiming is backed by actual leases.
 
 A well-maintained rent roll that matches your bank records and P&L is a strong signal that the books are accurate and the business is well-run. An inconsistent or outdated rent roll, or one that doesn't match what the financial statements show, slows the process down and raises questions.
+
+This due diligence check is often called a **rent roll audit**: each line on the roll gets tied back to a signed lease, the bank deposits, and the P&L. If you've been reconciling monthly, the audit is a formality. If you haven't, it's where the gaps surface, usually at the worst possible time in a refinance or sale.
 
 ## Tools for Keeping It Current
 

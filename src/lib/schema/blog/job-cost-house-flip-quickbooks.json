@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I job-cost a flip in QuickBooks Online Essentials?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not with classes or projects. Intuit lists both as Plus and Advanced features. On Essentials you'd need a separate file or account structure per property."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I use classes or projects for flips?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Classes work for most flippers and apply to any transaction. Projects make sense if you're on Advanced and want estimate vs. actual tracking, but they have to be tied to a customer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I depreciate a flip?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Generally no. IRS Publication 946 says inventory, meaning property held primarily for sale to customers, can't be depreciated. Your CPA confirms how your flips are classified."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are hard money draws income?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A draw increases your loan balance. Record it to the loan liability and tag it with the property's class."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the flip doesn't sell by December 31?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under the asset method, the costs stay on the balance sheet until it sells. Under the expense method, your CPA will usually want a year-end entry to capitalize the costs. Either way, talk to them before year-end."
+      }
+    }
+  ]
+}

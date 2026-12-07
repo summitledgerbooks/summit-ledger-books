@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Airbnb collect Utah transient room tax for me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under Utah's marketplace rules in Pub 71, facilitators that meet the threshold must collect sales tax and sales-related taxes, including TRT, on bookings they facilitate. Check your platform's tax reports to confirm what was collected on each reservation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my cleaning fee taxable in Utah?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Pub 56 lists cleaning fees as subject to both sales tax and transient room tax."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What about stays of 30 days or longer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pub 56 says lodging stays of 30 consecutive days or longer are exempt from both sales tax and TRT."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a Utah sales tax license if I only use Airbnb?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pub 71 says marketplace sellers don't need a license for facilitated sales unless they have Utah nexus and also sell outside a marketplace. If you take any direct bookings, talk to your CPA about getting licensed."
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What's the 1099-NEC threshold for 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "$2,000 for payments made in 2026, per the IRS. It was $600 for payments made before 2026. For payments after 2026, the IRS says to check Pub. 1099 for the inflation-adjusted amount."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I 1099 a contractor I paid by credit card?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Generally no. The IRS instructions say card payments and certain third-party network transactions are reported on Form 1099-K by the payment settlement entity, not on a 1099-NEC."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I 1099 an LLC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on how the LLC is taxed. Payments to an LLC treated as a C or S corporation generally aren't reportable, except for attorneys. A single-member LLC is often a disregarded entity, so you'd report it. The W-9 tells you which."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do materials count toward the $2,000?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The 1099-NEC instructions include parts and materials in payments for services."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When are 1099-NECs due for 2026 payments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The deadline is January 31, but January 31, 2027 is a Sunday, so the IRS filing deadline moves to Monday, February 1, 2027."
+      }
+    }
+  ]
+}

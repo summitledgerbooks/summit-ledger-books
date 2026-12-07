@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can a bookkeeper handle trust accounting without a real estate license?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Division's FAQ lists people who exclusively perform bookkeeping and accounting among those exempt from the property management license requirement (§ 61-2f-202.5). The principal broker is still responsible for the trust account under R162-2f."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I hold short-term rental funds in my property management trust account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. R162-2f-403b(3) bars funds from tourist accommodation rentals under 30 consecutive days from the property management trust account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often do I have to reconcile?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At least monthly, against both the bank records and the client accounts (R162-2f-403b(10)(d) and (e))."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I pay a maintenance vendor straight from trust?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if the contract or owner authorizes it (R162-2f-403b(15)(c)). Your own management fee can't come straight from trust (subsection 16)."
+      }
+    }
+  ]
+}

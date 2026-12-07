@@ -5,6 +5,8 @@ import { getCollection, render } from "astro:content";
 import ConstructionBookkeeping from "../../components/ConstructionBookkeeping.astro";
 import SyncDiagram from "../../components/SyncDiagram.astro";
 import { ASSESSMENT_URL, BOOKING_URL, SERVICE_STARTING_PRICE } from "../../lib/site";
+import FaqSection from "../../components/FaqSection.astro";
+import { serviceFaqs } from "../../lib/service-faqs";
 
 export async function getStaticPaths() {
   const services = await getCollection("services");
@@ -16,6 +18,7 @@ export async function getStaticPaths() {
 
 const { service } = Astro.props;
 const { Content } = await render(service);
+const faq = serviceFaqs[service.id];
 const startingPrice = SERVICE_STARTING_PRICE[service.id];
 const isCatchUp = service.id === "catch-up-bookkeeping";
 const useAssessmentCta = isCatchUp || service.id === "portfolio-bookkeeping";
@@ -112,6 +115,7 @@ const breadcrumbSchema = {
 
     <div class="prose article-prose">
       <Content />
+      {faq && <FaqSection faq={faq} />}
     </div>
 
     <aside class="service-inline-cta mid-cta">

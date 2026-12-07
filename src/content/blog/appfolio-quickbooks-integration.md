@@ -3,7 +3,7 @@ title: "AppFolio and QuickBooks Don't Match: Why It Happens and How to Fix It"
 seoTitle: "AppFolio QuickBooks Integration: Why the Numbers Don't Match"
 description: "Here's why AppFolio, Buildium, or Stessa never matches QuickBooks Online, and how to fix the sync instead of working around it every month."
 date: 2026-06-11
-updatedDate: 2026-11-23
+updatedDate: 2026-12-07
 tags: ["software", "QuickBooks", "property management", "real estate"]
 draft: false
 ---

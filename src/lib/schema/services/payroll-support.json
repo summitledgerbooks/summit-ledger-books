@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How should a property management company handle payroll?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Run payroll through a provider like QuickBooks Payroll, Gusto, or ADP, then record each run in the books with wages, employer taxes, and benefits allocated to the right property or function. The provider calculates and remits the taxes; the bookkeeping side makes sure every run lands in the books correctly and the withholdings reconcile to what was actually remitted. Doing payroll by hand, calculating withholdings yourself, is where penalties come from."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can payroll costs be allocated to individual properties?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. In QuickBooks Online, maintenance tech and leasing staff hours can be allocated to properties using classes or locations, so each property's P&L carries its real share of labor cost. For development firms, the same approach allocates labor to projects. Without allocation, payroll sits in one overhead lump and you can't see what each property actually costs to manage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need payroll if I only pay contractors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not payroll in the W-2 sense, but you still need to track contractor payments for 1099 reporting, and you need to be sure the people you call contractors actually qualify as contractors. A maintenance person who works set hours with your tools on your schedule looks like an employee to the IRS, and misclassification penalties fall on you, not them. For the reporting side, see https://summitledgerbooks.com/blog/1099-contractors-rental-property-2026-threshold/"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which payroll provider works best with QuickBooks Online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "QuickBooks Payroll is built in, so there is no sync to maintain, which makes it the default choice when the books are already in QuickBooks Online. Gusto and ADP both integrate with QuickBooks Online and are worth a look when you need features QuickBooks Payroll lacks, like Gusto's contractor payments or ADP's HR tooling. The deciding factor is usually how cleanly payroll runs map to your property or project allocations, not the provider's headline features."
+      }
+    }
+  ]
+}

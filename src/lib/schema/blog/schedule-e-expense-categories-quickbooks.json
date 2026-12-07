@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Should I make separate expense accounts for each property?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Use one set of accounts and a class or location per property. Then run Profit and Loss by Class to get each Schedule E column."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a new water heater a repair or an improvement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the facts, and it's a common judgment call. Flag big-ticket items for your CPA rather than expensing them automatically."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do short-term rental cleaning fees go?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cleaning fees you charge guests are income on line 3. What you pay your cleaners is usually line 7."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does every rental go on Schedule E?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not always. The Schedule E instructions note situations, like providing substantial services, where a different form may apply. Your CPA decides where the activity is reported."
+      }
+    }
+  ]
+}
