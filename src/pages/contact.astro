@@ -4,6 +4,8 @@ import CtaSidecard from "../components/CtaSidecard.astro";
 import GoogleRating from "../components/GoogleRating.astro";
 import { ASSESSMENT_URL } from "../lib/site";
 import contactSchema from "../lib/schema/schema-contact-page.json";
+import BbbSeal from "../components/BbbSeal.astro";
+import BbbReviewButton from "../components/BbbReviewButton.astro";
 ---
 
 <Base title="Contact" description="Get a free audit of your books from Summit Ledger Books in Kaysville, UT. Call 385-450-2276 or email austin@summitledgerbooks.com.">
@@ -55,6 +57,13 @@ import contactSchema from "../lib/schema/schema-contact-page.json";
 
     <h2 style="margin-top: var(--space-xl);">Email or call</h2>
     <p>Email <a href="mailto:austin@summitledgerbooks.com">austin@summitledgerbooks.com</a> or call <a href="tel:+13854502276">385-450-2276</a>. If you use the form, I'll get back to you within one business day.</p>
+
+    <h2 style="margin-top: var(--space-xl);">Already a client?</h2>
+    <p>Summit Ledger Books is a BBB Accredited Business. If I've helped with your books, a short review on BBB helps other investors and contractors find me.</p>
+    <div class="badge-row" style="margin-bottom: var(--space-lg);">
+      <BbbReviewButton />
+      <BbbSeal />
+    </div>
 
     <h2 id="send-a-message" style="margin-top: var(--space-xl);">Send a message</h2>
     <form name="contact" method="POST" data-netlify="true" class="contact-form">

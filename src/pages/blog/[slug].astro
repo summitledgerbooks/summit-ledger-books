@@ -11,7 +11,8 @@ import FaqSection from "../../components/FaqSection.astro";
 import { blogFaqs } from "../../lib/blog-faqs";
 
 export async function getStaticPaths() {
-  const posts = await getCollection("blog");
+  // Drafts get a page in dev for previewing, but are not built for production.
+  const posts = await getCollection("blog", ({ data }) => import.meta.env.DEV || !data.draft);
   return posts.map((post) => ({
     params: { slug: post.id },
     props: { post, allPosts: posts },

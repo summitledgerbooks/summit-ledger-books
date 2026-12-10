@@ -6,6 +6,7 @@ import badgeQboLevel2 from "../assets/images/badge-qbo-level-2.png";
 import badgeQboPayroll from "../assets/images/badge-qbo-payroll.png";
 import { BOOKING_URL, PROADVISOR_URL } from "../lib/site";
 import assessmentFaq from "../lib/schema/schema-assessment-faq.json";
+import BbbSeal from "../components/BbbSeal.astro";
 ---
 
 <Base
@@ -103,6 +104,7 @@ import assessmentFaq from "../lib/schema/schema-assessment-faq.json";
         <Image src={badgeQboLevel2} alt="Certified QuickBooks Online ProAdvisor, Level 2" class="badge-img" width={56} height={56} densities={[1, 2]} />
       </a>
       <Image src={badgeQboPayroll} alt="QuickBooks Payroll certification" class="badge-img" width={56} height={56} densities={[1, 2]} />
+      <BbbSeal />
       <a href={PROADVISOR_URL} rel="noopener" class="badge-verify">Verify my ProAdvisor listing &rarr;</a>
     </div>
     <div id="my-cal-inline" class="cal-inline-embed"></div>

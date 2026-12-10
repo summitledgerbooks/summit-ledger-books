@@ -2396,3 +2396,20 @@ a.card-link:hover h3 {
     transition: none !important;
   }
 }
+
+/* ── BBB Accredited Business seal ── */
+.bbb-seal {
+  display: inline-block;
+  line-height: 1;
+}
+.bbb-seal img {
+  display: block;
+  width: 250px;
+  max-width: 100%;
+  height: auto;
+}
+.bbb-review-button img {
+  display: block;
+  width: 120px;
+  height: auto;
+}

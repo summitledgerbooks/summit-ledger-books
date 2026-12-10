@@ -8,6 +8,7 @@ import badgeQboLevel2 from "../assets/images/badge-qbo-level-2.png";
 import badgeQboPayroll from "../assets/images/badge-qbo-payroll.png";
 import { ASSESSMENT_URL, BOOKING_URL, GOOGLE_PROFILE_URL, PROADVISOR_URL } from "../lib/site";
 import homeFaq from "../lib/schema/schema-home-faq.json";
+import BbbSeal from "../components/BbbSeal.astro";
 
 const allPosts = await getCollection("blog", ({ data }) => !data.draft);
 const recentPosts = allPosts
@@ -213,6 +214,7 @@ const faqs = homeFaq.mainEntity;
               <Image src={badgeQboLevel2} alt="Certified QuickBooks Online ProAdvisor, Level 2" class="badge-img" width={56} height={56} densities={[1, 2]} />
             </a>
             <Image src={badgeQboPayroll} alt="QuickBooks Payroll certification" class="badge-img" width={56} height={56} densities={[1, 2]} />
+            <BbbSeal />
             <a href={PROADVISOR_URL} rel="noopener" class="badge-verify">Verify my ProAdvisor listing &rarr;</a>
           </div>
         </div>

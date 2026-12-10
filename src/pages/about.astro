@@ -5,8 +5,9 @@ import websiteHero from "../assets/images/website-hero.png";
 import badgeQboLevel2 from "../assets/images/badge-qbo-level-2.png";
 import badgeQboPayroll from "../assets/images/badge-qbo-payroll.png";
 import CtaSidecard from "../components/CtaSidecard.astro";
-import { BOOKING_URL, PROADVISOR_URL } from "../lib/site";
+import { BBB_PROFILE_URL, BOOKING_URL, PROADVISOR_URL } from "../lib/site";
 import aboutPageSchema from "../lib/schema/schema-about-page.json";
+import BbbSeal from "../components/BbbSeal.astro";
 ---
 
 <Base title="About Austin Adams" description="Meet Austin Adams, founder of Summit Ledger Books and a Certified QuickBooks Online ProAdvisor, Level 2, serving real estate and construction businesses in Utah.">
@@ -42,6 +43,8 @@ import aboutPageSchema from "../lib/schema/schema-about-page.json";
       <h2>Certifications</h2>
 
       <p>I'm a Certified QuickBooks Online ProAdvisor, Level 2, and I hold the QuickBooks Payroll certification. I keep both current, and you can verify them on <a href={PROADVISOR_URL} rel="noopener">my Intuit ProAdvisor listing</a>. The badges below are mine, not a team's.</p>
+
+      <p>Summit Ledger Books is also a BBB Accredited Business. You can read <a href={BBB_PROFILE_URL} target="_blank" rel="nofollow noopener">my BBB profile</a> or <a href="/downloads/bbb-certificate-of-accreditation.pdf">view the certificate (PDF)</a>.</p>
     </div>
 
     <div class="badge-row" style="margin: var(--space-lg) 0;">
@@ -49,6 +52,7 @@ import aboutPageSchema from "../lib/schema/schema-about-page.json";
         <Image src={badgeQboLevel2} alt="Certified QuickBooks Online ProAdvisor, Level 2" class="badge-img" width={80} height={80} densities={[1, 2]} />
       </a>
       <Image src={badgeQboPayroll} alt="QuickBooks Payroll certification" class="badge-img" width={80} height={80} densities={[1, 2]} />
+      <BbbSeal />
     </div>
 
     <div class="prose">

@@ -1,0 +1,22 @@
+---
+/**
+ * BBB Accredited Business dynamic Trust Seal.
+ * Uses the dynamic seal image served by BBB (not a saved copy), linked to the
+ * BBB Business Profile. The image updates itself if the rating changes.
+ * Use tone="dark" on dark backgrounds (white text seal).
+ */
+import { BBB_PROFILE_URL } from "../lib/site";
+
+interface Props {
+  tone?: "light" | "dark";
+}
+const { tone = "light" } = Astro.props;
+const src =
+  tone === "dark"
+    ? "https://seal-central-northern-western-arizona.bbb.org/seals/blue-seal-250-52-whitetxt-bbb-1000188669.png"
+    : "https://seal-central-northern-western-arizona.bbb.org/seals/blue-seal-250-52-bbb-1000188669.png";
+---
+
+<a href={`${BBB_PROFILE_URL}/#sealclick`} target="_blank" rel="nofollow noopener" class="bbb-seal">
+  <img src={src} width="250" height="52" style="border: 0;" alt="Summit Ledger Books BBB Business Review" loading="lazy" decoding="async" />
+</a>
