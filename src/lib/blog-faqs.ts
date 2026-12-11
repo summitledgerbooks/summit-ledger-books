@@ -8,6 +8,7 @@ import softCostsFaq from "./schema/blog/construction-soft-costs-tracking.json";
 import jobCostFlipFaq from "./schema/blog/job-cost-house-flip-quickbooks.json";
 import ownerDrawFaq from "./schema/blog/owner-draw-rental-property-llc.json";
 import softwareComparedFaq from "./schema/blog/property-management-software-compared.json";
+import recordRentalPurchaseFaq from "./schema/blog/record-rental-property-purchase-quickbooks.json";
 import rentRollFaq from "./schema/blog/rent-roll-reconciliation.json";
 import repairsVsImprovementsFaq from "./schema/blog/repairs-vs-improvements-rental-property.json";
 import scheduleEFaq from "./schema/blog/schedule-e-expense-categories-quickbooks.json";
@@ -25,6 +26,7 @@ export const blogFaqs: Record<string, FaqPageSchema> = {
   "job-cost-house-flip-quickbooks": jobCostFlipFaq as FaqPageSchema,
   "owner-draw-rental-property-llc": ownerDrawFaq as FaqPageSchema,
   "property-management-software-compared": softwareComparedFaq as FaqPageSchema,
+  "record-rental-property-purchase-quickbooks": recordRentalPurchaseFaq as FaqPageSchema,
   "rent-roll-reconciliation": rentRollFaq as FaqPageSchema,
   "repairs-vs-improvements-rental-property": repairsVsImprovementsFaq as FaqPageSchema,
   "schedule-e-expense-categories-quickbooks": scheduleEFaq as FaqPageSchema,
