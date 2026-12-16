@@ -1,6 +1,6 @@
 /**
  * Posts that end with the Books Checkup CTA.
- * The quiz is for landlords, flippers, and wholesalers, so this list is
+ * The quiz also covers trades and service businesses. This list stays
  * rental, flip, wholesale, and property-investor posts only.
  * Left off on purpose: real estate agents, construction and trades,
  * property-management trust accounts, general small-business posts,
