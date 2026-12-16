@@ -9,6 +9,7 @@ import badgeQboPayroll from "../assets/images/badge-qbo-payroll.png";
 import { ASSESSMENT_URL, BOOKING_URL, GOOGLE_PROFILE_URL, PROADVISOR_URL } from "../lib/site";
 import homeFaq from "../lib/schema/schema-home-faq.json";
 import BbbSeal from "../components/BbbSeal.astro";
+import BooksCheckupCta from "../components/BooksCheckupCta.astro";
 
 const allPosts = await getCollection("blog", ({ data }) => !data.draft);
 const recentPosts = allPosts
@@ -136,6 +137,8 @@ const faqs = homeFaq.mainEntity;
       </div>
     </div>
   </section>
+
+  <BooksCheckupCta variant="home" />
 
   <section class="container section-block">
     <h2>Why clients work with me</h2>

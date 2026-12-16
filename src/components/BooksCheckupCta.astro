@@ -1,0 +1,44 @@
+---
+interface Props {
+  /** home: compact section. short: end of an investor post. line: one text link. */
+  variant?: "home" | "short" | "line";
+}
+
+const { variant = "short" } = Astro.props;
+
+const href = "/books-checkup/";
+const headline = "Which Bookkeeping Mistake Should You Fix First?";
+const body =
+  "Answer 10 quick questions about how you keep your books. It takes about 3 minutes. You'll get a short report that names the mistake to fix first, why it matters, and a few things you can do yourself this week.";
+const shortBody =
+  "Answer 10 quick questions about how you keep your books. It takes about 3 minutes.";
+const tag = "Free. Built for landlords, flippers and wholesalers.";
+const button = "Take the free Books Checkup";
+const headingId = variant === "home" ? "books-checkup-heading" : "books-checkup-cta-heading";
+---
+
+{variant === "line" && (
+  <p class="checkup-line">
+    <a href={href}>{button}</a>. {tag}
+  </p>
+)}
+
+{variant === "home" && (
+  <section class="container checkup-home" aria-labelledby={headingId}>
+    <div class="card checkup-callout">
+      <p class="checkup-kicker">{tag}</p>
+      <h2 id={headingId}>{headline}</h2>
+      <p class="checkup-body">{body}</p>
+      <a class="btn btn-outline" href={href}>{button}</a>
+    </div>
+  </section>
+)}
+
+{variant === "short" && (
+  <aside class="checkup-short checkup-callout" aria-labelledby={headingId}>
+    <p class="checkup-kicker">{tag}</p>
+    <h2 id={headingId}>{headline}</h2>
+    <p class="checkup-body">{shortBody}</p>
+    <a class="btn btn-outline" href={href}>{button}</a>
+  </aside>
+)}
