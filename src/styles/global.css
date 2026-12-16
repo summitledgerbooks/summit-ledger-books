@@ -2413,3 +2413,133 @@ a.card-link:hover h3 {
   width: 120px;
   height: auto;
 }
+
+/* ── Books checkup ── */
+.checkup-panel {
+  max-width: 42rem;
+}
+.checkup-intro {
+  max-width: 42rem;
+  margin-bottom: var(--space-lg);
+}
+.checkup-note {
+  margin-top: var(--space-md);
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+.checkup-progress {
+  margin-bottom: var(--space-md);
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+.checkup-question {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.checkup-legend {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--color-navy);
+  font-size: clamp(1.35rem, 1.1rem + 1vw, 1.75rem);
+  line-height: 1.25;
+  margin-bottom: var(--space-md);
+  padding: 0;
+}
+.checkup-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.checkup-option {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  cursor: pointer;
+}
+.checkup-option:has(input:checked) {
+  border-color: var(--color-primary);
+  background: var(--color-band);
+}
+.checkup-option:has(input:focus-visible) {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 2px;
+}
+.checkup-option input {
+  accent-color: var(--color-primary);
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-top: 0.2rem;
+  flex-shrink: 0;
+}
+.checkup button {
+  font-family: inherit;
+}
+.checkup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: var(--space-lg);
+}
+.checkup-opening {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin-bottom: var(--space-md);
+}
+.checkup-links {
+  list-style: none;
+  padding: 0;
+}
+.checkup-links li {
+  margin-bottom: var(--space-sm);
+}
+.checkup-report h2:first-of-type {
+  margin-top: var(--space-lg);
+}
+.checkup-submit-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-top: var(--space-md);
+}
+.checkup-consent {
+  flex: 1 1 16rem;
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+.checkup-skip-row {
+  margin-top: var(--space-md);
+}
+.checkup-skip {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--color-primary);
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.checkup-skip:hover {
+  color: var(--color-primary-hover);
+}
+.checkup-skip:focus-visible {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 3px;
+}
+#checkup-followup {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+}
+#checkup-confirmation {
+  margin-top: var(--space-lg);
+}

@@ -5,3 +5,6 @@ seo-blog-post/
 .env
 .env.*
 !.env.example
+
+# Local Netlify folder
+.netlify
