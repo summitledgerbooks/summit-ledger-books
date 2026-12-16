@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import BooksCheckupCta from "../../components/BooksCheckupCta.astro";
 
 const emailError = Astro.url.searchParams.get("error") === "email";
 ---
@@ -13,6 +14,7 @@ const emailError = Astro.url.searchParams.get("error") === "email";
     <p style="color: var(--color-text-muted); max-width: 42rem; margin-bottom: var(--space-lg);">
       Share your email and I'll send you lite versions of five spreadsheets I use with real estate clients: the Landlord Rental Bookkeeping Tracker, Rental &amp; BRRRR Deal Analyzer, House Flip Budget &amp; Profit Tracker, Partner Profit Split Tracker, and Agent Commission &amp; Expense Tracker.
     </p>
+    <BooksCheckupCta variant="line" />
 
     <!-- Registered with Netlify at deploy time. The visible form posts to the subscribe function, which forwards a copy here. -->
     <form name="free-templates" data-netlify="true" netlify-honeypot="bot-field" hidden>
