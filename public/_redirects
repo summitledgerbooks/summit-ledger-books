@@ -1,0 +1,6 @@
+# Legacy root URL for the owner-draw post. One rule matches with or without a slash.
+/owner-draw-rental-property-llc  /blog/owner-draw-rental-property-llc/  301
+
+# The 404 document exists, so force the status. Unknown paths still use 404.html.
+/404.html  /404.html  404!
+/404       /404.html  404!
