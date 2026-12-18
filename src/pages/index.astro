@@ -1,5 +1,5 @@
 ---
-import { Image } from "astro:assets";
+import { Image, getImage } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import { getCollection } from "astro:content";
 import headshot from "../assets/images/austin-headshot.png";
@@ -16,11 +16,17 @@ const recentPosts = allPosts
   .slice(0, 3);
 
 const faqs = homeFaq.mainEntity;
+
+// Phones only show a tall center slice of the banner, so send just that slice
+const heroMobile = await getImage({ src: heroBanner, width: 560, height: 1024, fit: "cover", position: "center" });
 ---
 
 <Base seoTitle="Real Estate & Construction Bookkeeper in Kaysville, UT" description="Certified QuickBooks Online ProAdvisor, Level 2, for Utah real estate investors, property managers, and contractors. Books closed by the 10th. Starts at $150 per month.">
   <section class="hero hero--photo">
-    <Image src={heroBanner} alt="" class="hero-bg" width={1920} densities={[1, 2]} loading="eager" fetchpriority="high" />
+    <picture>
+      <source media="(max-width: 30rem)" srcset={heroMobile.src} />
+      <Image src={heroBanner} alt="Snow-capped mountain peaks under a pale sky" class="hero-bg" width={1536} loading="eager" fetchpriority="high" />
+    </picture>
     <div class="container">
       <div class="hero-panel">
         <h1>Bookkeeping for Utah real estate and construction businesses</h1>

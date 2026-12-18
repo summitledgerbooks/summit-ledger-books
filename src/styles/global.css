@@ -704,9 +704,9 @@ main {
 .hero .container {
   animation: hero-rise 500ms var(--ease-out) both;
 }
+/* No opacity fade: hidden text delays Largest Contentful Paint */
 @keyframes hero-rise {
   from {
-    opacity: 0;
     transform: translateY(8px);
   }
 }

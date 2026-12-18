@@ -26,6 +26,7 @@ const buildDate = new Date().toISOString().slice(0, 10);
 export default defineConfig({
   site: "https://summitledgerbooks.com",
   trailingSlash: "always",
+  build: { inlineStylesheets: "always" },
   integrations: [
     sitemap({
       filter: (page) => !page.includes("/free-templates/thanks"),
