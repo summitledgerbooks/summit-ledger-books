@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import BooksCheckupCta from "../../components/BooksCheckupCta.astro";
 import { BOOKING_URL } from "../../lib/site";
 import { ETSY_SHOP_URL } from "../../data/templates";
 ---
@@ -20,6 +21,7 @@ import { ETSY_SHOP_URL } from "../../data/templates";
     <p style="margin-bottom: var(--space-md);">
       <a href={ETSY_SHOP_URL} target="_blank" rel="noopener noreferrer">See the full versions in the Etsy shop</a>
     </p>
+    <BooksCheckupCta variant="line" />
     <p>
       <a class="btn btn-primary" href={BOOKING_URL}>Book a free call</a>
     </p>

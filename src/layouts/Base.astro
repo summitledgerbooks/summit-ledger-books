@@ -25,9 +25,10 @@ interface Props {
   bookingBar?: boolean;
   noindex?: boolean;
   noCanonical?: boolean;
+  analytics?: boolean;
 }
 
-const { title, seoTitle, description, ogType, ogImage, bookingBar = false, noindex = false, noCanonical = false } = Astro.props;
+const { title, seoTitle, description, ogType, ogImage, bookingBar = false, noindex = false, noCanonical = false, analytics = true } = Astro.props;
 const pathname = Astro.url.pathname;
 const path = pathname === "/" ? "/" : pathname.replace(/\/$/, "");
 
@@ -54,7 +55,7 @@ serviceGroups[0].items.push(...sortedServices.filter((s) => !grouped.has(s.id)))
     <SEO title={title} seoTitle={seoTitle} description={description} ogType={ogType} ogImage={ogImage} noindex={noindex} noCanonical={noCanonical} />
     <link rel="preload" href={plexSans400} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={plexSerif600} as="font" type="font/woff2" crossorigin />
-    <script is:inline>
+    {analytics && <script is:inline>
       window.addEventListener("load", function () {
         var ga = document.createElement("script");
         ga.src = "https://www.googletagmanager.com/gtag/js?id=G-ERKMFNNSXR";
@@ -68,7 +69,7 @@ serviceGroups[0].items.push(...sortedServices.filter((s) => !grouped.has(s.id)))
         function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}
         loadScript(function(){beTracker.t({hash:"2a4c402b57cbd4be98358aacd61e78b2"})});
       });
-    </script>
+    </script>}
   </head>
   <body class={bookingBar ? "has-booking-bar" : undefined}>
     <header class="site-header">
@@ -101,6 +102,7 @@ serviceGroups[0].items.push(...sortedServices.filter((s) => !grouped.has(s.id)))
           <li><a href="/pricing/" aria-current={path === "/pricing" ? "page" : undefined}>Pricing</a></li>
           <li><a href="/about/" aria-current={path === "/about" ? "page" : undefined}>About</a></li>
           <li><a href="/blog/" aria-current={path.startsWith("/blog") ? "page" : undefined}>Blog</a></li>
+          <li><a href="/books-checkup/" aria-current={path === "/books-checkup" ? "page" : undefined}>Books Checkup</a></li>
           <li><a href="/faq/" aria-current={path === "/faq" ? "page" : undefined}>FAQ</a></li>
           <li><a href="/contact/" aria-current={path === "/contact" ? "page" : undefined}>Contact</a></li>
           <li class="nav-templates-mobile"><a href="/templates/" aria-current={path === "/templates" ? "page" : undefined}>Templates</a></li>
@@ -137,6 +139,7 @@ serviceGroups[0].items.push(...sortedServices.filter((s) => !grouped.has(s.id)))
               <li><a href="/services/">Services</a></li>
               <li><a href="/templates/">Templates</a></li>
               <li><a href="/free-templates/">Free Templates</a></li>
+              <li><a href="/books-checkup/">Books Checkup</a></li>
               <li><a href="/pricing/">Pricing</a></li>
               <li><a href="/faq/">FAQ</a></li>
               <li><a href="/blog/">Blog</a></li>

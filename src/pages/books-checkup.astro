@@ -1,0 +1,329 @@
+---
+import Base from "../layouts/Base.astro";
+import { QUESTIONS, REPORTS } from "../lib/books-checkup.mjs";
+
+function external(href: string) {
+  if (href.startsWith("https://summitledgerbooks.com/")) return {};
+  return { target: "_blank", rel: "noopener noreferrer" };
+}
+---
+
+<Base
+  title="Which Bookkeeping Mistake Should You Fix First?"
+  description="Answer 10 quick questions about how you keep your books. You'll get a short report that names the mistake to fix first, why it matters, and a few things to do this week."
+  analytics={false}
+>
+  <div class="container checkup">
+    <div class="checkup-panel">
+      <!-- Registered with Netlify at deploy time. The visible form posts to the quiz function. -->
+      <form name="books-checkup" data-netlify="true" netlify-honeypot="bot-field" hidden>
+        <input type="hidden" name="form-name" value="books-checkup" />
+        <input type="hidden" name="subject" />
+        <input name="name" />
+        <input type="email" name="email" />
+        <input name="phone" />
+        <input name="submitted" />
+        <input name="fit-score" />
+        <input name="fit-reason" />
+        <input name="top-mistake" />
+        <input name="second-mistake" />
+        <input name="all-scores" />
+        <textarea name="message"></textarea>
+        <textarea name="answers"></textarea>
+        <textarea name="call-questions"></textarea>
+        <input name="bot-field" />
+      </form>
+
+      <h1>Which Bookkeeping Mistake Should You Fix First?</h1>
+
+      <noscript>
+        <p>This checkup runs in your browser. Turn on JavaScript to answer the questions and see your report.</p>
+      </noscript>
+
+      <section id="checkup-landing">
+        <p class="checkup-intro">
+          Answer 10 quick questions about how you keep your books. It takes about 3 minutes. You'll get a short report that names the mistake to fix first, why it matters, and a few things you can do yourself this week.
+        </p>
+        <button type="button" class="btn btn-primary" id="checkup-start">Start the checkup</button>
+        <p class="checkup-note">Free. Built for landlords, flippers, wholesalers, and trades and service businesses.</p>
+      </section>
+
+      <section id="checkup-questions" hidden>
+        <p class="checkup-progress" id="checkup-progress"></p>
+        <p class="form-error" id="checkup-question-error" role="alert"></p>
+        {QUESTIONS.map((question) => (
+          <fieldset class="checkup-question" data-question={question.id} hidden>
+            <legend class="checkup-legend" tabindex="-1">{question.prompt}</legend>
+            {question.help && <p class="form-note" id={`${question.id}-help`}>{question.help}</p>}
+            <div class="checkup-options" role="presentation">
+              {question.options.map((option) => (
+                <label class="checkup-option">
+                  <input
+                    type="radio"
+                    name={question.id}
+                    value={option.id}
+                    aria-describedby={question.help ? `${question.id}-help` : undefined}
+                  />
+                  <span>{option.label}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        ))}
+        <div class="checkup-actions">
+          <button type="button" class="btn btn-outline" id="checkup-back">Back</button>
+          <button type="button" class="btn btn-primary" id="checkup-next">Next</button>
+        </div>
+      </section>
+
+      <section id="checkup-results" hidden>
+        {REPORTS.map((report) => (
+          <article class="prose checkup-report" data-report={report.id} hidden>
+            <p class="checkup-opening" tabindex="-1">{report.opening}</p>
+            {report.sections.map((section) => (
+              <section>
+                {section.title && <h2>{section.title}</h2>}
+                {section.blocks.map((block) => {
+                  if (block.kind === "p") {
+                    return (
+                      <p>
+                        {block.parts.map((part) =>
+                          part.href ? (
+                            <a href={part.href} {...external(part.href)}>{part.text || part.href}</a>
+                          ) : (
+                            part.text
+                          ),
+                        )}
+                      </p>
+                    );
+                  }
+                  if (block.kind === "ol") {
+                    return (
+                      <ol>
+                        {block.items.map((item) => <li>{item}</li>)}
+                      </ol>
+                    );
+                  }
+                  if (block.kind === "links") {
+                    return (
+                      <ul class="checkup-links">
+                        {block.items.map((item) => (
+                          <li>
+                            {item.prefix}
+                            <a href={item.href} {...external(item.href)}>{item.title}</a>
+                          </li>
+                        ))}
+                      </ul>
+                    );
+                  }
+                  if (block.kind === "secondary") {
+                    return <p class="checkup-secondary" data-secondary hidden></p>;
+                  }
+                  return null;
+                })}
+              </section>
+            ))}
+            {report.disclaimer && <p class="checkup-disclaimer">{report.disclaimer}</p>}
+          </article>
+        ))}
+
+        <div id="checkup-followup">
+          <h2>Email me my report</h2>
+          <p class="checkup-intro">Want a copy in your inbox? Leave your email and I'll send it.</p>
+          <form class="checkup-form" id="checkup-email-form" method="POST" action="/.netlify/functions/quiz-submit">
+            <p class="form-honeypot" aria-hidden="true">
+              <label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+            </p>
+            {QUESTIONS.map((question) => (
+              <input type="hidden" name={question.id} value="" />
+            ))}
+            <p class="form-error" id="checkup-form-error" role="alert"></p>
+            <div class="form-group">
+              <label for="checkup-first-name">First name (required to send)</label>
+              <input type="text" id="checkup-first-name" name="first-name" autocomplete="given-name" required aria-required="true" />
+            </div>
+            <div class="form-group">
+              <label for="checkup-email">Email (required to send)</label>
+              <input type="email" id="checkup-email" name="email" autocomplete="email" required aria-required="true" />
+            </div>
+            <div class="form-group">
+              <label for="checkup-phone">Phone (optional)</label>
+              <input type="tel" id="checkup-phone" name="phone" autocomplete="tel" aria-describedby="checkup-phone-help" />
+              <p class="form-note" id="checkup-phone-help">Optional. If you leave a number, I may call to see if you have questions about your report.</p>
+            </div>
+            <div class="checkup-submit-row">
+              <p class="checkup-consent">
+                Email me my report, a few follow-up emails about my results, and your newsletter. I can unsubscribe anytime. See the <a href="/privacy/">Privacy Policy</a>.
+              </p>
+              <button type="submit" class="btn btn-primary">Email me my report</button>
+            </div>
+            <p class="checkup-skip-row">
+              <button type="button" class="checkup-skip" id="checkup-skip">No thanks, I'll read it here.</button>
+            </p>
+          </form>
+        </div>
+        <p class="success-msg" id="checkup-confirmation" hidden tabindex="-1"></p>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { scoreAnswers, secondaryLine } from "../lib/books-checkup.mjs";
+
+  const landing = document.getElementById("checkup-landing");
+  const questions = document.getElementById("checkup-questions");
+  const results = document.getElementById("checkup-results");
+  const progress = document.getElementById("checkup-progress");
+  const questionError = document.getElementById("checkup-question-error");
+  const start = document.getElementById("checkup-start");
+  const back = document.getElementById("checkup-back");
+  const next = document.getElementById("checkup-next");
+  const followup = document.getElementById("checkup-followup");
+  const emailForm = document.getElementById("checkup-email-form");
+  const formError = document.getElementById("checkup-form-error");
+  const confirmation = document.getElementById("checkup-confirmation");
+  const skip = document.getElementById("checkup-skip");
+  const fieldsets = [...document.querySelectorAll(".checkup-question")];
+  const reports = [...document.querySelectorAll(".checkup-report")];
+
+  let index = 0;
+
+  function focusElement(element) {
+    if (!element) return;
+    element.setAttribute("tabindex", "-1");
+    element.focus();
+  }
+
+  function showLanding() {
+    landing.hidden = false;
+    questions.hidden = true;
+    results.hidden = true;
+    focusElement(start);
+  }
+
+  function showQuestion(nextIndex) {
+    index = nextIndex;
+    landing.hidden = true;
+    questions.hidden = false;
+    results.hidden = true;
+    questionError.textContent = "";
+    fieldsets.forEach((fieldset, fieldsetIndex) => {
+      fieldset.hidden = fieldsetIndex !== index;
+    });
+    progress.textContent = `Question ${index + 1} of 10`;
+    next.textContent = index === fieldsets.length - 1 ? "See my report" : "Next";
+    focusElement(fieldsets[index].querySelector(".checkup-legend"));
+  }
+
+  function readAnswers() {
+    const answers = {};
+    for (const fieldset of fieldsets) {
+      const selected = fieldset.querySelector("input:checked");
+      answers[fieldset.dataset.question] = selected ? selected.value : "";
+    }
+    return answers;
+  }
+
+  function showReport() {
+    const scored = scoreAnswers(readAnswers());
+    if (!scored) {
+      questionError.textContent = "Please choose an answer.";
+      return;
+    }
+    const reportId = scored.clean ? "clean" : scored.top;
+    questions.hidden = true;
+    results.hidden = false;
+    let shown = null;
+    for (const report of reports) {
+      const match = report.dataset.report === reportId;
+      report.hidden = !match;
+      if (match) shown = report;
+    }
+    const slot = shown?.querySelector("[data-secondary]");
+    if (slot) {
+      if (scored.secondary) {
+        slot.hidden = false;
+        slot.textContent = secondaryLine(scored.secondary);
+      } else {
+        slot.hidden = true;
+        slot.textContent = "";
+      }
+    }
+    for (const [key, value] of Object.entries(scored.answers)) {
+      const input = emailForm.querySelector(`input[name="${key}"]`);
+      if (input) input.value = value;
+    }
+    followup.hidden = false;
+    confirmation.hidden = true;
+    focusElement(shown?.querySelector(".checkup-opening"));
+  }
+
+  start?.addEventListener("click", () => showQuestion(0));
+
+  back?.addEventListener("click", () => {
+    if (index === 0) showLanding();
+    else showQuestion(index - 1);
+  });
+
+  next?.addEventListener("click", () => {
+    const selected = fieldsets[index].querySelector("input:checked");
+    if (!selected) {
+      questionError.textContent = "Please choose an answer.";
+      fieldsets[index].querySelector("input")?.focus();
+      return;
+    }
+    questionError.textContent = "";
+    if (index === fieldsets.length - 1) showReport();
+    else showQuestion(index + 1);
+  });
+
+  skip?.addEventListener("click", () => {
+    followup.hidden = true;
+    const shown = results.querySelector(".checkup-report:not([hidden]) .checkup-opening");
+    focusElement(shown);
+  });
+
+  emailForm?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const submit = emailForm.querySelector("[type='submit']");
+    formError.textContent = "";
+    submit.disabled = true;
+    submit.setAttribute("aria-busy", "true");
+    const answers = readAnswers();
+    for (const [key, value] of Object.entries(answers)) {
+      const input = emailForm.querySelector(`input[name="${key}"]`);
+      if (input) input.value = value;
+    }
+    try {
+      const response = await fetch("/.netlify/functions/quiz-submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          firstName: emailForm.querySelector("[name='first-name']").value,
+          email: emailForm.querySelector("[name='email']").value,
+          phone: emailForm.querySelector("[name='phone']").value,
+          answers,
+          "bot-field": emailForm.querySelector("[name='bot-field']").value,
+        }),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok || data.ok === false) {
+        formError.textContent = data.error || "Something went wrong. Please try again.";
+        submit.disabled = false;
+        submit.removeAttribute("aria-busy");
+        return;
+      }
+      followup.hidden = true;
+      confirmation.hidden = false;
+      let text = "Thanks. I'll email your report to the address you entered.";
+      if (data.doubleOptIn) text += " Check your inbox to confirm.";
+      confirmation.textContent = text;
+      focusElement(confirmation);
+    } catch {
+      formError.textContent = "Something went wrong. Please try again.";
+      submit.disabled = false;
+      submit.removeAttribute("aria-busy");
+    }
+  });
+</script>

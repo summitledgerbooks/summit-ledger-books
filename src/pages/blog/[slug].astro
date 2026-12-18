@@ -8,6 +8,8 @@ import { BOOKING_URL } from "../../lib/site";
 import { freeTemplatePosts } from "../../data/templates";
 import FreeTemplatesPromo from "../../components/FreeTemplatesPromo.astro";
 import FaqSection from "../../components/FaqSection.astro";
+import BooksCheckupCta from "../../components/BooksCheckupCta.astro";
+import { booksCheckupPosts } from "../../data/books-checkup-posts";
 import { blogFaqs } from "../../lib/blog-faqs";
 
 export async function getStaticPaths() {
@@ -154,6 +156,8 @@ const breadcrumbSchema = {
       <Content />
       {faq && <FaqSection faq={faq} jsonLdOnly={faqInArticle} />}
     </div>
+
+    {booksCheckupPosts.has(post.id) && <BooksCheckupCta variant="short" />}
 
     <div class="article-cta">
       <p>Want clean books for your real estate portfolio?</p>

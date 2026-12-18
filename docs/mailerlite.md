@@ -65,3 +65,9 @@ A filled honeypot (`bot-field`) is ignored: no MailerLite call and no Forms entr
 6. Submit `not-an-email`. The form should show an error, and nothing should be stored.
 
 Function logs are under the deploy's **Functions** tab, in `subscribe`.
+
+## Books checkup
+
+`/.netlify/functions/quiz-submit` uses the same `MAILERLITE_API_KEY`. It looks up the groups **Books Checkup Quiz** and **Newsletter** by exact name, and falls back to built-in ids (or `MAILERLITE_QUIZ_GROUP_ID` and `MAILERLITE_NEWSLETTER_GROUP_ID` when those are set). It never assigns **Free Templates**.
+
+On any deploy where `CONTEXT` is not `production` (deploy previews, branch deploys, and local dev), the function does not call MailerLite and does not store a Netlify Forms submission. It returns the payload it would have sent, with `dryRun: true`.

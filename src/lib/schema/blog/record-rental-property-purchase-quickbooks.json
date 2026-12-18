@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I just expense the closing costs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most costs of buying the property go into basis under Publication 551. Prepaid interest and the year's insurance are generally expenses. Loan costs are spread over the loan. Ask your CPA about anything unclear."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I record the full loan amount if the money never hit my bank account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The lender wires it straight to the title company, and you still owe it. Record the full loan amount on the statement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I paid the earnest money from my personal account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Then the business didn't pay it. Record it as money you put in, or as a loan from you, depending on how your entity is set up. Ask your CPA which fits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the depreciation start on the closing date?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Publication 527 says you place rental property in service when it's ready and available for rent. That may be later than closing if the house needs work first. Your CPA picks the date."
+      }
+    }
+  ]
+}
