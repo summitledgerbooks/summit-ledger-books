@@ -9,6 +9,7 @@
 export const booksCheckupPosts = new Set([
   "1031-exchange-bookkeeping-journal-entries",
   "1099-contractors-rental-property-2026-threshold",
+  "allocate-land-vs-building-rental-property",
   "appfolio-quickbooks-integration",
   "automate-rental-property-bookkeeping",
   "bookkeeping-multiple-llcs",
