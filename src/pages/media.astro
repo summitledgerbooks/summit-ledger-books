@@ -1,0 +1,83 @@
+---
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import websiteHero from "../assets/images/website-hero.png";
+import { BBB_PROFILE_URL, BOOKING_URL, PROADVISOR_URL } from "../lib/site";
+
+// DRAFT copy for Austin to edit. Every fact here comes from the About page.
+const topics = [
+  {
+    title: "Repairs vs. improvements, the bill new landlords get wrong most often",
+    href: "/blog/repairs-vs-improvements-rental-property/",
+  },
+  {
+    title: "The 2026 change to the 1099 threshold, and what it means for landlords and flippers",
+    href: "/blog/1099-contractors-rental-property-2026-threshold/",
+  },
+  {
+    title: "Why AppFolio or Buildium and QuickBooks never agree, and how to fix it",
+    href: "/blog/appfolio-quickbooks-integration/",
+  },
+  {
+    title: "Keeping clean books across multiple LLCs",
+    href: "/blog/bookkeeping-multiple-llcs/",
+  },
+  {
+    title: "Short-term rental taxes and bookkeeping in Utah",
+    href: "/blog/utah-short-term-rental-taxes-bookkeeping/",
+  },
+  {
+    title: "What a software engineer does differently with a set of books: automation, AI, and treating a reconciliation that won't balance like a bug",
+    href: "/about/",
+  },
+];
+---
+
+<Base
+  title="Media and Speaking"
+  seoTitle="Media and Speaking | Austin Adams, Summit Ledger Books"
+  description="Bio, headshot, and interview topics for podcast hosts, reporters, and event organizers who want to talk real estate bookkeeping with Austin Adams."
+>
+  <div class="container">
+    <div class="prose">
+      <h1>Media and Speaking</h1>
+      <p>I'm available for podcast interviews, reporter questions, and talks to real estate investor groups. Everything a host or writer needs is on this page. If something is missing, email <a href="mailto:austin@summitledgerbooks.com">austin@summitledgerbooks.com</a> and I'll send it.</p>
+
+      <h2>Topics I Can Speak On</h2>
+      <ul>
+        {topics.map((topic) => (
+          <li><a href={topic.href}>{topic.title}</a></li>
+        ))}
+      </ul>
+      <p>I also built a free <a href="/repairs-vs-improvements-calculator/">repairs vs. improvements calculator</a> that your audience can use.</p>
+
+      <h2>Short Bio</h2>
+      <p>Austin Adams is the founder of Summit Ledger Books, a bookkeeping firm in Kaysville, Utah that works with real estate investors, property managers, and developers. He is a software engineer and a Certified QuickBooks Online ProAdvisor, Level 2.</p>
+
+      <h2>Longer Bio</h2>
+      <p>Austin Adams is the founder of Summit Ledger Books in Kaysville, Utah. He has spent his career as a software engineer building data systems where the numbers have to be right, and he brings the same habits to bookkeeping: precision, automation, and tracing a reconciliation that won't balance until he finds the cause.</p>
+      <p>Summit Ledger Books specializes in real estate. Austin keeps the books for investors, property managers, and developers across Utah, and he fixes the gaps between property management software like AppFolio or Buildium and QuickBooks Online. He is a Certified QuickBooks Online ProAdvisor, Level 2, holds the QuickBooks Payroll certification, and runs a BBB Accredited Business.</p>
+
+      <h2>Quick Facts</h2>
+      <ul>
+        <li><strong>Name:</strong> Austin Adams</li>
+        <li><strong>Title:</strong> Founder and Bookkeeper, Summit Ledger Books</li>
+        <li><strong>Location:</strong> Kaysville, Utah</li>
+        <li><strong>Credentials:</strong> <a href={PROADVISOR_URL} rel="noopener">Certified QuickBooks Online ProAdvisor, Level 2</a>, QuickBooks Payroll certification, <a href={BBB_PROFILE_URL} target="_blank" rel="nofollow noopener">BBB Accredited Business</a></li>
+        <li><strong>Website:</strong> <a href="https://summitledgerbooks.com/">summitledgerbooks.com</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/company/summit-ledger-books/" target="_blank" rel="noopener noreferrer">Summit Ledger Books</a></li>
+      </ul>
+
+      <h2>Headshot</h2>
+      <Image src={websiteHero} alt="Austin Adams, founder of Summit Ledger Books" width={480} height={320} style="border-radius: var(--radius-sm);" />
+      <p>You're welcome to use this photo with any story or episode I'm part of. <a href="/images/headshots/website-hero.png" download>Download the full-size headshot (PNG)</a>.</p>
+
+      <h2>How to Credit Me</h2>
+      <p>"Austin Adams, founder of Summit Ledger Books," with a link to <a href="https://summitledgerbooks.com/">https://summitledgerbooks.com/</a>.</p>
+
+      <h2>Get in Touch</h2>
+      <p>Email <a href="mailto:austin@summitledgerbooks.com">austin@summitledgerbooks.com</a> or call <a href="tel:+13854502276">385-450-2276</a>. I answer within one business day, and sooner if you're on a deadline.</p>
+      <p><a class="btn btn-primary" href={BOOKING_URL}>Book a Call</a></p>
+    </div>
+  </div>
+</Base>

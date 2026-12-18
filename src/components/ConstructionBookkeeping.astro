@@ -1,5 +1,5 @@
 ---
-import { ASSESSMENT_URL, GOOGLE_PROFILE_URL, PROADVISOR_URL } from "../lib/site";
+import { ASSESSMENT_URL, GOOGLE_PROFILE_URL, GOOGLE_REVIEW_COUNT, PROADVISOR_URL } from "../lib/site";
 import constructionSchema from "../lib/schema/schema-construction-page.json";
 
 const faq = constructionSchema["@graph"].find((node) => node["@type"] === "FAQPage");
@@ -22,7 +22,7 @@ const questions = faq && "mainEntity" in faq ? faq.mainEntity : [];
       <a class="btn-hero-secondary" href="/templates/">Get the Contractor Job Costing Workbook</a>
     </div>
     <p class="hero-trust">
-      <a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google (8 reviews)</a>
+      <a href={GOOGLE_PROFILE_URL}>★ 5.0 on Google ({GOOGLE_REVIEW_COUNT} reviews)</a>
       · <a href={PROADVISOR_URL} rel="noopener">Certified QuickBooks Online ProAdvisor, Level 2</a>
       · QuickBooks Payroll certification
     </p>

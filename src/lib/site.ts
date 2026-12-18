@@ -1,6 +1,8 @@
 export const BOOKING_URL = "https://cal.com/summit-ledger-books/consultation";
 export const ASSESSMENT_URL = "https://cal.com/summit-ledger-books/assessment-setup";
 export const GOOGLE_PROFILE_URL = "https://share.google/stdNUiJ9pPhlHABRA";
+/** Google review count shown across the site. Update here when a new review lands. */
+export const GOOGLE_REVIEW_COUNT = 9;
 export const PROADVISOR_URL =
   "https://proadvisor.intuit.com/app/accountant/search?searchId=summitledgerbooks";
 export const BBB_PROFILE_URL =

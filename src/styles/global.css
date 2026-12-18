@@ -2605,3 +2605,35 @@ a.card-link:hover h3 {
 #checkup-confirmation {
   margin-top: var(--space-lg);
 }
+
+/* ── Repairs vs. improvements calculator (reuses the checkup styles) ── */
+.roi .checkup-question {
+  margin-bottom: var(--space-lg);
+}
+.roi .checkup-legend {
+  font-family: inherit;
+  font-size: 1.0625rem;
+  line-height: 1.4;
+  margin-bottom: var(--space-sm);
+}
+.roi-optional {
+  font-size: 1.25rem;
+  margin: var(--space-xl) 0 var(--space-md);
+}
+.roi-result {
+  scroll-margin-top: 6rem; /* clears the sticky header when focused */
+}
+.roi-result,
+.roi-about {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+}
+@media (min-width: 48rem) {
+  .roi-options-row {
+    flex-direction: row;
+  }
+  .roi-options-row .checkup-option {
+    flex: 1;
+  }
+}

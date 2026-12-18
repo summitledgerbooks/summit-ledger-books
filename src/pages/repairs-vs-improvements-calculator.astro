@@ -1,0 +1,157 @@
+---
+import Base from "../layouts/Base.astro";
+import { ASSESSMENT_URL } from "../lib/site";
+import { QUESTIONS, VERDICTS } from "../lib/repair-or-improvement.mjs";
+
+const [statusQuestion, ...rentalQuestions] = QUESTIONS;
+const IRS_P527 = "https://www.irs.gov/publications/p527";
+const IRS_FAQ = "https://www.irs.gov/businesses/small-businesses-self-employed/tangible-property-final-regulations";
+const POST = "/blog/repairs-vs-improvements-rental-property/";
+---
+
+<Base
+  title="Repair or Improvement? Free Calculator for Rental Property Bills"
+  seoTitle="Repairs vs. Improvements Calculator for Rental Property"
+  description="Free calculator for landlords. Answer a few questions about a rental bill to see if it's a repair or an improvement, and which IRS safe harbors may apply."
+>
+  <div class="container checkup roi">
+    <div class="checkup-panel">
+      <h1>Repair or Improvement? Check a Rental Property Bill</h1>
+      <p class="checkup-intro">
+        Enter one bill and answer a few questions. You'll see whether it looks like a repair or an improvement, how to code it in QuickBooks, and which IRS safe harbors to ask your CPA about. Nothing you type here is sent or saved.
+      </p>
+
+      <noscript>
+        <p>This calculator runs in your browser. Turn on JavaScript to use it.</p>
+      </noscript>
+
+      <form id="roi-form" novalidate>
+        <fieldset class="checkup-question">
+          <legend class="checkup-legend">{statusQuestion.prompt}</legend>
+          <div class="checkup-options" role="presentation">
+            {statusQuestion.options.map((option) => (
+              <label class="checkup-option">
+                <input type="radio" name={statusQuestion.id} value={option.id} />
+                <span>{option.label}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="roi-cost">Amount of the bill</label>
+          <input type="text" id="roi-cost" name="cost" inputmode="decimal" autocomplete="off" placeholder="1,850" />
+        </div>
+
+        <div id="roi-rental-fields">
+          {rentalQuestions.map((question) => (
+            <fieldset class="checkup-question">
+              <legend class="checkup-legend">{question.prompt}</legend>
+              {question.help && <p class="form-note" id={`roi-${question.id}-help`}>{question.help}</p>}
+              <div class="checkup-options roi-options-row" role="presentation">
+                {question.options.map((option) => (
+                  <label class="checkup-option">
+                    <input type="radio" name={question.id} value={option.id} aria-describedby={question.help ? `roi-${question.id}-help` : undefined} />
+                    <span>{option.label}</span>
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+          ))}
+
+          <h2 class="roi-optional">Optional: check the small taxpayer safe harbor</h2>
+          <div class="form-group">
+            <label for="roi-basis">Building's unadjusted basis</label>
+            <input type="text" id="roi-basis" name="basis" inputmode="decimal" autocomplete="off" aria-describedby="roi-basis-help" />
+            <p class="form-note" id="roi-basis-help">Roughly what the building cost you, without the land and before depreciation. Your CPA or depreciation schedule has the exact number.</p>
+          </div>
+          <div class="form-group">
+            <label for="roi-year-total">Total spent on this building this year</label>
+            <input type="text" id="roi-year-total" name="yearTotal" inputmode="decimal" autocomplete="off" aria-describedby="roi-year-total-help" />
+            <p class="form-note" id="roi-year-total-help">All repairs, maintenance and improvements for the year, including this bill.</p>
+          </div>
+        </div>
+
+        <p class="form-error" id="roi-error" role="alert"></p>
+        <button type="submit" class="btn btn-primary">Check this bill</button>
+      </form>
+
+      <section id="roi-result" class="prose roi-result" tabindex="-1" hidden>
+        {Object.entries(VERDICTS).map(([id, verdict]) => (
+          <div data-verdict={id} hidden>
+            <p class="checkup-opening">{verdict.title}</p>
+            <p>{verdict.body}</p>
+            <p>{verdict.code}</p>
+          </div>
+        ))}
+        <div id="roi-harbors" hidden>
+          <h2>Safe harbors to ask your CPA about</h2>
+          <p>These IRS shortcuts can let you deduct a cost that would otherwise be capitalized. Your CPA decides whether to use them.</p>
+          <ul id="roi-harbor-list"></ul>
+        </div>
+        <p class="checkup-note">This is bookkeeping education. It isn't tax advice. Your CPA makes the tax calls.</p>
+      </section>
+    </div>
+
+    <div class="prose checkup-panel roi-about">
+      <h2>How the Calculator Decides</h2>
+      <p>
+        <a href={IRS_P527} target="_blank" rel="noopener noreferrer">IRS Publication 527</a> says you can generally deduct the cost of repairing or maintaining a rental, and you must capitalize the cost of improving it. A cost is an improvement if it's a betterment, a restoration, or an adaptation. The calculator asks about each one. If none fit, the bill is generally a repair.
+      </p>
+      <p>
+        It then checks the three safe harbors in the <a href={IRS_FAQ} target="_blank" rel="noopener noreferrer">IRS tangible property regulations FAQ</a>:
+      </p>
+      <ul>
+        <li><strong>De minimis:</strong> $2,500 or less per invoice or item, if you don't have an applicable financial statement.</li>
+        <li><strong>Routine maintenance:</strong> recurring upkeep you expect to do more than once in 10 years.</li>
+        <li><strong>Small taxpayers:</strong> a building with an unadjusted basis of $1 million or less, where the year's total for repairs, maintenance and improvements is no more than the lesser of $10,000 or 2% of that basis. You also need average annual gross receipts of $10 million or less.</li>
+      </ul>
+      <p>
+        The rules call for judgment, so treat the result as a starting point for your books and a question for your CPA. For the full walkthrough, including how I set this up in QuickBooks Online, read <a href={POST}>Repairs vs. Improvements on a Rental</a>.
+      </p>
+      <p>
+        If your repairs account already has a roof, a furnace, and a kitchen in it, <a href={ASSESSMENT_URL}>book a free books assessment</a>. It stays free whether or not you hire me.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { assess, harborLines } from "../lib/repair-or-improvement.mjs";
+
+  const form = document.getElementById("roi-form");
+  const rentalFields = document.getElementById("roi-rental-fields");
+  const error = document.getElementById("roi-error");
+  const result = document.getElementById("roi-result");
+  const harbors = document.getElementById("roi-harbors");
+  const harborList = document.getElementById("roi-harbor-list");
+
+  form.addEventListener("change", () => {
+    const status = new FormData(form).get("status");
+    rentalFields.hidden = status === "flip" || status === "preservice";
+  });
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const outcome = assess(Object.fromEntries(new FormData(form)));
+    if (!outcome) {
+      error.textContent = "Enter the bill amount and answer each question.";
+      result.hidden = true;
+      return;
+    }
+    error.textContent = "";
+    for (const block of result.querySelectorAll("[data-verdict]")) {
+      block.hidden = block.dataset.verdict !== outcome.verdict;
+    }
+    harbors.hidden = !outcome.safeHarbors;
+    harborList.replaceChildren(
+      ...harborLines(outcome.safeHarbors).map((text) => {
+        const item = document.createElement("li");
+        item.textContent = text;
+        return item;
+      }),
+    );
+    result.hidden = false;
+    result.focus();
+  });
+</script>

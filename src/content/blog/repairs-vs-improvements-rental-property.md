@@ -46,6 +46,8 @@ The FAQ also says the word "material" isn't defined in the regulations. You're e
 
 ![A decision flow for a rental bill. Ask if the work is a betterment, a restoration, or an adaptation. If no, code it to Repairs and Maintenance. If yes, code it to the improvements asset account, then ask your CPA about the safe harbors.](/images/blog/repairs-vs-improvements-rental-property/repair-or-improvement-flow.webp)
 
+Want to run one of your own bills through these questions? Use my free [repairs vs. improvements calculator](/repairs-vs-improvements-calculator/).
+
 ## Code It Right in QuickBooks Online
 
 Here's the setup I use for rental clients. It keeps the P&L and the depreciation schedule from fighting at tax time.
