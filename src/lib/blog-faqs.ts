@@ -1,6 +1,7 @@
 import type { FaqPageSchema } from "./faq";
 import exchange1031Faq from "./schema/blog/1031-exchange-bookkeeping-journal-entries.json";
 import contractors1099Faq from "./schema/blog/1099-contractors-rental-property-2026-threshold.json";
+import allocateLandBuildingFaq from "./schema/blog/allocate-land-vs-building-rental-property.json";
 import appfolioFaq from "./schema/blog/appfolio-quickbooks-integration.json";
 import agentsFaq from "./schema/blog/bookkeeping-for-real-estate-agents.json";
 import catchUpCostFaq from "./schema/blog/catch-up-bookkeeping-cost-landlords.json";
@@ -19,6 +20,7 @@ import strTaxesFaq from "./schema/blog/utah-short-term-rental-taxes-bookkeeping.
 export const blogFaqs: Record<string, FaqPageSchema> = {
   "1031-exchange-bookkeeping-journal-entries": exchange1031Faq as FaqPageSchema,
   "1099-contractors-rental-property-2026-threshold": contractors1099Faq as FaqPageSchema,
+  "allocate-land-vs-building-rental-property": allocateLandBuildingFaq as FaqPageSchema,
   "appfolio-quickbooks-integration": appfolioFaq as FaqPageSchema,
   "bookkeeping-for-real-estate-agents": agentsFaq as FaqPageSchema,
   "catch-up-bookkeeping-cost-landlords": catchUpCostFaq as FaqPageSchema,

@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I use the county assessor's dollar amounts instead of the percentage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Assessed values rarely match your actual purchase price. IRS Publication 551 and Publication 527 have you apply the ratio of land value to total assessed value against your actual basis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do closing costs get split between land and building too?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, for closing costs that go into property basis under Publication 551 (recording fees, title search, legal fees, and owner's title insurance). Loan fees and escrow deposits stay in their own accounts and are left out of the split."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I bought a condo or townhome with shared land?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check the county assessor record first. Many Utah townhomes and condos still show a land value for the unit's share of the common lot, while some condos show little or none. Confirm the right treatment with your CPA before booking zero land value."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I bought a rental years ago and never split land from building in QuickBooks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check the depreciation schedule on your prior tax returns first. Your CPA may already have separated land and building on Form 4562 even if QuickBooks still shows one combined asset. If the return has the split, your bookkeeper can reclassify QuickBooks to match. If the tax return itself never separated land, ask your CPA how to fix it."
+      }
+    }
+  ]
+}
