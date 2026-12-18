@@ -1,7 +1,7 @@
 ---
 title: "Do You Need to 1099 Your Contractor? The 2026 Threshold Change for Landlords and Flippers"
 seoTitle: "1099 Contractor Rule for 2026: $600 to $2,000"
-description: "The Form 1099-NEC threshold went from $600 to $2,000 for payments made in 2026. Here's who still gets a 1099, what doesn't count, and how to track it in QuickBooks."
+description: "The 1099-NEC threshold went from $600 to $2,000 for payments made in 2026. Here's who still gets a 1099, what doesn't count, and how to track it in QuickBooks."
 date: 2026-11-24
 tags: ["1099", "contractors", "landlords", "house flipping", "QuickBooks", "taxes"]
 draft: false
