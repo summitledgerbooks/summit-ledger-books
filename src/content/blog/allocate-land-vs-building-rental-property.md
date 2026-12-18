@@ -5,6 +5,7 @@ description: "Split a rental purchase between land and building using IRS rules 
 date: 2026-12-18
 tags: ["rental property", "depreciation", "QuickBooks", "real estate investors", "bookkeeping"]
 draft: false
+ogImage: "/images/og-images/allocate-land-vs-building-rental-property.webp"
 ---
 
 When you buy a rental property, your closing statement shows one purchase price. It does not separate what you paid for the dirt from what you paid for the house.
@@ -77,6 +78,8 @@ Apply that ratio to your $402,000 actual basis:
 
 Land sits at $100,500 on your balance sheet. Building sits at $301,500, which becomes the starting point for your CPA's 27.5-year depreciation schedule.
 
+![Three-step diagram showing how to apply a county assessor ratio to an example $402,000 rental basis. Example only: assessor values of $100,000 land and $300,000 building give a 25% land and 75% building ratio, which splits the $402,000 actual basis into $100,500 land (not depreciated) and $301,500 building (depreciated over 27.5 years).](/images/blog/allocate-land-vs-building-rental-property/assessor-ratio-walkthrough.webp)
+
 One quick note if you also flip houses. You do not split land and building for depreciation on a flip you plan to sell. For flips, I use the asset method, where the purchase and rehab costs sit in a flips-in-progress asset account and move to cost of goods sold when the house closes.
 
 ## How to Record the Split in QuickBooks Online
@@ -89,6 +92,8 @@ For each rental, I set up a parent Fixed Asset account named by street address w
   - **Land** (Fixed Asset, Land detail type)
   - **Building** (Fixed Asset, Buildings detail type)
   - **Accumulated Depreciation** (Fixed Asset, Accumulated Depreciation detail type)
+
+![Diagram showing a QuickBooks Online parent fixed asset account named by street address with three sub-accounts: Land (Land detail type, not depreciated), Building (Buildings detail type, depreciated over 27.5 years), and Accumulated Depreciation (posted yearly from the CPA's tax return).](/images/blog/allocate-land-vs-building-rental-property/quickbooks-property-accounts.webp)
 
 See how those accounts fit into the rest of a landlord's file in my guide to setting up a [chart of accounts for rental properties](/blog/chart-of-accounts-rental-properties/).
 
