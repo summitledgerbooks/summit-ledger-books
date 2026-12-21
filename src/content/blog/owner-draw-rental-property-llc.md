@@ -39,7 +39,7 @@ In QuickBooks Online, draws live on the balance sheet, not the P&L.
 
 **3. Drawing from the wrong entity.** If you have multiple LLCs, each draw comes from a specific entity and gets recorded on that entity's books. Pulling cash from whichever account has money, regardless of which LLC earned it, creates undocumented inter-company loans nobody remembers making. I covered this pattern in [bookkeeping for multiple LLCs](/blog/bookkeeping-multiple-llcs/).
 
-If you own rentals in several LLCs, see [how to keep books across multiple LLCs](/blog/bookkeeping-multiple-llcs/) and [how your entity structure affects your books](/blog/entity-structure-bookkeeping/). For done-for-you books, see [rental property bookkeeping](/services/portfolio-bookkeeping/).
+If you own rentals in several LLCs, see [how to keep books across multiple LLCs](/blog/bookkeeping-multiple-llcs/) and [how your entity structure affects your books](/blog/entity-structure-bookkeeping/). For done-for-you books, see [rental property bookkeeping](/services/portfolio-bookkeeping/) and [what it costs each month](/pricing/).
 
 **4. Draining the account without a reserve plan.** A draw isn't free cash flow until reserves are funded. Pull everything out in June and the July roof leak goes on a personal credit card, which becomes a contribution, which becomes more bookkeeping noise. Decide on a per-property reserve floor and draw what's above it.
 
