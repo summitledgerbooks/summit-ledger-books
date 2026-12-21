@@ -4,7 +4,7 @@ export const GOOGLE_PROFILE_URL = "https://share.google/stdNUiJ9pPhlHABRA";
 /** Google review count shown across the site. Update here when a new review lands. */
 export const GOOGLE_REVIEW_COUNT = 9;
 export const PROADVISOR_URL =
-  "https://proadvisor.intuit.com/app/accountant/search?searchId=summitledgerbooks";
+  "https://proadvisor.intuit.com/quickbooks-pro/summitledgerbooks";
 export const BBB_PROFILE_URL =
   "https://www.bbb.org/us/ut/kaysville/profile/bookkeeping-services/summit-ledger-books-1126-1000188669";
 export const BBB_REVIEW_URL =
