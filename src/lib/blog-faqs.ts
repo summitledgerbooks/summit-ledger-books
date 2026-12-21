@@ -16,6 +16,7 @@ import scheduleEFaq from "./schema/blog/schedule-e-expense-categories-quickbooks
 import securityDepositsFaq from "./schema/blog/security-deposits-bookkeeping.json";
 import trustAccountFaq from "./schema/blog/utah-property-management-trust-account-rules.json";
 import strTaxesFaq from "./schema/blog/utah-short-term-rental-taxes-bookkeeping.json";
+import taxSeasonTipsFaq from "./schema/blog/tax-season-tips.json";
 
 export const blogFaqs: Record<string, FaqPageSchema> = {
   "1031-exchange-bookkeeping-journal-entries": exchange1031Faq as FaqPageSchema,
@@ -33,6 +34,7 @@ export const blogFaqs: Record<string, FaqPageSchema> = {
   "repairs-vs-improvements-rental-property": repairsVsImprovementsFaq as FaqPageSchema,
   "schedule-e-expense-categories-quickbooks": scheduleEFaq as FaqPageSchema,
   "security-deposits-bookkeeping": securityDepositsFaq as FaqPageSchema,
+  "tax-season-tips": taxSeasonTipsFaq as FaqPageSchema,
   "utah-property-management-trust-account-rules": trustAccountFaq as FaqPageSchema,
   "utah-short-term-rental-taxes-bookkeeping": strTaxesFaq as FaqPageSchema,
 };

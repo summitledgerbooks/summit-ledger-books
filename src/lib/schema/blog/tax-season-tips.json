@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "When should I start getting ready for tax season?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "December, so you can fix problems while the year is still open, and finish reconciling in the first half of January once December statements arrive."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a bookkeeper and a CPA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They do different jobs. A bookkeeper keeps the records accurate through the year. A CPA uses those records to file the return and advise on tax strategy. A CPA working from unreconciled books spends their time on bookkeeping, which is the most expensive way to buy it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My books are a year behind. Is it too late?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, but the order matters. Catch-up work comes first, then reconciliation, then the handoff to your CPA."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I just give my CPA the bank statements?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can, and some will work from them. You're paying a CPA rate to do categorization, and they're guessing on anything the bank description doesn't explain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need separate QuickBooks files for each property?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually not. One file with classes per property gives you the per-property reporting Schedule E needs without multiplying your subscriptions."
+      }
+    }
+  ]
+}
